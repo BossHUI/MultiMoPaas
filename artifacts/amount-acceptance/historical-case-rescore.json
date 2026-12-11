@@ -1,0 +1,84 @@
+{
+  "id": "dev-register-a",
+  "expected": {
+    "question": "含税合计是多少？",
+    "status": "ok",
+    "answer": "172.40",
+    "evidence": [
+      {
+        "text": "TOTAL AMOUNT: 172.40",
+        "bbox": [
+          40,
+          259,
+          420,
+          281
+        ]
+      }
+    ]
+  },
+  "response": {
+    "request_id": "787d3b37-e8dd-42b9-be70-30bac31bd62a",
+    "document_id": "31cd2b84-4a78-4634-ab8a-b51e79a2b276",
+    "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+    "version": "receipt-rules-v2",
+    "status": "ok",
+    "field": "total_including_tax",
+    "answer": "172.40",
+    "evidence": [
+      {
+        "line_index": 5,
+        "line": {
+          "text": "TOTAL",
+          "confidence": 0.9993160367012024,
+          "polygon": [
+            [
+              39,
+              256
+            ],
+            [
+              141,
+              258
+            ],
+            [
+              141,
+              291
+            ],
+            [
+              39,
+              288
+            ]
+          ]
+        }
+      },
+      {
+        "line_index": 6,
+        "line": {
+          "text": "AMOUNT:172.40",
+          "confidence": 0.9765485525131226,
+          "polygon": [
+            [
+              146,
+              257
+            ],
+            [
+              420,
+              257
+            ],
+            [
+              420,
+              291
+            ],
+            [
+              146,
+              291
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "scores": {
+    "exact-v1": false,
+    "fragments-v2": true
+  }
+}

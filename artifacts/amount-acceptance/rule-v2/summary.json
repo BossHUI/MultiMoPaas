@@ -1,0 +1,235 @@
+{
+  "dataset_version": "receipt-amount-holdout-v1",
+  "evidence_scoring": "fragments-v2",
+  "quality": {
+    "all": {
+      "fields": {
+        "correct": 30,
+        "total": 30,
+        "rate": 1.0
+      },
+      "date": {
+        "correct": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "document_id": {
+        "correct": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "total_including_tax": {
+        "correct": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "all_fields_on_document": {
+        "correct": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "qa_answerable": {
+        "correct": 16,
+        "total": 16,
+        "rate": 1.0
+      },
+      "qa_refusal": {
+        "correct": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "qa_evidence": {
+        "correct": 17,
+        "total": 17,
+        "rate": 1.0
+      },
+      "qa_empty_evidence": {
+        "correct": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "qa_refusal_by_status": {
+        "missing": {
+          "correct": 3,
+          "total": 3,
+          "rate": 1.0
+        },
+        "conflict": {
+          "correct": 1,
+          "total": 1,
+          "rate": 1.0
+        },
+        "unsupported": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        }
+      }
+    },
+    "amount": {
+      "fields": {
+        "correct": 30,
+        "total": 30,
+        "rate": 1.0
+      },
+      "date": {
+        "correct": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "document_id": {
+        "correct": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "total_including_tax": {
+        "correct": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "all_fields_on_document": {
+        "correct": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "qa_answerable": {
+        "correct": 16,
+        "total": 16,
+        "rate": 1.0
+      },
+      "qa_refusal": {
+        "correct": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "qa_evidence": {
+        "correct": 17,
+        "total": 17,
+        "rate": 1.0
+      },
+      "qa_empty_evidence": {
+        "correct": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "qa_refusal_by_status": {
+        "missing": {
+          "correct": 3,
+          "total": 3,
+          "rate": 1.0
+        },
+        "conflict": {
+          "correct": 1,
+          "total": 1,
+          "rate": 1.0
+        },
+        "unsupported": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        }
+      }
+    }
+  },
+  "performance": {
+    "host": {
+      "os": "Windows-11-10.0.26300-SP0",
+      "cpu": "Intel(R) Core(TM) i7-14700HX",
+      "logical_cpus": 28,
+      "ram_bytes": 16886714368
+    },
+    "profile_id": "receipt-http-single-v1",
+    "concurrency": 1,
+    "input_sizes": {
+      "720x428": 2,
+      "360x214": 1,
+      "846x462": 3,
+      "650x503": 2,
+      "782x482": 2
+    },
+    "cold_start_ready_ms": 1202.868700005638,
+    "cold_first_upload": {
+      "ok": true,
+      "status": 201,
+      "latency_ms": 10948.274800000945,
+      "request_id": "5faaaba3-d59a-46e1-9f8b-dc6ec6fbc064",
+      "body": {
+        "document_id": "6b51779f-3cab-4ff6-a75b-9a027ebdc31c",
+        "request_id": "5faaaba3-d59a-46e1-9f8b-dc6ec6fbc064",
+        "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2"
+      }
+    },
+    "warmup_upload": {
+      "ok": true,
+      "status": 201,
+      "latency_ms": 885.1113999990048,
+      "request_id": "5d560aa2-aad5-4690-bded-de1aca9db13e",
+      "body": {
+        "document_id": "857f2ff4-d1a5-4e28-8bb9-f987ccb0bc29",
+        "request_id": "5d560aa2-aad5-4690-bded-de1aca9db13e",
+        "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2"
+      }
+    },
+    "endpoints": {
+      "预热后上传": {
+        "planned": 10,
+        "attempted": 10,
+        "successful": 10,
+        "errors": 0,
+        "skipped": 0,
+        "p50_ms": 1602.5276000000304,
+        "p95_ms": 4942.546699996456,
+        "serial_success_per_second": 0.510929779180685
+      },
+      "字段读取": {
+        "planned": 10,
+        "attempted": 10,
+        "successful": 10,
+        "errors": 0,
+        "skipped": 0,
+        "p50_ms": 5.460200001834892,
+        "p95_ms": 8.77990000299178,
+        "serial_success_per_second": 155.91162301747693
+      },
+      "问答读取": {
+        "planned": 20,
+        "attempted": 20,
+        "successful": 20,
+        "errors": 0,
+        "skipped": 0,
+        "p50_ms": 5.383099996834062,
+        "p95_ms": 7.440200002747588,
+        "serial_success_per_second": 172.185498868669
+      }
+    },
+    "ocr_predict_calls_including_cold_and_warmup": 12,
+    "peak_rss_bytes": 543805440,
+    "peak_rss_method": "Windows process PeakWorkingSetSize"
+  },
+  "evidence_comparison": {
+    "exact-v1": {
+      "required_evidence": {
+        "correct": 16,
+        "total": 17,
+        "rate": 0.9411764705882353
+      },
+      "answer_and_evidence": {
+        "correct": 15,
+        "total": 16,
+        "rate": 0.9375
+      }
+    },
+    "fragments-v2": {
+      "required_evidence": {
+        "correct": 17,
+        "total": 17,
+        "rate": 1.0
+      },
+      "answer_and_evidence": {
+        "correct": 16,
+        "total": 16,
+        "rate": 1.0
+      }
+    }
+  }
+}

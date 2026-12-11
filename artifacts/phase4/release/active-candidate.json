@@ -1,0 +1,195 @@
+{
+  "server_pid": 264940,
+  "fields": {
+    "request_id": "f5d8c509-f57f-436d-8f53-445fa0e2d217",
+    "document_id": "772501fe-39fb-4104-b7e9-37910561a3f1",
+    "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+    "version": "receipt-rules-v2",
+    "fields": {
+      "date": {
+        "status": "ok",
+        "value": "2026-11-02",
+        "evidence": [
+          {
+            "line_index": 2,
+            "line": {
+              "text": "DATE:2026/11/02",
+              "confidence": 0.9899154901504517,
+              "polygon": [
+                [
+                  37,
+                  143
+                ],
+                [
+                  347,
+                  143
+                ],
+                [
+                  347,
+                  181
+                ],
+                [
+                  37,
+                  181
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "document_id": {
+        "status": "ok",
+        "value": "000037",
+        "evidence": [
+          {
+            "line_index": 1,
+            "line": {
+              "text": "ID：000037",
+              "confidence": 0.9898241758346558,
+              "polygon": [
+                [
+                  39,
+                  93
+                ],
+                [
+                  231,
+                  93
+                ],
+                [
+                  231,
+                  128
+                ],
+                [
+                  39,
+                  128
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "total_including_tax": {
+        "status": "ok",
+        "value": "172.40",
+        "evidence": [
+          {
+            "line_index": 5,
+            "line": {
+              "text": "TOTAL",
+              "confidence": 0.9993160367012024,
+              "polygon": [
+                [
+                  39,
+                  256
+                ],
+                [
+                  141,
+                  258
+                ],
+                [
+                  141,
+                  291
+                ],
+                [
+                  39,
+                  288
+                ]
+              ]
+            }
+          },
+          {
+            "line_index": 6,
+            "line": {
+              "text": "AMOUNT:172.40",
+              "confidence": 0.9765485525131226,
+              "polygon": [
+                [
+                  146,
+                  257
+                ],
+                [
+                  420,
+                  257
+                ],
+                [
+                  420,
+                  291
+                ],
+                [
+                  146,
+                  291
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "qa": {
+    "request_id": "0c014406-2902-4f8c-ad9b-258ce5853a7f",
+    "document_id": "772501fe-39fb-4104-b7e9-37910561a3f1",
+    "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+    "version": "receipt-rules-v2",
+    "status": "ok",
+    "field": "total_including_tax",
+    "answer": "172.40",
+    "evidence": [
+      {
+        "line_index": 5,
+        "line": {
+          "text": "TOTAL",
+          "confidence": 0.9993160367012024,
+          "polygon": [
+            [
+              39,
+              256
+            ],
+            [
+              141,
+              258
+            ],
+            [
+              141,
+              291
+            ],
+            [
+              39,
+              288
+            ]
+          ]
+        }
+      },
+      {
+        "line_index": 6,
+        "line": {
+          "text": "AMOUNT:172.40",
+          "confidence": 0.9765485525131226,
+          "polygon": [
+            [
+              146,
+              257
+            ],
+            [
+              420,
+              257
+            ],
+            [
+              420,
+              291
+            ],
+            [
+              146,
+              291
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "health": {
+    "status": "ok",
+    "request_id": "988b1fab-d4cd-42b3-b9d3-d8a01206f3ef",
+    "ocr_predict_calls": 0
+  }
+}

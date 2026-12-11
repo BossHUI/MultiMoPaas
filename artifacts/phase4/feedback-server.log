@@ -1,0 +1,17 @@
+INFO:     Started server process [285140]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:54500 (Press CTRL+C to quit)
+INFO:     {"request_id": "1b934ad8-a669-491d-b882-f4b8ade5c861", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 1.914, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:64916 - "GET /health HTTP/1.1" 200 OK
+INFO: Could not find files for the given pattern(s).
+C:\Users\boss7\Desktop\MultiMoPaaS\.conda-ocr\Lib\site-packages\paddle\utils\cpp_extension\extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+Creating model: ('PP-OCRv5_mobile_det', 'C:\\Users\\boss7\\Desktop\\MultiMoPaaS\\.ocr-models\\PP-OCRv5_mobile_det_infer')
+Creating model: ('PP-OCRv5_mobile_rec', 'C:\\Users\\boss7\\Desktop\\MultiMoPaaS\\.ocr-models\\PP-OCRv5_mobile_rec_infer')
+INFO:     {"request_id": "ea4aa0f4-3470-4bfd-a2c1-062834f07bca", "scene": "upload", "document_id": "772501fe-39fb-4104-b7e9-37910561a3f1", "backend": "paddle_cpu", "status": 201, "latency_ms": 19676.479, "ocr_ms": 19643.651, "ocr_predict_calls": 1, "failure": null}
+INFO:     127.0.0.1:64916 - "POST /v1/documents HTTP/1.1" 201 Created
+INFO:     {"request_id": "17ccecec-fa80-4af3-ba44-31f3deb24e8d", "scene": "fields", "document_id": "772501fe-39fb-4104-b7e9-37910561a3f1", "backend": "sqlite", "status": 200, "latency_ms": 21.454, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:64916 - "GET /v1/documents/772501fe-39fb-4104-b7e9-37910561a3f1/fields HTTP/1.1" 200 OK
+INFO:     {"request_id": "859ec546-894b-4639-ad83-23738f70c73b", "scene": "feedback", "document_id": "772501fe-39fb-4104-b7e9-37910561a3f1", "backend": "sqlite", "status": 201, "latency_ms": 16.147, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:64916 - "POST /v1/feedback HTTP/1.1" 201 Created

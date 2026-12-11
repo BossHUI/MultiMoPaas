@@ -1,0 +1,33 @@
+{
+  "profile_id": "receipt-cord-rule-replay-v1",
+  "scoring_version": "receipt-dual-v1",
+  "real_dataset": "receipt-real-cord-splits-v2",
+  "historical_dataset": "receipt-synthetic-v1",
+  "baseline": "receipt-rules-v1",
+  "candidate": "receipt-rules-v3",
+  "development_target": "cord-v2-test-005",
+  "field": "total_including_tax",
+  "expected_target_value": "31000.00",
+  "scorer_source_sha256": {
+    "receipt_eval_dual.py": "8be180dbb48f57928c308eb5c0248a594a3f5e1cdb61ea20f627107ff41bf1fb",
+    "receipt_eval_data.py": "088549fe63a5b490380894a8aa56daaf947d78aa09cc301e49fb3f66b29ed78c"
+  },
+  "archives": {
+    "real": {
+      "samples.jsonl": "a77a9253e9af9b7d203bc64af6360dec8dd3d007005845967d8521098063fb0d",
+      "versions.json": "4238df58bd7d8d88f23b796663d4a59530f65bd1a02ab84e40d84812c28d07f4"
+    },
+    "historical": {
+      "samples.jsonl": "f066c71d4adf2273ee9e19fa93ad675e516b385685bf4719aca90ecbf34eb82f",
+      "versions.json": "56fd36b5fd2f4a2293f752661620be25bbb0d13f7c1d74165c413f6fb3cc49de"
+    }
+  },
+  "budgets": {
+    "read_p95_max_ms": 250,
+    "read_p95_max_increase_ms": 50,
+    "replay_peak_max_mib": 2048,
+    "replay_peak_max_increase_mib": 128,
+    "read_http_errors": 0,
+    "read_ocr_calls": 0
+  }
+}

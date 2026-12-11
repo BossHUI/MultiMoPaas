@@ -1,0 +1,595 @@
+{
+  "schema_version": 1,
+  "dataset_version": "receipt-synthetic-v1",
+  "split": "frozen",
+  "samples": [
+    {
+      "id": "frozen-invoice-a",
+      "image": "samples/receipt-eval/images/frozen-invoice-a.png",
+      "sha256": "65590b20c723cb32185069ffc1f549f6296362878d969ba618e86ab3b70839c4",
+      "size": [
+        820,
+        460
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "invoice",
+      "original_group": "frozen-invoice-a",
+      "parent_id": null,
+      "variant": "original",
+      "difficulty": "challenging",
+      "tags": [
+        "tax-present",
+        "total-amount-label"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-10-12"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "009014"
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "327.15"
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "327.15",
+          "evidence": [
+            {
+              "text": "TOTAL AMOUNT: 327.15",
+              "bbox": [
+                255,
+                324,
+                658,
+                348
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-10-12",
+          "evidence": [
+            {
+              "text": "INVOICE DATE: 2026.10.12",
+              "bbox": [
+                54,
+                189,
+                488,
+                213
+              ]
+            }
+          ]
+        },
+        {
+          "question": "供应商是谁？",
+          "status": "unsupported",
+          "answer": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "frozen-invoice-b",
+      "image": "samples/receipt-eval/images/frozen-invoice-b.png",
+      "sha256": "b3855efa5760e8839085097b2d44c8ea9eb07c218e81be6df565e5ece55769e3",
+      "size": [
+        820,
+        460
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "invoice",
+      "original_group": "frozen-invoice-b",
+      "parent_id": null,
+      "variant": "original",
+      "difficulty": "challenging",
+      "tags": [
+        "tax-present",
+        "amount-conflict"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-10-13"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "009017"
+        },
+        "total_including_tax": {
+          "status": "conflict",
+          "value": null
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "conflict",
+          "answer": null,
+          "evidence": [
+            {
+              "text": "TOTAL: 102.00",
+              "bbox": [
+                255,
+                324,
+                491,
+                348
+              ]
+            },
+            {
+              "text": "TOTAL: 111.00",
+              "bbox": [
+                255,
+                379,
+                491,
+                403
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-10-13",
+          "evidence": [
+            {
+              "text": "INVOICE DATE: 2026.10.13",
+              "bbox": [
+                54,
+                189,
+                488,
+                213
+              ]
+            }
+          ]
+        },
+        {
+          "question": "供应商是谁？",
+          "status": "unsupported",
+          "answer": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "frozen-invoice-c",
+      "image": "samples/receipt-eval/images/frozen-invoice-c.png",
+      "sha256": "bf8411543cbe4ca7b34a33f0b85363b555bdc0d7eaded4fc6292fa448859c615",
+      "size": [
+        820,
+        460
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "invoice",
+      "original_group": "frozen-invoice-c",
+      "parent_id": null,
+      "variant": "original",
+      "difficulty": "clear",
+      "tags": [
+        "tax-present"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-10-14"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "009020"
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "468.70"
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "468.70",
+          "evidence": [
+            {
+              "text": "TOTAL INCL. TAX: 468.70",
+              "bbox": [
+                255,
+                324,
+                676,
+                348
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-10-14",
+          "evidence": [
+            {
+              "text": "INVOICE DATE: 2026.10.14",
+              "bbox": [
+                54,
+                189,
+                488,
+                213
+              ]
+            }
+          ]
+        },
+        {
+          "question": "供应商是谁？",
+          "status": "unsupported",
+          "answer": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "frozen-invoice-c-low-resolution",
+      "image": "samples/receipt-eval/images/frozen-invoice-c-low-resolution.png",
+      "sha256": "438dc7f63e0258e647644990b8fe88b35a68ab126b1362845493189a10f9fbab",
+      "size": [
+        410,
+        230
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "invoice",
+      "original_group": "frozen-invoice-c",
+      "parent_id": "frozen-invoice-c",
+      "variant": "low-resolution",
+      "difficulty": "challenging",
+      "tags": [
+        "tax-present",
+        "low-resolution"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-10-14"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "009020"
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "468.70"
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "468.70",
+          "evidence": [
+            {
+              "text": "TOTAL INCL. TAX: 468.70",
+              "bbox": [
+                127.5,
+                162.0,
+                338.0,
+                174.0
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-10-14",
+          "evidence": [
+            {
+              "text": "INVOICE DATE: 2026.10.14",
+              "bbox": [
+                27.0,
+                94.5,
+                244.0,
+                106.5
+              ]
+            }
+          ]
+        },
+        {
+          "question": "供应商是谁？",
+          "status": "unsupported",
+          "answer": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "frozen-statement-a",
+      "image": "samples/receipt-eval/images/frozen-statement-a.png",
+      "sha256": "805cb5f9c172bc666c25a3c7e09a7686ac867ffeb434ecb0cae80e8576ab7f9f",
+      "size": [
+        640,
+        520
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "statement",
+      "original_group": "frozen-statement-a",
+      "parent_id": null,
+      "variant": "original",
+      "difficulty": "challenging",
+      "tags": [
+        "tax-present",
+        "missing-total"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-09-21"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "000601"
+        },
+        "total_including_tax": {
+          "status": "missing",
+          "value": null
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "missing",
+          "answer": null,
+          "evidence": []
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-09-21",
+          "evidence": [
+            {
+              "text": "RECEIPT DATE: 2026-09-21",
+              "bbox": [
+                67,
+                284,
+                462,
+                307
+              ]
+            }
+          ]
+        },
+        {
+          "question": "供应商是谁？",
+          "status": "unsupported",
+          "answer": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "frozen-statement-b",
+      "image": "samples/receipt-eval/images/frozen-statement-b.png",
+      "sha256": "debead2e3879efe8cfe7f02b4852ebad3b0cf232b25b4e64d85c935ccf3dc466",
+      "size": [
+        640,
+        520
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "statement",
+      "original_group": "frozen-statement-b",
+      "parent_id": null,
+      "variant": "original",
+      "difficulty": "clear",
+      "tags": [
+        "tax-present"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-09-22"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "000604"
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "749.03"
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "749.03",
+          "evidence": [
+            {
+              "text": "GRAND TOTAL: 749.03",
+              "bbox": [
+                63,
+                435,
+                398,
+                458
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-09-22",
+          "evidence": [
+            {
+              "text": "RECEIPT DATE: 2026-09-22",
+              "bbox": [
+                67,
+                284,
+                462,
+                307
+              ]
+            }
+          ]
+        },
+        {
+          "question": "供应商是谁？",
+          "status": "unsupported",
+          "answer": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "frozen-statement-b-rotated",
+      "image": "samples/receipt-eval/images/frozen-statement-b-rotated.png",
+      "sha256": "910efabe52c805a2349139a6226dce11491584f43eabf1ad82a3ce47fb8483f2",
+      "size": [
+        640,
+        520
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "statement",
+      "original_group": "frozen-statement-b",
+      "parent_id": "frozen-statement-b",
+      "variant": "rotated",
+      "difficulty": "challenging",
+      "tags": [
+        "tax-present",
+        "rotated"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-09-22"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "000604"
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "749.03"
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "749.03",
+          "evidence": [
+            {
+              "text": "GRAND TOTAL: 749.03",
+              "bbox": [
+                29.94,
+                382.75,
+                363.18,
+                469.25
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-09-22",
+          "evidence": [
+            {
+              "text": "RECEIPT DATE: 2026-09-22",
+              "bbox": [
+                62.68,
+                235.28,
+                454.81,
+                333.23
+              ]
+            }
+          ]
+        },
+        {
+          "question": "供应商是谁？",
+          "status": "unsupported",
+          "answer": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "frozen-statement-c",
+      "image": "samples/receipt-eval/images/frozen-statement-c.png",
+      "sha256": "079b91f0ad5bfaace8631ae7999c951bf5801843063cf8f51c0c8546218bc554",
+      "size": [
+        640,
+        520
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "statement",
+      "original_group": "frozen-statement-c",
+      "parent_id": null,
+      "variant": "original",
+      "difficulty": "clear",
+      "tags": [
+        "tax-present"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-09-23"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "000609"
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "23.01"
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "23.01",
+          "evidence": [
+            {
+              "text": "TOTAL: 23.01",
+              "bbox": [
+                63,
+                435,
+                260,
+                458
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-09-23",
+          "evidence": [
+            {
+              "text": "RECEIPT DATE: 2026-09-23",
+              "bbox": [
+                67,
+                284,
+                462,
+                307
+              ]
+            }
+          ]
+        },
+        {
+          "question": "供应商是谁？",
+          "status": "unsupported",
+          "answer": null,
+          "evidence": []
+        }
+      ]
+    }
+  ]
+}

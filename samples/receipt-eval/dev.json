@@ -1,0 +1,951 @@
+{
+  "schema_version": 1,
+  "dataset_version": "receipt-synthetic-v1",
+  "split": "dev",
+  "samples": [
+    {
+      "id": "receipt-001",
+      "image": "samples/ocr/receipt-001.png",
+      "sha256": "1daa9c6bf063a12e395931b00f5157fe8e08adc66a14b66500d973a8860d69a8",
+      "size": [
+        720,
+        360
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "stage0-arial-receipts",
+      "original_group": "receipt-001",
+      "parent_id": null,
+      "variant": "original",
+      "difficulty": "clear",
+      "tags": [
+        "clear"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-12-10"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "DEMO-001"
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "128.50"
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "128.50",
+          "evidence": [
+            {
+              "text": "TOTAL: 128.50",
+              "bbox": [
+                45,
+                247,
+                332,
+                277
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-12-10",
+          "evidence": [
+            {
+              "text": "DATE: 2026-12-10",
+              "bbox": [
+                45,
+                177,
+                393,
+                207
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "receipt-002",
+      "image": "samples/ocr/receipt-002.png",
+      "sha256": "3f4bdab03bf04cbbcc02ea4eb73cebbfdefb1b7b822f8fc22a8572ceb29fb29d",
+      "size": [
+        720,
+        360
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "stage0-arial-receipts",
+      "original_group": "receipt-002",
+      "parent_id": null,
+      "variant": "original",
+      "difficulty": "clear",
+      "tags": [
+        "clear"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-12-10"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "DEMO-002"
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "128.50"
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "128.50",
+          "evidence": [
+            {
+              "text": "TOTAL: 128.50",
+              "bbox": [
+                45,
+                247,
+                332,
+                277
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-12-10",
+          "evidence": [
+            {
+              "text": "DATE: 2026-12-10",
+              "bbox": [
+                45,
+                177,
+                393,
+                207
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "receipt-003",
+      "image": "samples/ocr/receipt-003.png",
+      "sha256": "0b1366bea06611250e9447f7ae084f0ee58c6925b2e51880fd3db3b7bcc0f844",
+      "size": [
+        720,
+        360
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "stage0-arial-receipts",
+      "original_group": "receipt-003",
+      "parent_id": null,
+      "variant": "original",
+      "difficulty": "clear",
+      "tags": [
+        "clear"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-12-10"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "DEMO-003"
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "128.50"
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "128.50",
+          "evidence": [
+            {
+              "text": "TOTAL: 128.50",
+              "bbox": [
+                45,
+                247,
+                332,
+                277
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-12-10",
+          "evidence": [
+            {
+              "text": "DATE: 2026-12-10",
+              "bbox": [
+                45,
+                177,
+                393,
+                207
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "receipt-004",
+      "image": "samples/ocr/receipt-004.png",
+      "sha256": "406d4ee16cff06f2c59eff39638b18d5d2a23f445a991a81da66d48d0920b450",
+      "size": [
+        720,
+        360
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "stage0-arial-receipts",
+      "original_group": "receipt-004",
+      "parent_id": null,
+      "variant": "rotated",
+      "difficulty": "challenging",
+      "tags": [
+        "rotated"
+      ],
+      "legacy_virtual_original": true,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-12-10"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "DEMO-004"
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "128.50"
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "128.50",
+          "evidence": [
+            {
+              "text": "TOTAL: 128.50",
+              "bbox": [
+                65.81,
+                251.36,
+                352.78,
+                340.37
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-12-10",
+          "evidence": [
+            {
+              "text": "DATE: 2026-12-10",
+              "bbox": [
+                51.26,
+                170.2,
+                397.89,
+                271.9
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "receipt-005",
+      "image": "samples/ocr/receipt-005.png",
+      "sha256": "5b749dd70d1fbb3a4a05b046ce60ae0a54586ac88fed39c8e7b772a3e2940233",
+      "size": [
+        720,
+        360
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "stage0-arial-receipts",
+      "original_group": "receipt-005",
+      "parent_id": null,
+      "variant": "rotated",
+      "difficulty": "challenging",
+      "tags": [
+        "rotated"
+      ],
+      "legacy_virtual_original": true,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-12-10"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "DEMO-005"
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "128.50"
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "128.50",
+          "evidence": [
+            {
+              "text": "TOTAL: 128.50",
+              "bbox": [
+                34.57,
+                202.51,
+                322.95,
+                272.16
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-12-10",
+          "evidence": [
+            {
+              "text": "DATE: 2026-12-10",
+              "bbox": [
+                44.31,
+                133.19,
+                393.1,
+                211.33
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "receipt-006",
+      "image": "samples/ocr/receipt-006.png",
+      "sha256": "362b22530d73b7414dadbb61c38b963fb7b088b29a74fd88f03213e4555d2266",
+      "size": [
+        240,
+        120
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "stage0-arial-receipts",
+      "original_group": "receipt-006",
+      "parent_id": null,
+      "variant": "low-resolution",
+      "difficulty": "challenging",
+      "tags": [
+        "low-resolution"
+      ],
+      "legacy_virtual_original": true,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-12-10"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "DEMO-006"
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "128.50"
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "128.50",
+          "evidence": [
+            {
+              "text": "TOTAL: 128.50",
+              "bbox": [
+                15.0,
+                82.33,
+                110.67,
+                92.33
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-12-10",
+          "evidence": [
+            {
+              "text": "DATE: 2026-12-10",
+              "bbox": [
+                15.0,
+                59.0,
+                131.0,
+                69.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "receipt-007",
+      "image": "samples/ocr/receipt-007.png",
+      "sha256": "5d8f0fa083043014ecfc43d2dda15be17d9fb387799ac681f7e6a9fcc3ffb59b",
+      "size": [
+        180,
+        90
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "stage0-arial-receipts",
+      "original_group": "receipt-007",
+      "parent_id": null,
+      "variant": "low-resolution",
+      "difficulty": "challenging",
+      "tags": [
+        "low-resolution"
+      ],
+      "legacy_virtual_original": true,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-12-10"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "DEMO-007"
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "128.50"
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "128.50",
+          "evidence": [
+            {
+              "text": "TOTAL: 128.50",
+              "bbox": [
+                11.25,
+                61.75,
+                83.0,
+                69.25
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-12-10",
+          "evidence": [
+            {
+              "text": "DATE: 2026-12-10",
+              "bbox": [
+                11.25,
+                44.25,
+                98.25,
+                51.75
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "receipt-008",
+      "image": "samples/ocr/receipt-008.png",
+      "sha256": "9e246e9995a4f73d4383fee0491c1883ffd4b83e70e2c1cb8bfbec5b320355c0",
+      "size": [
+        720,
+        360
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "stage0-arial-receipts",
+      "original_group": "receipt-008",
+      "parent_id": null,
+      "variant": "original",
+      "difficulty": "clear",
+      "tags": [
+        "missing-total"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-12-10"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "DEMO-008"
+        },
+        "total_including_tax": {
+          "status": "missing",
+          "value": null
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "missing",
+          "answer": null,
+          "evidence": []
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-12-10",
+          "evidence": [
+            {
+              "text": "DATE: 2026-12-10",
+              "bbox": [
+                45,
+                177,
+                393,
+                207
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "receipt-009",
+      "image": "samples/ocr/receipt-009.png",
+      "sha256": "56be2b09fc49e89d575f50e226f6c9348493ba68d9eacd6c7db3882b3c70f176",
+      "size": [
+        720,
+        360
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "stage0-arial-receipts",
+      "original_group": "receipt-009",
+      "parent_id": null,
+      "variant": "original",
+      "difficulty": "clear",
+      "tags": [
+        "missing-total"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-12-10"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "DEMO-009"
+        },
+        "total_including_tax": {
+          "status": "missing",
+          "value": null
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "missing",
+          "answer": null,
+          "evidence": []
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-12-10",
+          "evidence": [
+            {
+              "text": "DATE: 2026-12-10",
+              "bbox": [
+                45,
+                177,
+                393,
+                207
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "receipt-010",
+      "image": "samples/ocr/receipt-010.png",
+      "sha256": "e10973493592798dbb5bcb5315c51f6c7906b399c80e3f8b89632381c5be38a9",
+      "size": [
+        720,
+        360
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "stage0-arial-receipts",
+      "original_group": "receipt-010",
+      "parent_id": null,
+      "variant": "original",
+      "difficulty": "clear",
+      "tags": [
+        "missing-date"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "missing",
+          "value": null
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "DEMO-010"
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "128.50"
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "128.50",
+          "evidence": [
+            {
+              "text": "TOTAL: 128.50",
+              "bbox": [
+                45,
+                177,
+                332,
+                207
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "missing",
+          "answer": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "dev-register-a",
+      "image": "samples/receipt-eval/images/dev-register-a.png",
+      "sha256": "152e56637c2036bd96bd68ebf6abe55eb5637e2f9efee1436d99947254693045",
+      "size": [
+        720,
+        390
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "register",
+      "original_group": "dev-register-a",
+      "parent_id": null,
+      "variant": "original",
+      "difficulty": "challenging",
+      "tags": [
+        "tax-present",
+        "total-amount-label"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-11-02"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "000037"
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "172.40"
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "172.40",
+          "evidence": [
+            {
+              "text": "TOTAL AMOUNT: 172.40",
+              "bbox": [
+                40,
+                259,
+                420,
+                281
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-11-02",
+          "evidence": [
+            {
+              "text": "DATE: 2026/11/02",
+              "bbox": [
+                40,
+                145,
+                344,
+                173
+              ]
+            }
+          ]
+        },
+        {
+          "question": "供应商是谁？",
+          "status": "unsupported",
+          "answer": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "dev-register-b",
+      "image": "samples/receipt-eval/images/dev-register-b.png",
+      "sha256": "c2a17c96b5c7da54229cfc7881242f4f537c5e774c3255391dbac928516efeb7",
+      "size": [
+        720,
+        390
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "register",
+      "original_group": "dev-register-b",
+      "parent_id": null,
+      "variant": "original",
+      "difficulty": "challenging",
+      "tags": [
+        "tax-present",
+        "amount-conflict"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-11-03"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "000041"
+        },
+        "total_including_tax": {
+          "status": "conflict",
+          "value": null
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "conflict",
+          "answer": null,
+          "evidence": [
+            {
+              "text": "TOTAL: 204.90",
+              "bbox": [
+                40,
+                259,
+                287,
+                281
+              ]
+            },
+            {
+              "text": "TOTAL: 214.90",
+              "bbox": [
+                40,
+                313,
+                287,
+                335
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-11-03",
+          "evidence": [
+            {
+              "text": "DATE: 2026/11/03",
+              "bbox": [
+                40,
+                145,
+                344,
+                173
+              ]
+            }
+          ]
+        },
+        {
+          "question": "供应商是谁？",
+          "status": "unsupported",
+          "answer": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "dev-register-c",
+      "image": "samples/receipt-eval/images/dev-register-c.png",
+      "sha256": "c0244a531091b3dde8dc6e377d4b9237097c7d6e23235732028057c2133290a7",
+      "size": [
+        720,
+        390
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "register",
+      "original_group": "dev-register-c",
+      "parent_id": null,
+      "variant": "original",
+      "difficulty": "clear",
+      "tags": [
+        "tax-present"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-11-04"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "000052"
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "228.00"
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "228.00",
+          "evidence": [
+            {
+              "text": "GRAND TOTAL: 228.00",
+              "bbox": [
+                40,
+                259,
+                401,
+                281
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-11-04",
+          "evidence": [
+            {
+              "text": "DATE: 2026/11/04",
+              "bbox": [
+                40,
+                145,
+                344,
+                173
+              ]
+            }
+          ]
+        },
+        {
+          "question": "供应商是谁？",
+          "status": "unsupported",
+          "answer": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "dev-register-c-rotated",
+      "image": "samples/receipt-eval/images/dev-register-c-rotated.png",
+      "sha256": "c51d631e8d51c9b0efe1d4ca61c8dc696648a4f01e2408285d383d1a6db40878",
+      "size": [
+        720,
+        390
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "register",
+      "original_group": "dev-register-c",
+      "parent_id": "dev-register-c",
+      "variant": "rotated",
+      "difficulty": "challenging",
+      "tags": [
+        "tax-present",
+        "rotated"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-11-04"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "000052"
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "228.00"
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "228.00",
+          "evidence": [
+            {
+              "text": "GRAND TOTAL: 228.00",
+              "bbox": [
+                55.98,
+                250.91,
+                415.31,
+                335.26
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-11-04",
+          "evidence": [
+            {
+              "text": "DATE: 2026/11/04",
+              "bbox": [
+                36.18,
+                148.54,
+                340.42,
+                228.9
+              ]
+            }
+          ]
+        },
+        {
+          "question": "供应商是谁？",
+          "status": "unsupported",
+          "answer": null,
+          "evidence": []
+        }
+      ]
+    }
+  ]
+}

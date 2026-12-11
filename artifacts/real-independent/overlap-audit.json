@@ -1,0 +1,30 @@
+{
+  "cross_split_overlap": {
+    "original_group": [],
+    "template_group": [],
+    "sha256": [],
+    "pixel_sha256": []
+  },
+  "cross_split_image_pairs": 540,
+  "dhash_max_distance_for_review": 5,
+  "dhash_nearest_cross_split_pair": {
+    "prior": "cord-v2-test-067",
+    "frozen": "cord-v2-validation-005",
+    "distance": 8
+  },
+  "dhash_cross_split_flags": [],
+  "prior_pool_sha256": "981519e3e5da7fd5e62770ae2ba035aee089213d21fd19c8fcce6470941c4c9b",
+  "frozen_size": 9,
+  "locked": {
+    "manifest_sha256": "61d672aade7dcbb186d1d7d56f241b16619fbeedfd1f6020d9cae52aea02acce",
+    "baseline_rules": "receipt-rules-v3",
+    "candidate_options": {
+      "allow_comma_groups": true,
+      "max_gap_heights": 20
+    },
+    "scorer_id": "receipt-amount-evidence-roles-v1",
+    "scorer_sha256": "d46c9a6e41f2264a7f2268f1614301d2ff9f92aa04f938578158538727185605",
+    "receipt_rule_sha256": "d452e09f9151cfd728c9a6448b4751612ff546d8c9be2814eb361d5fb4d6193d",
+    "ocr_adapter_sha256": "cd6e332854d139e3712b129e76ecec98595f488ffe3bd547c16432e4b4741650"
+  }
+}

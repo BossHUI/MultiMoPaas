@@ -1,0 +1,129 @@
+{
+  "before": {
+    "http_status": [
+      200,
+      200
+    ],
+    "version": "receipt-rules-v1",
+    "document_id": "e7f7ab02-4d35-4591-adfb-1d7d4c6c8aef",
+    "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+    "request_ids": [
+      "345d5e89-7b82-49a3-8692-fc62fcc075b9",
+      "732e61d7-de1f-4245-87dd-8f8320f52946"
+    ],
+    "ocr_calls": 0,
+    "result": {
+      "status": "missing",
+      "value": null
+    },
+    "evidence": []
+  },
+  "after_block": {
+    "http_status": [
+      200,
+      200
+    ],
+    "version": "receipt-rules-v1",
+    "document_id": "e7f7ab02-4d35-4591-adfb-1d7d4c6c8aef",
+    "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+    "request_ids": [
+      "65a1a17a-b4b2-4574-bb85-c0c070e96079",
+      "df11527c-49ed-454a-9c0c-9080099a9c06"
+    ],
+    "ocr_calls": 0,
+    "result": {
+      "status": "missing",
+      "value": null
+    },
+    "evidence": []
+  },
+  "candidate": {
+    "http_status": [
+      200,
+      200
+    ],
+    "version": "receipt-rules-v3",
+    "document_id": "e7f7ab02-4d35-4591-adfb-1d7d4c6c8aef",
+    "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+    "request_ids": [
+      "77267688-5d87-4852-8e1f-84ee13f4b1a6",
+      "40fad2dc-18dc-4e93-9657-96ad52216889"
+    ],
+    "ocr_calls": 0,
+    "result": {
+      "status": "ok",
+      "value": "31000.00"
+    },
+    "evidence": [
+      {
+        "line_index": 7,
+        "line": {
+          "text": "TOTAL",
+          "confidence": 0.9992494583129883,
+          "polygon": [
+            [
+              687,
+              2153
+            ],
+            [
+              1030,
+              2159
+            ],
+            [
+              1029,
+              2241
+            ],
+            [
+              686,
+              2235
+            ]
+          ]
+        }
+      },
+      {
+        "line_index": 8,
+        "line": {
+          "text": "31.000",
+          "confidence": 0.9981386065483093,
+          "polygon": [
+            [
+              1418,
+              2160
+            ],
+            [
+              1836,
+              2164
+            ],
+            [
+              1836,
+              2246
+            ],
+            [
+              1417,
+              2242
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "after_rollback": {
+    "http_status": [
+      200,
+      200
+    ],
+    "version": "receipt-rules-v1",
+    "document_id": "e7f7ab02-4d35-4591-adfb-1d7d4c6c8aef",
+    "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+    "request_ids": [
+      "fa292658-88a5-4bcc-9df1-e48d1c89a895",
+      "904fbec7-ab1b-4853-923a-9550b42ef6f4"
+    ],
+    "ocr_calls": 0,
+    "result": {
+      "status": "missing",
+      "value": null
+    },
+    "evidence": []
+  }
+}

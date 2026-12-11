@@ -1,0 +1,5 @@
+Looking in indexes: https://www.paddlepaddle.org.cn/packages/stable/cpu/
+Collecting paddlepaddle==3.2.0
+  Downloading paddlepaddle-3.2.0-cp312-cp312-win_amd64.whl (101.7 MB)
+Saved .\.pip-cache\paddle-official\paddlepaddle-3.2.0-cp312-cp312-win_amd64.whl
+Successfully downloaded paddlepaddle

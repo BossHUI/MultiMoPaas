@@ -1,0 +1,25 @@
+INFO:     Started server process [69008]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:50427 (Press CTRL+C to quit)
+INFO:     {"request_id": "f7169534-eb57-4215-b6a3-5c47551f1412", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 2.052, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:50431 - "GET /health HTTP/1.1" 200 OK
+ERROR:    OCR failed request_id=a18ef833-bfa8-406d-9cc8-64ced21a42c5
+Traceback (most recent call last):
+  File "C:\Users\boss7\Desktop\MultiMoPaaS\multimopaas\api.py", line 168, in recognize
+    self.backend = PaddleCPU(self.models)
+                   ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\boss7\Desktop\MultiMoPaaS\multimopaas\paddle_backend.py", line 33, in __init__
+    filename: hashlib.sha256((path / filename).read_bytes()).hexdigest()
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\boss7\Desktop\MultiMoPaaS\.conda-stage5\Lib\pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\boss7\Desktop\MultiMoPaaS\.conda-stage5\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\boss7\\Desktop\\MultiMoPaaS\\.service-data\\http-check-a1j9qns0\\missing-models\\PP-OCRv5_mobile_det_infer\\inference.json'
+INFO:     {"request_id": "a18ef833-bfa8-406d-9cc8-64ced21a42c5", "scene": "upload", "document_id": null, "backend": "paddle_cpu", "status": 503, "latency_ms": 53.967, "ocr_ms": 37.629, "ocr_predict_calls": 0, "failure": "ocr_failed"}
+INFO:     127.0.0.1:50431 - "POST /v1/documents HTTP/1.1" 503 Service Unavailable
+INFO:     {"request_id": "c20b517f-a288-4d74-92a2-23c5067824e7", "scene": "fields", "document_id": "bd2cfdcd-ac64-4662-8b5b-4b131ffdb638", "backend": "sqlite", "status": 200, "latency_ms": 6.145, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:50431 - "GET /v1/documents/bd2cfdcd-ac64-4662-8b5b-4b131ffdb638/fields HTTP/1.1" 200 OK

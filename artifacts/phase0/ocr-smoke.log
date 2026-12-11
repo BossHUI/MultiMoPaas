@@ -1,0 +1,7 @@
+INFO: Could not find files for the given pattern(s).
+C:\Users\boss7\Desktop\MultiMoPaaS\.conda-ocr\Lib\site-packages\paddle\utils\cpp_extension\extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+Creating model: ('PP-OCRv5_mobile_det', '.ocr-models\\PP-OCRv5_mobile_det_infer')
+Creating model: ('PP-OCRv5_mobile_rec', '.ocr-models\\PP-OCRv5_mobile_rec_infer')
+4 lines on CPU, first 4947.113 ms, warm 4483.749 ms
+Result: artifacts\phase0\receipt-001.json

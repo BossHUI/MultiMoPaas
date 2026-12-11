@@ -1,0 +1,311 @@
+{
+  "scoring_version": "receipt-dual-v1",
+  "evidence_scorers": [
+    "exact-v1",
+    "fragments-v2"
+  ],
+  "dataset_version": "receipt-amount-holdout-v1",
+  "split": "amount",
+  "manifest_sha256": {
+    "dev": "f50a875f33c3a52b063f84595d4ecd90299f03564e0e3d017aec2c748c5f3815",
+    "frozen": "f415c488d436ab69e1eec4fc60937d00a5eaefc551541899e588922568773bc7",
+    "amount": "968d9d51ec2e5a950e8bf4bb990e13412372a665fa644a4c1ca71bc195273392"
+  },
+  "rules_versions": [
+    "receipt-rules-v2"
+  ],
+  "input_sha256": {
+    "samples.jsonl": "7ab4e30c75cd76890e15e7e89121198ae3a3c91b3f0cbf2bce05f9364977d975",
+    "versions.json": "9391bb36ada732e3c8502713e4b564f31bf9ff513ae243c165f39a487b7e7542"
+  },
+  "scorer_source_sha256": {
+    "receipt_eval_dual.py": "8be180dbb48f57928c308eb5c0248a594a3f5e1cdb61ea20f627107ff41bf1fb",
+    "receipt_eval_data.py": "088549fe63a5b490380894a8aa56daaf947d78aa09cc301e49fb3f66b29ed78c"
+  },
+  "metrics": {
+    "all": {
+      "fields": {
+        "status_and_value": {
+          "correct": 30,
+          "total": 30,
+          "rate": 1.0
+        },
+        "answerable_value": {
+          "correct": 26,
+          "total": 26,
+          "rate": 1.0
+        },
+        "refusal_by_status": {
+          "missing": {
+            "correct": 3,
+            "total": 3,
+            "rate": 1.0
+          },
+          "conflict": {
+            "correct": 1,
+            "total": 1,
+            "rate": 1.0
+          },
+          "unsupported": {
+            "correct": 0,
+            "total": 0,
+            "rate": null
+          }
+        },
+        "evidence": {
+          "exact-v1": {
+            "required_evidence": {
+              "correct": 16,
+              "total": 17,
+              "rate": 0.9411764705882353
+            },
+            "empty_evidence": {
+              "correct": 3,
+              "total": 3,
+              "rate": 1.0
+            },
+            "value_and_evidence": {
+              "correct": 15,
+              "total": 16,
+              "rate": 0.9375
+            }
+          },
+          "fragments-v2": {
+            "required_evidence": {
+              "correct": 17,
+              "total": 17,
+              "rate": 1.0
+            },
+            "empty_evidence": {
+              "correct": 3,
+              "total": 3,
+              "rate": 1.0
+            },
+            "value_and_evidence": {
+              "correct": 16,
+              "total": 16,
+              "rate": 1.0
+            }
+          }
+        },
+        "tax_as_total": {
+          "cases": 0,
+          "eligible": 0,
+          "sample_ids": []
+        }
+      },
+      "questions": {
+        "status_and_value": {
+          "correct": 20,
+          "total": 20,
+          "rate": 1.0
+        },
+        "answerable_value": {
+          "correct": 16,
+          "total": 16,
+          "rate": 1.0
+        },
+        "refusal_by_status": {
+          "missing": {
+            "correct": 3,
+            "total": 3,
+            "rate": 1.0
+          },
+          "conflict": {
+            "correct": 1,
+            "total": 1,
+            "rate": 1.0
+          },
+          "unsupported": {
+            "correct": 0,
+            "total": 0,
+            "rate": null
+          }
+        },
+        "evidence": {
+          "exact-v1": {
+            "required_evidence": {
+              "correct": 16,
+              "total": 17,
+              "rate": 0.9411764705882353
+            },
+            "empty_evidence": {
+              "correct": 3,
+              "total": 3,
+              "rate": 1.0
+            },
+            "value_and_evidence": {
+              "correct": 15,
+              "total": 16,
+              "rate": 0.9375
+            }
+          },
+          "fragments-v2": {
+            "required_evidence": {
+              "correct": 17,
+              "total": 17,
+              "rate": 1.0
+            },
+            "empty_evidence": {
+              "correct": 3,
+              "total": 3,
+              "rate": 1.0
+            },
+            "value_and_evidence": {
+              "correct": 16,
+              "total": 16,
+              "rate": 1.0
+            }
+          }
+        },
+        "tax_as_total": {
+          "cases": 0,
+          "eligible": 0,
+          "sample_ids": []
+        }
+      }
+    },
+    "amount": {
+      "fields": {
+        "status_and_value": {
+          "correct": 30,
+          "total": 30,
+          "rate": 1.0
+        },
+        "answerable_value": {
+          "correct": 26,
+          "total": 26,
+          "rate": 1.0
+        },
+        "refusal_by_status": {
+          "missing": {
+            "correct": 3,
+            "total": 3,
+            "rate": 1.0
+          },
+          "conflict": {
+            "correct": 1,
+            "total": 1,
+            "rate": 1.0
+          },
+          "unsupported": {
+            "correct": 0,
+            "total": 0,
+            "rate": null
+          }
+        },
+        "evidence": {
+          "exact-v1": {
+            "required_evidence": {
+              "correct": 16,
+              "total": 17,
+              "rate": 0.9411764705882353
+            },
+            "empty_evidence": {
+              "correct": 3,
+              "total": 3,
+              "rate": 1.0
+            },
+            "value_and_evidence": {
+              "correct": 15,
+              "total": 16,
+              "rate": 0.9375
+            }
+          },
+          "fragments-v2": {
+            "required_evidence": {
+              "correct": 17,
+              "total": 17,
+              "rate": 1.0
+            },
+            "empty_evidence": {
+              "correct": 3,
+              "total": 3,
+              "rate": 1.0
+            },
+            "value_and_evidence": {
+              "correct": 16,
+              "total": 16,
+              "rate": 1.0
+            }
+          }
+        },
+        "tax_as_total": {
+          "cases": 0,
+          "eligible": 0,
+          "sample_ids": []
+        }
+      },
+      "questions": {
+        "status_and_value": {
+          "correct": 20,
+          "total": 20,
+          "rate": 1.0
+        },
+        "answerable_value": {
+          "correct": 16,
+          "total": 16,
+          "rate": 1.0
+        },
+        "refusal_by_status": {
+          "missing": {
+            "correct": 3,
+            "total": 3,
+            "rate": 1.0
+          },
+          "conflict": {
+            "correct": 1,
+            "total": 1,
+            "rate": 1.0
+          },
+          "unsupported": {
+            "correct": 0,
+            "total": 0,
+            "rate": null
+          }
+        },
+        "evidence": {
+          "exact-v1": {
+            "required_evidence": {
+              "correct": 16,
+              "total": 17,
+              "rate": 0.9411764705882353
+            },
+            "empty_evidence": {
+              "correct": 3,
+              "total": 3,
+              "rate": 1.0
+            },
+            "value_and_evidence": {
+              "correct": 15,
+              "total": 16,
+              "rate": 0.9375
+            }
+          },
+          "fragments-v2": {
+            "required_evidence": {
+              "correct": 17,
+              "total": 17,
+              "rate": 1.0
+            },
+            "empty_evidence": {
+              "correct": 3,
+              "total": 3,
+              "rate": 1.0
+            },
+            "value_and_evidence": {
+              "correct": 16,
+              "total": 16,
+              "rate": 1.0
+            }
+          }
+        },
+        "tax_as_total": {
+          "cases": 0,
+          "eligible": 0,
+          "sample_ids": []
+        }
+      }
+    }
+  }
+}

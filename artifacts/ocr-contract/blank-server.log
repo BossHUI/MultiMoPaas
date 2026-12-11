@@ -1,0 +1,20 @@
+INFO:     Started server process [44668]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:62463 (Press CTRL+C to quit)
+INFO:     {"request_id": "0a062bb1-0323-4423-9b2a-a9d442bc9a33", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 2.726, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:53183 - "GET /health HTTP/1.1" 200 OK
+INFO: Could not find files for the given pattern(s).
+C:\Users\boss7\Desktop\MultiMoPaaS\.conda-stage5\Lib\site-packages\paddle\utils\cpp_extension\extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+No model hoster is available! Please check your network connection to one of the following model hosts: HuggingFace (https://huggingface.co), ModelScope (https://modelscope.cn), AIStudio (https://aistudio.baidu.com), or BOS (https://paddle-model-ecology.bj.bcebos.com). Otherwise, only local models can be used.
+Creating model: ('PP-OCRv5_mobile_det', 'C:\\Users\\boss7\\Desktop\\MultiMoPaaS\\.ocr-models\\PP-OCRv5_mobile_det_infer')
+Creating model: ('PP-OCRv5_mobile_rec', 'C:\\Users\\boss7\\Desktop\\MultiMoPaaS\\.ocr-models\\PP-OCRv5_mobile_rec_infer')
+INFO:     {"request_id": "942e69dd-eff0-4cbd-98f3-4f842bea69b9", "scene": "upload", "document_id": "225c3f13-3b42-455e-961c-d50a7cd9148f", "backend": "paddle_cpu", "status": 201, "latency_ms": 17519.197, "ocr_ms": 17470.663, "ocr_predict_calls": 1, "failure": null}
+INFO:     127.0.0.1:53183 - "POST /v1/documents HTTP/1.1" 201 Created
+INFO:     {"request_id": "f06e77fa-6087-4e70-9712-9559bbed1015", "scene": "fields", "document_id": "225c3f13-3b42-455e-961c-d50a7cd9148f", "backend": "sqlite", "status": 200, "latency_ms": 31.021, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:53183 - "GET /v1/documents/225c3f13-3b42-455e-961c-d50a7cd9148f/fields HTTP/1.1" 200 OK
+INFO:     {"request_id": "d2aa15a7-8cc0-4dbf-8fae-0730aab353ea", "scene": "questions", "document_id": "225c3f13-3b42-455e-961c-d50a7cd9148f", "backend": "sqlite", "status": 200, "latency_ms": 26.935, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:53183 - "POST /v1/documents/225c3f13-3b42-455e-961c-d50a7cd9148f/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "a2c38e7c-eaae-4289-9ae7-a9e2d5e9dacd", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 2.1, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:53183 - "GET /health HTTP/1.1" 200 OK

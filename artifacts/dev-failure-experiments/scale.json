@@ -1,0 +1,1102 @@
+{
+  "host": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel(R) Core(TM) i7-14700HX",
+    "logical_cpus": 28,
+    "ram_bytes": 16886714368
+  },
+  "concurrency": 1,
+  "rules_version": "receipt-rules-v3",
+  "ocr_runtime_matched_except_scale": true,
+  "warmup": {
+    "cold_uploads": 1,
+    "warmup_uploads": 1,
+    "image_sha256": "1daa9c6bf063a12e395931b00f5157fe8e08adc66a14b66500d973a8860d69a8"
+  },
+  "scale": {
+    "baseline": 1,
+    "candidate": 2,
+    "kernel": "LANCZOS",
+    "repetitions": 2,
+    "samples": [
+      "cord-v2-test-013",
+      "cord-v2-test-020"
+    ]
+  },
+  "arms": {
+    "baseline": {
+      "timing": {
+        "factor": 1,
+        "windows_peak_working_set_bytes": 742535168,
+        "ocr_calls_including_warmup": 6,
+        "runtimes_by_ocr_version": {
+          "pp-ocrv5-mobile:eca40717bc232920a1cc40d544e76ddb1da84d2c68cde7f080d37b450b9a0328": {
+            "model_files_sha256": {
+              "PP-OCRv5_mobile_det": {
+                "inference.json": "05feef1acb00aa4cd7362b15f7f501fc4f99d7b1fa73c1c871e0c7b1504b0f5c",
+                "inference.pdiparams": "afa1820cb16c1fd0dad589d0f8b389139061c1ef6d68019685fd07be997dda5b",
+                "inference.yml": "98069072e1b6b37d727fd9d9f11725faa46d6ea0de012f2ed26caea011c37699"
+              },
+              "PP-OCRv5_mobile_rec": {
+                "inference.json": "24587345250c7332d0fc6f9a44e794d078cdaeb64c302fef906f325619de2569",
+                "inference.pdiparams": "2460da90875937c94db97eba74ae3d9e5d4c4c57c42f1f41531c09a26bcc771a",
+                "inference.yml": "5dfeb2777f6d0db8177d8128a8acfcf6e6276dc4ac73ea3bf0dc06d6a5e85d8e"
+              }
+            },
+            "runtime": {
+              "python": "3.12.16",
+              "paddlepaddle": "3.2.0",
+              "paddleocr": "3.3.2",
+              "paddlex": "3.3.10",
+              "Pillow": "12.2.0",
+              "device": "cpu",
+              "cuda_build": false,
+              "cpu_threads": 4,
+              "mkldnn": false,
+              "experiment_scale": 1,
+              "experiment_raster": "upright-rgb-to-bgr-lanczos-v1"
+            },
+            "preprocessing": "original-image-v1"
+          }
+        },
+        "timings": {
+          "upload": {
+            "planned": 4,
+            "attempted": 4,
+            "successful": 4,
+            "errors": 0,
+            "skipped": 0,
+            "p50_ms": 23742.087699996773,
+            "p95_ms": 36861.961500006146,
+            "serial_success_per_second": 0.04059473894680007
+          },
+          "fields": {
+            "planned": 4,
+            "attempted": 4,
+            "successful": 4,
+            "errors": 0,
+            "skipped": 0,
+            "p50_ms": 26.62170000257902,
+            "p95_ms": 33.55540000484325,
+            "serial_success_per_second": 36.764874834342635
+          },
+          "questions": {
+            "planned": 8,
+            "attempted": 8,
+            "successful": 8,
+            "errors": 0,
+            "skipped": 0,
+            "p50_ms": 28.001500002574176,
+            "p95_ms": 34.222899994347245,
+            "serial_success_per_second": 40.23756256961634
+          }
+        },
+        "warmup_upload_ms": [
+          29901.248399997712,
+          4637.921600005939
+        ]
+      },
+      "scoring": {
+        "fields": {
+          "status_and_value": {
+            "correct": 0,
+            "total": 4,
+            "rate": 0.0
+          },
+          "answerable_value": {
+            "correct": 0,
+            "total": 4,
+            "rate": 0.0
+          },
+          "refusal_by_status": {
+            "missing": {
+              "correct": 0,
+              "total": 0,
+              "rate": null
+            },
+            "conflict": {
+              "correct": 0,
+              "total": 0,
+              "rate": null
+            },
+            "unsupported": {
+              "correct": 0,
+              "total": 0,
+              "rate": null
+            }
+          },
+          "evidence": {
+            "exact-v1": {
+              "required_evidence": {
+                "correct": 0,
+                "total": 4,
+                "rate": 0.0
+              },
+              "empty_evidence": {
+                "correct": 0,
+                "total": 0,
+                "rate": null
+              },
+              "value_and_evidence": {
+                "correct": 0,
+                "total": 4,
+                "rate": 0.0
+              }
+            },
+            "fragments-v2": {
+              "required_evidence": {
+                "correct": 0,
+                "total": 4,
+                "rate": 0.0
+              },
+              "empty_evidence": {
+                "correct": 0,
+                "total": 0,
+                "rate": null
+              },
+              "value_and_evidence": {
+                "correct": 0,
+                "total": 4,
+                "rate": 0.0
+              }
+            }
+          },
+          "tax_as_total": {
+            "cases": 0,
+            "eligible": 4,
+            "sample_ids": []
+          }
+        },
+        "questions": {
+          "status_and_value": {
+            "correct": 4,
+            "total": 8,
+            "rate": 0.5
+          },
+          "answerable_value": {
+            "correct": 0,
+            "total": 4,
+            "rate": 0.0
+          },
+          "refusal_by_status": {
+            "missing": {
+              "correct": 0,
+              "total": 0,
+              "rate": null
+            },
+            "conflict": {
+              "correct": 0,
+              "total": 0,
+              "rate": null
+            },
+            "unsupported": {
+              "correct": 4,
+              "total": 4,
+              "rate": 1.0
+            }
+          },
+          "evidence": {
+            "exact-v1": {
+              "required_evidence": {
+                "correct": 0,
+                "total": 4,
+                "rate": 0.0
+              },
+              "empty_evidence": {
+                "correct": 4,
+                "total": 4,
+                "rate": 1.0
+              },
+              "value_and_evidence": {
+                "correct": 0,
+                "total": 4,
+                "rate": 0.0
+              }
+            },
+            "fragments-v2": {
+              "required_evidence": {
+                "correct": 0,
+                "total": 4,
+                "rate": 0.0
+              },
+              "empty_evidence": {
+                "correct": 4,
+                "total": 4,
+                "rate": 1.0
+              },
+              "value_and_evidence": {
+                "correct": 0,
+                "total": 4,
+                "rate": 0.0
+              }
+            }
+          },
+          "tax_as_total": {
+            "cases": 0,
+            "eligible": 4,
+            "sample_ids": []
+          }
+        }
+      }
+    },
+    "candidate": {
+      "timing": {
+        "factor": 2,
+        "windows_peak_working_set_bytes": 1788583936,
+        "ocr_calls_including_warmup": 6,
+        "runtimes_by_ocr_version": {
+          "pp-ocrv5-mobile:e6a5dbf6a4b716a0e3f60eb4329787e6be62ed6252ee09c83e2c7c382f36b3ec": {
+            "model_files_sha256": {
+              "PP-OCRv5_mobile_det": {
+                "inference.json": "05feef1acb00aa4cd7362b15f7f501fc4f99d7b1fa73c1c871e0c7b1504b0f5c",
+                "inference.pdiparams": "afa1820cb16c1fd0dad589d0f8b389139061c1ef6d68019685fd07be997dda5b",
+                "inference.yml": "98069072e1b6b37d727fd9d9f11725faa46d6ea0de012f2ed26caea011c37699"
+              },
+              "PP-OCRv5_mobile_rec": {
+                "inference.json": "24587345250c7332d0fc6f9a44e794d078cdaeb64c302fef906f325619de2569",
+                "inference.pdiparams": "2460da90875937c94db97eba74ae3d9e5d4c4c57c42f1f41531c09a26bcc771a",
+                "inference.yml": "5dfeb2777f6d0db8177d8128a8acfcf6e6276dc4ac73ea3bf0dc06d6a5e85d8e"
+              }
+            },
+            "runtime": {
+              "python": "3.12.16",
+              "paddlepaddle": "3.2.0",
+              "paddleocr": "3.3.2",
+              "paddlex": "3.3.10",
+              "Pillow": "12.2.0",
+              "device": "cpu",
+              "cuda_build": false,
+              "cpu_threads": 4,
+              "mkldnn": false,
+              "experiment_scale": 2,
+              "experiment_raster": "upright-rgb-to-bgr-lanczos-v1"
+            },
+            "preprocessing": "original-image-v1"
+          }
+        },
+        "timings": {
+          "upload": {
+            "planned": 4,
+            "attempted": 4,
+            "successful": 4,
+            "errors": 0,
+            "skipped": 0,
+            "p50_ms": 40206.89929999935,
+            "p95_ms": 51938.85509998654,
+            "serial_success_per_second": 0.02188681105001287
+          },
+          "fields": {
+            "planned": 4,
+            "attempted": 4,
+            "successful": 4,
+            "errors": 0,
+            "skipped": 0,
+            "p50_ms": 28.139699992607348,
+            "p95_ms": 41.19160000118427,
+            "serial_success_per_second": 32.44554218981766
+          },
+          "questions": {
+            "planned": 8,
+            "attempted": 8,
+            "successful": 8,
+            "errors": 0,
+            "skipped": 0,
+            "p50_ms": 25.687299988931045,
+            "p95_ms": 32.51869999803603,
+            "serial_success_per_second": 37.16430758741582
+          }
+        },
+        "warmup_upload_ms": [
+          22007.405399999698,
+          7090.782200000831
+        ]
+      },
+      "scoring": {
+        "fields": {
+          "status_and_value": {
+            "correct": 0,
+            "total": 4,
+            "rate": 0.0
+          },
+          "answerable_value": {
+            "correct": 0,
+            "total": 4,
+            "rate": 0.0
+          },
+          "refusal_by_status": {
+            "missing": {
+              "correct": 0,
+              "total": 0,
+              "rate": null
+            },
+            "conflict": {
+              "correct": 0,
+              "total": 0,
+              "rate": null
+            },
+            "unsupported": {
+              "correct": 0,
+              "total": 0,
+              "rate": null
+            }
+          },
+          "evidence": {
+            "exact-v1": {
+              "required_evidence": {
+                "correct": 0,
+                "total": 4,
+                "rate": 0.0
+              },
+              "empty_evidence": {
+                "correct": 0,
+                "total": 0,
+                "rate": null
+              },
+              "value_and_evidence": {
+                "correct": 0,
+                "total": 4,
+                "rate": 0.0
+              }
+            },
+            "fragments-v2": {
+              "required_evidence": {
+                "correct": 0,
+                "total": 4,
+                "rate": 0.0
+              },
+              "empty_evidence": {
+                "correct": 0,
+                "total": 0,
+                "rate": null
+              },
+              "value_and_evidence": {
+                "correct": 0,
+                "total": 4,
+                "rate": 0.0
+              }
+            }
+          },
+          "tax_as_total": {
+            "cases": 0,
+            "eligible": 4,
+            "sample_ids": []
+          }
+        },
+        "questions": {
+          "status_and_value": {
+            "correct": 4,
+            "total": 8,
+            "rate": 0.5
+          },
+          "answerable_value": {
+            "correct": 0,
+            "total": 4,
+            "rate": 0.0
+          },
+          "refusal_by_status": {
+            "missing": {
+              "correct": 0,
+              "total": 0,
+              "rate": null
+            },
+            "conflict": {
+              "correct": 0,
+              "total": 0,
+              "rate": null
+            },
+            "unsupported": {
+              "correct": 4,
+              "total": 4,
+              "rate": 1.0
+            }
+          },
+          "evidence": {
+            "exact-v1": {
+              "required_evidence": {
+                "correct": 0,
+                "total": 4,
+                "rate": 0.0
+              },
+              "empty_evidence": {
+                "correct": 4,
+                "total": 4,
+                "rate": 1.0
+              },
+              "value_and_evidence": {
+                "correct": 0,
+                "total": 4,
+                "rate": 0.0
+              }
+            },
+            "fragments-v2": {
+              "required_evidence": {
+                "correct": 0,
+                "total": 4,
+                "rate": 0.0
+              },
+              "empty_evidence": {
+                "correct": 4,
+                "total": 4,
+                "rate": 1.0
+              },
+              "value_and_evidence": {
+                "correct": 0,
+                "total": 4,
+                "rate": 0.0
+              }
+            }
+          },
+          "tax_as_total": {
+            "cases": 0,
+            "eligible": 4,
+            "sample_ids": []
+          }
+        }
+      }
+    }
+  },
+  "paired_samples": [
+    {
+      "id": "cord-v2-test-013",
+      "image_sha256": "ca4bf89562b3f55c2c91968ca221a629e48386744a5322596d9c7345648ada13",
+      "repeat": 1,
+      "original_size": [
+        864,
+        1296
+      ],
+      "baseline": {
+        "ocr_input_size": [
+          864,
+          1296
+        ],
+        "http_status": 201,
+        "upload_ms": 32931.65699999372,
+        "amount_region": {
+          "gold_amount_box": [
+            609,
+            768,
+            698,
+            797
+          ],
+          "fragments": [
+            {
+              "line_index": 25,
+              "text": "51.300D",
+              "bbox": [
+                606,
+                758,
+                727,
+                802
+              ],
+              "matches_gold_amount": false
+            }
+          ],
+          "has_gold_amount": false
+        },
+        "score": {
+          "id": "cord-v2-test-013",
+          "split": "dev",
+          "fields": {
+            "total_including_tax": {
+              "target": "total_including_tax",
+              "expected_status": "ok",
+              "actual_status": "missing",
+              "status_and_value_correct": false,
+              "required_evidence": true,
+              "evidence_correct": {
+                "exact-v1": false,
+                "fragments-v2": false
+              },
+              "tax_as_total": false
+            }
+          },
+          "questions": [
+            {
+              "index": 0,
+              "target": "total_including_tax",
+              "expected_status": "ok",
+              "actual_status": "missing",
+              "status_and_value_correct": false,
+              "required_evidence": true,
+              "evidence_correct": {
+                "exact-v1": false,
+                "fragments-v2": false
+              },
+              "tax_as_total": false
+            },
+            {
+              "index": 1,
+              "target": null,
+              "expected_status": "unsupported",
+              "actual_status": "unsupported",
+              "status_and_value_correct": true,
+              "required_evidence": false,
+              "evidence_correct": {
+                "exact-v1": true,
+                "fragments-v2": true
+              },
+              "tax_as_total": null
+            }
+          ]
+        }
+      },
+      "candidate": {
+        "ocr_input_size": [
+          1728,
+          2592
+        ],
+        "http_status": 201,
+        "upload_ms": 40206.89929999935,
+        "amount_region": {
+          "gold_amount_box": [
+            609,
+            768,
+            698,
+            797
+          ],
+          "fragments": [
+            {
+              "line_index": 23,
+              "text": "51.3002",
+              "bbox": [
+                606,
+                760,
+                719,
+                802
+              ],
+              "matches_gold_amount": false
+            }
+          ],
+          "has_gold_amount": false
+        },
+        "score": {
+          "id": "cord-v2-test-013",
+          "split": "dev",
+          "fields": {
+            "total_including_tax": {
+              "target": "total_including_tax",
+              "expected_status": "ok",
+              "actual_status": "missing",
+              "status_and_value_correct": false,
+              "required_evidence": true,
+              "evidence_correct": {
+                "exact-v1": false,
+                "fragments-v2": false
+              },
+              "tax_as_total": false
+            }
+          },
+          "questions": [
+            {
+              "index": 0,
+              "target": "total_including_tax",
+              "expected_status": "ok",
+              "actual_status": "missing",
+              "status_and_value_correct": false,
+              "required_evidence": true,
+              "evidence_correct": {
+                "exact-v1": false,
+                "fragments-v2": false
+              },
+              "tax_as_total": false
+            },
+            {
+              "index": 1,
+              "target": null,
+              "expected_status": "unsupported",
+              "actual_status": "unsupported",
+              "status_and_value_correct": true,
+              "required_evidence": false,
+              "evidence_correct": {
+                "exact-v1": true,
+                "fragments-v2": true
+              },
+              "tax_as_total": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "cord-v2-test-020",
+      "image_sha256": "6213439292eb4c2ad7e04afab6bb5bc7d1d5925d18dc392c36f233d394ca7c19",
+      "repeat": 1,
+      "original_size": [
+        864,
+        1296
+      ],
+      "baseline": {
+        "ocr_input_size": [
+          864,
+          1296
+        ],
+        "http_status": 201,
+        "upload_ms": 23742.087699996773,
+        "amount_region": {
+          "gold_amount_box": [
+            558,
+            920,
+            784,
+            958
+          ],
+          "fragments": [
+            {
+              "line_index": 21,
+              "text": "7",
+              "bbox": [
+                553,
+                911,
+                661,
+                960
+              ],
+              "matches_gold_amount": false
+            },
+            {
+              "line_index": 22,
+              "text": "009",
+              "bbox": [
+                674,
+                914,
+                785,
+                959
+              ],
+              "matches_gold_amount": false
+            }
+          ],
+          "has_gold_amount": false
+        },
+        "score": {
+          "id": "cord-v2-test-020",
+          "split": "dev",
+          "fields": {
+            "total_including_tax": {
+              "target": "total_including_tax",
+              "expected_status": "ok",
+              "actual_status": "missing",
+              "status_and_value_correct": false,
+              "required_evidence": true,
+              "evidence_correct": {
+                "exact-v1": false,
+                "fragments-v2": false
+              },
+              "tax_as_total": false
+            }
+          },
+          "questions": [
+            {
+              "index": 0,
+              "target": "total_including_tax",
+              "expected_status": "ok",
+              "actual_status": "missing",
+              "status_and_value_correct": false,
+              "required_evidence": true,
+              "evidence_correct": {
+                "exact-v1": false,
+                "fragments-v2": false
+              },
+              "tax_as_total": false
+            },
+            {
+              "index": 1,
+              "target": null,
+              "expected_status": "unsupported",
+              "actual_status": "unsupported",
+              "status_and_value_correct": true,
+              "required_evidence": false,
+              "evidence_correct": {
+                "exact-v1": true,
+                "fragments-v2": true
+              },
+              "tax_as_total": null
+            }
+          ]
+        }
+      },
+      "candidate": {
+        "ocr_input_size": [
+          1728,
+          2592
+        ],
+        "http_status": 201,
+        "upload_ms": 51938.85509998654,
+        "amount_region": {
+          "gold_amount_box": [
+            558,
+            920,
+            784,
+            958
+          ],
+          "fragments": [],
+          "has_gold_amount": false
+        },
+        "score": {
+          "id": "cord-v2-test-020",
+          "split": "dev",
+          "fields": {
+            "total_including_tax": {
+              "target": "total_including_tax",
+              "expected_status": "ok",
+              "actual_status": "missing",
+              "status_and_value_correct": false,
+              "required_evidence": true,
+              "evidence_correct": {
+                "exact-v1": false,
+                "fragments-v2": false
+              },
+              "tax_as_total": false
+            }
+          },
+          "questions": [
+            {
+              "index": 0,
+              "target": "total_including_tax",
+              "expected_status": "ok",
+              "actual_status": "missing",
+              "status_and_value_correct": false,
+              "required_evidence": true,
+              "evidence_correct": {
+                "exact-v1": false,
+                "fragments-v2": false
+              },
+              "tax_as_total": false
+            },
+            {
+              "index": 1,
+              "target": null,
+              "expected_status": "unsupported",
+              "actual_status": "unsupported",
+              "status_and_value_correct": true,
+              "required_evidence": false,
+              "evidence_correct": {
+                "exact-v1": true,
+                "fragments-v2": true
+              },
+              "tax_as_total": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "cord-v2-test-013",
+      "image_sha256": "ca4bf89562b3f55c2c91968ca221a629e48386744a5322596d9c7345648ada13",
+      "repeat": 2,
+      "original_size": [
+        864,
+        1296
+      ],
+      "baseline": {
+        "ocr_input_size": [
+          864,
+          1296
+        ],
+        "http_status": 201,
+        "upload_ms": 36861.961500006146,
+        "amount_region": {
+          "gold_amount_box": [
+            609,
+            768,
+            698,
+            797
+          ],
+          "fragments": [
+            {
+              "line_index": 25,
+              "text": "51.300D",
+              "bbox": [
+                606,
+                758,
+                727,
+                802
+              ],
+              "matches_gold_amount": false
+            }
+          ],
+          "has_gold_amount": false
+        },
+        "score": {
+          "id": "cord-v2-test-013",
+          "split": "dev",
+          "fields": {
+            "total_including_tax": {
+              "target": "total_including_tax",
+              "expected_status": "ok",
+              "actual_status": "missing",
+              "status_and_value_correct": false,
+              "required_evidence": true,
+              "evidence_correct": {
+                "exact-v1": false,
+                "fragments-v2": false
+              },
+              "tax_as_total": false
+            }
+          },
+          "questions": [
+            {
+              "index": 0,
+              "target": "total_including_tax",
+              "expected_status": "ok",
+              "actual_status": "missing",
+              "status_and_value_correct": false,
+              "required_evidence": true,
+              "evidence_correct": {
+                "exact-v1": false,
+                "fragments-v2": false
+              },
+              "tax_as_total": false
+            },
+            {
+              "index": 1,
+              "target": null,
+              "expected_status": "unsupported",
+              "actual_status": "unsupported",
+              "status_and_value_correct": true,
+              "required_evidence": false,
+              "evidence_correct": {
+                "exact-v1": true,
+                "fragments-v2": true
+              },
+              "tax_as_total": null
+            }
+          ]
+        }
+      },
+      "candidate": {
+        "ocr_input_size": [
+          1728,
+          2592
+        ],
+        "http_status": 201,
+        "upload_ms": 39324.295400001574,
+        "amount_region": {
+          "gold_amount_box": [
+            609,
+            768,
+            698,
+            797
+          ],
+          "fragments": [
+            {
+              "line_index": 23,
+              "text": "51.3002",
+              "bbox": [
+                606,
+                760,
+                719,
+                802
+              ],
+              "matches_gold_amount": false
+            }
+          ],
+          "has_gold_amount": false
+        },
+        "score": {
+          "id": "cord-v2-test-013",
+          "split": "dev",
+          "fields": {
+            "total_including_tax": {
+              "target": "total_including_tax",
+              "expected_status": "ok",
+              "actual_status": "missing",
+              "status_and_value_correct": false,
+              "required_evidence": true,
+              "evidence_correct": {
+                "exact-v1": false,
+                "fragments-v2": false
+              },
+              "tax_as_total": false
+            }
+          },
+          "questions": [
+            {
+              "index": 0,
+              "target": "total_including_tax",
+              "expected_status": "ok",
+              "actual_status": "missing",
+              "status_and_value_correct": false,
+              "required_evidence": true,
+              "evidence_correct": {
+                "exact-v1": false,
+                "fragments-v2": false
+              },
+              "tax_as_total": false
+            },
+            {
+              "index": 1,
+              "target": null,
+              "expected_status": "unsupported",
+              "actual_status": "unsupported",
+              "status_and_value_correct": true,
+              "required_evidence": false,
+              "evidence_correct": {
+                "exact-v1": true,
+                "fragments-v2": true
+              },
+              "tax_as_total": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "cord-v2-test-020",
+      "image_sha256": "6213439292eb4c2ad7e04afab6bb5bc7d1d5925d18dc392c36f233d394ca7c19",
+      "repeat": 2,
+      "original_size": [
+        864,
+        1296
+      ],
+      "baseline": {
+        "ocr_input_size": [
+          864,
+          1296
+        ],
+        "http_status": 201,
+        "upload_ms": 4999.229699998978,
+        "amount_region": {
+          "gold_amount_box": [
+            558,
+            920,
+            784,
+            958
+          ],
+          "fragments": [
+            {
+              "line_index": 21,
+              "text": "7",
+              "bbox": [
+                553,
+                911,
+                661,
+                960
+              ],
+              "matches_gold_amount": false
+            },
+            {
+              "line_index": 22,
+              "text": "009",
+              "bbox": [
+                674,
+                914,
+                785,
+                959
+              ],
+              "matches_gold_amount": false
+            }
+          ],
+          "has_gold_amount": false
+        },
+        "score": {
+          "id": "cord-v2-test-020",
+          "split": "dev",
+          "fields": {
+            "total_including_tax": {
+              "target": "total_including_tax",
+              "expected_status": "ok",
+              "actual_status": "missing",
+              "status_and_value_correct": false,
+              "required_evidence": true,
+              "evidence_correct": {
+                "exact-v1": false,
+                "fragments-v2": false
+              },
+              "tax_as_total": false
+            }
+          },
+          "questions": [
+            {
+              "index": 0,
+              "target": "total_including_tax",
+              "expected_status": "ok",
+              "actual_status": "missing",
+              "status_and_value_correct": false,
+              "required_evidence": true,
+              "evidence_correct": {
+                "exact-v1": false,
+                "fragments-v2": false
+              },
+              "tax_as_total": false
+            },
+            {
+              "index": 1,
+              "target": null,
+              "expected_status": "unsupported",
+              "actual_status": "unsupported",
+              "status_and_value_correct": true,
+              "required_evidence": false,
+              "evidence_correct": {
+                "exact-v1": true,
+                "fragments-v2": true
+              },
+              "tax_as_total": null
+            }
+          ]
+        }
+      },
+      "candidate": {
+        "ocr_input_size": [
+          1728,
+          2592
+        ],
+        "http_status": 201,
+        "upload_ms": 51288.41560000728,
+        "amount_region": {
+          "gold_amount_box": [
+            558,
+            920,
+            784,
+            958
+          ],
+          "fragments": [],
+          "has_gold_amount": false
+        },
+        "score": {
+          "id": "cord-v2-test-020",
+          "split": "dev",
+          "fields": {
+            "total_including_tax": {
+              "target": "total_including_tax",
+              "expected_status": "ok",
+              "actual_status": "missing",
+              "status_and_value_correct": false,
+              "required_evidence": true,
+              "evidence_correct": {
+                "exact-v1": false,
+                "fragments-v2": false
+              },
+              "tax_as_total": false
+            }
+          },
+          "questions": [
+            {
+              "index": 0,
+              "target": "total_including_tax",
+              "expected_status": "ok",
+              "actual_status": "missing",
+              "status_and_value_correct": false,
+              "required_evidence": true,
+              "evidence_correct": {
+                "exact-v1": false,
+                "fragments-v2": false
+              },
+              "tax_as_total": false
+            },
+            {
+              "index": 1,
+              "target": null,
+              "expected_status": "unsupported",
+              "actual_status": "unsupported",
+              "status_and_value_correct": true,
+              "required_evidence": false,
+              "evidence_correct": {
+                "exact-v1": true,
+                "fragments-v2": true
+              },
+              "tax_as_total": null
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

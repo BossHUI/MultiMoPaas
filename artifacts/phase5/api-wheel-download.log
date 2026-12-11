@@ -1,0 +1,20 @@
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple/
+Collecting fastapi==0.166.0 (from -r requirements-api.txt (line 1))
+  Using cached fastapi-0.166.0-py3-none-any.whl (161 kB)
+Collecting uvicorn==0.56.0 (from -r requirements-api.txt (line 2))
+  Using cached uvicorn-0.56.0-py3-none-any.whl (88 kB)
+Collecting python-multipart==0.0.34 (from -r requirements-api.txt (line 3))
+  Using cached python_multipart-0.0.34-py3-none-any.whl (32 kB)
+Collecting starlette==1.10.0 (from -r requirements-api.txt (line 4))
+  Using cached starlette-1.10.0-py3-none-any.whl (80 kB)
+Collecting annotated-doc==0.0.7 (from -r requirements-api.txt (line 5))
+  Using cached annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+Collecting opentelemetry-api==1.46.1 (from -r requirements-api.txt (line 6))
+  Using cached opentelemetry_api-1.46.1-py3-none-any.whl (65 kB)
+Saved .\.pip-cache\paddle-official\fastapi-0.166.0-py3-none-any.whl
+Saved .\.pip-cache\paddle-official\uvicorn-0.56.0-py3-none-any.whl
+Saved .\.pip-cache\paddle-official\python_multipart-0.0.34-py3-none-any.whl
+Saved .\.pip-cache\paddle-official\starlette-1.10.0-py3-none-any.whl
+Saved .\.pip-cache\paddle-official\annotated_doc-0.0.7-py3-none-any.whl
+Saved .\.pip-cache\paddle-official\opentelemetry_api-1.46.1-py3-none-any.whl
+Successfully downloaded fastapi uvicorn python-multipart starlette annotated-doc opentelemetry-api

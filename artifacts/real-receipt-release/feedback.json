@@ -1,0 +1,12 @@
+{
+  "feedback_id": "52948675-6bab-4560-8fc8-9a8f8d2a3e49",
+  "document_id": "e7f7ab02-4d35-4591-adfb-1d7d4c6c8aef",
+  "request_id": "2d0e245f-9986-4881-9d4d-47348c287b5d",
+  "target_request_id": "d9a6ca71-1154-4ff2-98c0-c1af369ee1ba",
+  "version": "receipt-rules-v1",
+  "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+  "field": "total_including_tax",
+  "correction": "31000.00",
+  "sample_id": "cord-v2-test-005",
+  "http_status": 201
+}

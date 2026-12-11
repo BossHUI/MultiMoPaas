@@ -1,0 +1,13 @@
+{
+  "baseline_rules": "receipt-rules-v3",
+  "candidate_options": {
+    "allow_comma_groups": true,
+    "max_gap_heights": 20
+  },
+  "scorer_id": "receipt-amount-evidence-roles-v1",
+  "manifest_sha256": "61d672aade7dcbb186d1d7d56f241b16619fbeedfd1f6020d9cae52aea02acce",
+  "frozen_on": "2026-12-11",
+  "scorer_sha256": "d46c9a6e41f2264a7f2268f1614301d2ff9f92aa04f938578158538727185605",
+  "receipt_rule_sha256": "d452e09f9151cfd728c9a6448b4751612ff546d8c9be2814eb361d5fb4d6193d",
+  "ocr_adapter_sha256": "cd6e332854d139e3712b129e76ecec98595f488ffe3bd547c16432e4b4741650"
+}

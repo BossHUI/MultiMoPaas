@@ -1,0 +1,180 @@
+{
+  "dataset_version": "receipt-real-cord-splits-v1",
+  "pool_version": "receipt-real-cord-pool-v1",
+  "frozen_on": "2026-12-11",
+  "manifest_hash_method": "sha256-utf8-lf",
+  "manifest_sha256": {
+    "pool": "e7786f6b5ae9846394af94b8c2a067773333a1f4b956350b101287936630a761",
+    "dev": "2ae080730ceab142f53c42a7df563b1b7cf04b9629be854d7573c5806c241999",
+    "frozen": "3091b52c7b3721d3319deb077246138d04f5e42ffc71fff28ed5008a797aeeb3",
+    "lock": "5a64ac0c5d52fd9af71331fa082f16039b164c5c927c5ea67153d3fdc9a5e6a0"
+  },
+  "counts": {
+    "dev": 6,
+    "frozen": 4
+  },
+  "original_counts": {
+    "dev": 6,
+    "frozen": 4
+  },
+  "template_counts": {
+    "dev": 5,
+    "frozen": 4
+  },
+  "annotated_inclusive_totals": {
+    "dev": 3,
+    "frozen": 3
+  },
+  "tag_counts": {
+    "dev": {
+      "discount": 2,
+      "nearby_tax": 4,
+      "same_value_subtotal": 2,
+      "same_value_payment": 5,
+      "dot_thousands": 1,
+      "rounding_zero": 2,
+      "same_template_pair": 2,
+      "shadow": 1,
+      "cash_and_change": 2,
+      "adjacent_amount_columns": 1
+    },
+    "frozen": {
+      "same_value_subtotal": 1,
+      "cash_and_change": 3,
+      "shadow": 1,
+      "adjacent_amount_columns": 3,
+      "nearby_tax": 3,
+      "same_value_payment": 1,
+      "faint_print": 2,
+      "subtotal_labeled_total": 1,
+      "service_charge": 1,
+      "coupon": 1
+    }
+  },
+  "images": [
+    {
+      "id": "cord-v2-test-000",
+      "split": "dev",
+      "original_group": "cord-v2-original:0",
+      "template_group": "cord-ticket-discount-summary",
+      "sha256": "8612d04b70f430f3aef07fbbd5200e382dcc4152b344cc2eff9f735f05a257c8",
+      "pixel_sha256": "3cf0fbdea7b34287641ab8aec415e77a690f7cc764de9dfb2f9cf61fc485d403",
+      "dhash64": "08000717a6341487",
+      "variant": "original",
+      "parent_id": null
+    },
+    {
+      "id": "cord-v2-test-005",
+      "split": "dev",
+      "original_group": "cord-v2-original:5",
+      "template_group": "cord-pos-subttl-pb1-cash",
+      "sha256": "0b63b666b54ea615d1d05733ee2c6fc24f20e1a6c77b333872fa80fff28b2c48",
+      "pixel_sha256": "1ed67fa1429952cc8f240dd9cd13ed6bf0911153430739da12a4d1ed8991a4b7",
+      "dhash64": "81743b232333b6c6",
+      "variant": "original",
+      "parent_id": null
+    },
+    {
+      "id": "cord-v2-test-008",
+      "split": "dev",
+      "original_group": "cord-v2-original:8",
+      "template_group": "cord-pos-pb1-rounding-payment",
+      "sha256": "58716693a6c0733358e66e64d7064a5a845424280bb55f9b5fa137b1af8c92fe",
+      "pixel_sha256": "3ca13de104d2551176c24a6ffdde96886303f70b5b1b6b3cb845747ff11ec606",
+      "dhash64": "5040400000088080",
+      "variant": "original",
+      "parent_id": null
+    },
+    {
+      "id": "cord-v2-test-011",
+      "split": "dev",
+      "original_group": "cord-v2-original:11",
+      "template_group": "cord-pos-compact-cash-change",
+      "sha256": "d92479ab212713e7a65e56aacc5e68c0713597476608cbc394d997971043010b",
+      "pixel_sha256": "6071929f2374338961e07b24749e09fe0779fe5868ac8b47b68b29ec0745db59",
+      "dhash64": "253570d2c0042081",
+      "variant": "original",
+      "parent_id": null
+    },
+    {
+      "id": "cord-v2-test-016",
+      "split": "dev",
+      "original_group": "cord-v2-original:16",
+      "template_group": "cord-pos-pb1-rounding-payment",
+      "sha256": "eef326565b3945217a69afd84c893afdffd03a2f487943661c2423e6d6ec0d7d",
+      "pixel_sha256": "ab9e45da7a0ff7eb1687e3b94dcafb6639c1ce07b9e22b8ebe0171b88d235349",
+      "dhash64": "c02f332b471757f3",
+      "variant": "original",
+      "parent_id": null
+    },
+    {
+      "id": "cord-v2-test-017",
+      "split": "dev",
+      "original_group": "cord-v2-original:17",
+      "template_group": "cord-pos-rp-discount-debit",
+      "sha256": "4322ab5ec4f0b1365e08af0c31288e65e8cbd2c8eb5241adfb329244acbbb30b",
+      "pixel_sha256": "3a24f0227fc2e200d358252ef8feedfd7f773198b718405edde0a55af9238fe4",
+      "dhash64": "4b97960e0e9d9480",
+      "variant": "original",
+      "parent_id": null
+    },
+    {
+      "id": "cord-v2-test-002",
+      "split": "frozen",
+      "original_group": "cord-v2-original:2",
+      "template_group": "cord-pos-sales-items-cash",
+      "sha256": "571ac6af26e75de8c06747a8c536c778f19a4562879090813571eddc74603d34",
+      "pixel_sha256": "21fe62e67b21cc80ddfb76d0034789710f57e309fb8680fc183f111a8e9d3670",
+      "dhash64": "a13f3b39695d56a9",
+      "variant": "original",
+      "parent_id": null
+    },
+    {
+      "id": "cord-v2-test-007",
+      "split": "frozen",
+      "original_group": "cord-v2-original:7",
+      "template_group": "cord-pos-wide-spaced-blue-print",
+      "sha256": "810d3545f4105b19757c4b8b35934a477cde8cd1875302d9092315d2f960ef93",
+      "pixel_sha256": "f0bd540a0aedb463b2640f2800aca5cb008822e9d93008735c22f6dcbc65c56b",
+      "dhash64": "2d2d3d657d517375",
+      "variant": "original",
+      "parent_id": null
+    },
+    {
+      "id": "cord-v2-test-013",
+      "split": "frozen",
+      "original_group": "cord-v2-original:13",
+      "template_group": "cord-pos-dpp-tax-grand-total",
+      "sha256": "ca4bf89562b3f55c2c91968ca221a629e48386744a5322596d9c7345648ada13",
+      "pixel_sha256": "c4a1bae9283530ec012c23acbb7fe7690bdc5107eedf95331a590bf5b1559d59",
+      "dhash64": "f6f2e28202000001",
+      "variant": "original",
+      "parent_id": null
+    },
+    {
+      "id": "cord-v2-test-014",
+      "split": "frozen",
+      "original_group": "cord-v2-original:14",
+      "template_group": "cord-pos-service-pb1-coupon",
+      "sha256": "9dcf1f9f86c909b762767cb07d1cc0db30773d556154ce42e0210f65270ee39d",
+      "pixel_sha256": "7a79a13717319da0725856543e58aa42003c877deafdc23064066b8d88d0a766",
+      "dhash64": "2222a30e3202a2e3",
+      "variant": "original",
+      "parent_id": null
+    }
+  ],
+  "cross_split_overlap": {
+    "original_group": [],
+    "template_group": [],
+    "sha256": [],
+    "pixel_sha256": []
+  },
+  "cross_split_image_pairs": 24,
+  "dhash_max_distance_for_review": 5,
+  "dhash_nearest_cross_split_pair": {
+    "dev": "cord-v2-test-008",
+    "frozen": "cord-v2-test-013",
+    "distance": 18
+  },
+  "dhash_cross_split_flags": []
+}

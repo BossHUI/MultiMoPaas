@@ -1,0 +1,24 @@
+{
+  "cold_first_upload": {
+    "ok": true,
+    "status": 201,
+    "latency_ms": 15776.183700188994,
+    "request_id": "69fce8c8-ee6a-41cc-8525-0164b20d817c",
+    "body": {
+      "document_id": "1b54ab13-29e7-414d-83b1-5a4a39692a4d",
+      "request_id": "69fce8c8-ee6a-41cc-8525-0164b20d817c",
+      "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2"
+    }
+  },
+  "warmup_upload": {
+    "ok": true,
+    "status": 201,
+    "latency_ms": 4548.478700220585,
+    "request_id": "bc0153a6-dafd-4280-aea0-0775e26540b8",
+    "body": {
+      "document_id": "52557197-cbcc-4731-ad17-9ba0cd7dc02c",
+      "request_id": "bc0153a6-dafd-4280-aea0-0775e26540b8",
+      "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2"
+    }
+  }
+}

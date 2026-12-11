@@ -1,0 +1,551 @@
+{
+  "health_before": {
+    "http_status": 200,
+    "body": {
+      "status": "ok",
+      "request_id": "0004ac48-44a0-4eb7-9b66-9eca00da3bb3",
+      "ocr_predict_calls": 0
+    }
+  },
+  "upload": {
+    "http_status": 201,
+    "body": {
+      "document_id": "f497ef11-e39b-47d0-bc78-c42a4dd6918e",
+      "request_id": "57318650-27e5-457c-b8a1-bac48976530b",
+      "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2"
+    }
+  },
+  "fields": {
+    "http_status": 200,
+    "body": {
+      "request_id": "fabd7ed9-e62e-4877-b401-18ee9d2154e7",
+      "document_id": "f497ef11-e39b-47d0-bc78-c42a4dd6918e",
+      "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+      "version": "receipt-rules-v1",
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-12-10",
+          "evidence": [
+            {
+              "line_index": 2,
+              "line": {
+                "text": "DATE: 2026-12-10",
+                "confidence": 0.9946292638778687,
+                "polygon": [
+                  [
+                    42,
+                    172
+                  ],
+                  [
+                    394,
+                    172
+                  ],
+                  [
+                    394,
+                    217
+                  ],
+                  [
+                    42,
+                    217
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "DEMO-001",
+          "evidence": [
+            {
+              "line_index": 1,
+              "line": {
+                "text": "ID: DEMO-001",
+                "confidence": 0.9666679501533508,
+                "polygon": [
+                  [
+                    44,
+                    104
+                  ],
+                  [
+                    319,
+                    104
+                  ],
+                  [
+                    319,
+                    146
+                  ],
+                  [
+                    44,
+                    146
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "128.50",
+          "evidence": [
+            {
+              "line_index": 3,
+              "line": {
+                "text": "TOTAL: 128.50",
+                "confidence": 0.9638445973396301,
+                "polygon": [
+                  [
+                    42,
+                    242
+                  ],
+                  [
+                    334,
+                    242
+                  ],
+                  [
+                    334,
+                    288
+                  ],
+                  [
+                    42,
+                    288
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "question": {
+    "http_status": 200,
+    "body": {
+      "request_id": "07646ec4-aae8-4dd9-95e7-326dd2123bf2",
+      "document_id": "f497ef11-e39b-47d0-bc78-c42a4dd6918e",
+      "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+      "version": "receipt-rules-v1",
+      "status": "ok",
+      "field": "total_including_tax",
+      "answer": "128.50",
+      "evidence": [
+        {
+          "line_index": 3,
+          "line": {
+            "text": "TOTAL: 128.50",
+            "confidence": 0.9638445973396301,
+            "polygon": [
+              [
+                42,
+                242
+              ],
+              [
+                334,
+                242
+              ],
+              [
+                334,
+                288
+              ],
+              [
+                42,
+                288
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "field_feedback": {
+    "http_status": 201,
+    "body": {
+      "feedback_id": "52ab4b72-3b24-42dc-9e17-f73fd8d9b776",
+      "document_id": "f497ef11-e39b-47d0-bc78-c42a4dd6918e",
+      "request_id": "10e18a42-6146-4d43-aeb3-9d2695da6cb7",
+      "target_request_id": "fabd7ed9-e62e-4877-b401-18ee9d2154e7",
+      "version": "receipt-rules-v1",
+      "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2"
+    }
+  },
+  "answer_feedback": {
+    "http_status": 201,
+    "body": {
+      "feedback_id": "1a86b255-ffdf-4379-b84f-c424b1bb0358",
+      "document_id": "f497ef11-e39b-47d0-bc78-c42a4dd6918e",
+      "request_id": "9b79592f-1f68-44f9-b0c1-983b0803c990",
+      "target_request_id": "07646ec4-aae8-4dd9-95e7-326dd2123bf2",
+      "version": "receipt-rules-v1",
+      "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2"
+    }
+  },
+  "invalid_image": {
+    "http_status": 415,
+    "body": {
+      "request_id": "78865a69-9b56-4eab-8502-f548e67c738a",
+      "error": {
+        "code": "invalid_image",
+        "message": "Uploaded bytes could not be decoded as an image."
+      }
+    }
+  },
+  "oversize_file": {
+    "http_status": 413,
+    "body": {
+      "request_id": "1fe989dc-e684-49c0-b39a-69893878da04",
+      "error": {
+        "code": "image_too_large",
+        "message": "Image exceeds the 8 MiB file limit."
+      }
+    }
+  },
+  "oversize_body": {
+    "http_status": 413,
+    "body": {
+      "request_id": "5799237e-b3b8-4aa7-a4f3-3f7fa3f0a86a",
+      "error": {
+        "code": "body_too_large",
+        "message": "Request body exceeds the endpoint limit."
+      }
+    }
+  },
+  "oversize_chunked_body": {
+    "http_status": 413,
+    "body": {
+      "request_id": "7671a802-fda8-4b36-9532-f61467e1cc6c",
+      "error": {
+        "code": "body_too_large",
+        "message": "Request body exceeds the endpoint limit."
+      }
+    }
+  },
+  "oversize_pixels": {
+    "http_status": 413,
+    "body": {
+      "request_id": "eb8b1b0a-2b73-483e-8416-f99cb02c62f0",
+      "error": {
+        "code": "image_too_large",
+        "message": "Image exceeds the 16,000,000-pixel limit."
+      }
+    }
+  },
+  "missing_document": {
+    "http_status": 404,
+    "body": {
+      "request_id": "15b7b633-d971-45d0-91a1-421444baab66",
+      "error": {
+        "code": "document_not_found",
+        "message": "No document matches that ID."
+      }
+    }
+  },
+  "missing_document_question": {
+    "http_status": 404,
+    "body": {
+      "request_id": "d3d79cf4-8052-4e71-b93a-c4be09502a0c",
+      "error": {
+        "code": "document_not_found",
+        "message": "No document matches that ID."
+      }
+    }
+  },
+  "invalid_question": {
+    "http_status": 422,
+    "body": {
+      "request_id": "88e4d3a8-4cb2-43ff-9394-6cb8cbd9a128",
+      "error": {
+        "code": "invalid_request",
+        "message": "Check the required fields and request format."
+      }
+    }
+  },
+  "invalid_feedback_target": {
+    "http_status": 404,
+    "body": {
+      "request_id": "37edc32e-88b0-40df-b12f-16494c502446",
+      "error": {
+        "code": "feedback_target_not_found",
+        "message": "No field or question request matches that document and request ID."
+      }
+    }
+  },
+  "health_after": {
+    "http_status": 200,
+    "body": {
+      "status": "ok",
+      "request_id": "74aa56d2-9739-40c2-a3f3-4138c9b8145b",
+      "ocr_predict_calls": 1
+    }
+  },
+  "restarted_fields": {
+    "http_status": 200,
+    "body": {
+      "request_id": "2360eaf9-4084-4e8a-b9d5-739cb884456a",
+      "document_id": "f497ef11-e39b-47d0-bc78-c42a4dd6918e",
+      "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+      "version": "receipt-rules-v1",
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-12-10",
+          "evidence": [
+            {
+              "line_index": 2,
+              "line": {
+                "text": "DATE: 2026-12-10",
+                "confidence": 0.9946292638778687,
+                "polygon": [
+                  [
+                    42,
+                    172
+                  ],
+                  [
+                    394,
+                    172
+                  ],
+                  [
+                    394,
+                    217
+                  ],
+                  [
+                    42,
+                    217
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "DEMO-001",
+          "evidence": [
+            {
+              "line_index": 1,
+              "line": {
+                "text": "ID: DEMO-001",
+                "confidence": 0.9666679501533508,
+                "polygon": [
+                  [
+                    44,
+                    104
+                  ],
+                  [
+                    319,
+                    104
+                  ],
+                  [
+                    319,
+                    146
+                  ],
+                  [
+                    44,
+                    146
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "128.50",
+          "evidence": [
+            {
+              "line_index": 3,
+              "line": {
+                "text": "TOTAL: 128.50",
+                "confidence": 0.9638445973396301,
+                "polygon": [
+                  [
+                    42,
+                    242
+                  ],
+                  [
+                    334,
+                    242
+                  ],
+                  [
+                    334,
+                    288
+                  ],
+                  [
+                    42,
+                    288
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "restarted_question": {
+    "http_status": 200,
+    "body": {
+      "request_id": "47c1965c-ff39-487d-8ae7-6bb308109a3f",
+      "document_id": "f497ef11-e39b-47d0-bc78-c42a4dd6918e",
+      "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+      "version": "receipt-rules-v1",
+      "status": "ok",
+      "field": "total_including_tax",
+      "answer": "128.50",
+      "evidence": [
+        {
+          "line_index": 3,
+          "line": {
+            "text": "TOTAL: 128.50",
+            "confidence": 0.9638445973396301,
+            "polygon": [
+              [
+                42,
+                242
+              ],
+              [
+                334,
+                242
+              ],
+              [
+                334,
+                288
+              ],
+              [
+                42,
+                288
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "restarted_health": {
+    "http_status": 200,
+    "body": {
+      "status": "ok",
+      "request_id": "06b35cbc-e927-4708-bb0b-65b3078c6015",
+      "ocr_predict_calls": 0
+    }
+  },
+  "ocr_failed": {
+    "http_status": 503,
+    "body": {
+      "request_id": "d00dab7c-48b2-4da8-a331-02358a41eec1",
+      "error": {
+        "code": "ocr_failed",
+        "message": "The local OCR backend could not process the image."
+      }
+    }
+  },
+  "read_during_ocr_failure": {
+    "http_status": 200,
+    "body": {
+      "request_id": "50f2c92c-e674-4d5d-a112-bfd3309a0db6",
+      "document_id": "f497ef11-e39b-47d0-bc78-c42a4dd6918e",
+      "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+      "version": "receipt-rules-v1",
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-12-10",
+          "evidence": [
+            {
+              "line_index": 2,
+              "line": {
+                "text": "DATE: 2026-12-10",
+                "confidence": 0.9946292638778687,
+                "polygon": [
+                  [
+                    42,
+                    172
+                  ],
+                  [
+                    394,
+                    172
+                  ],
+                  [
+                    394,
+                    217
+                  ],
+                  [
+                    42,
+                    217
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "DEMO-001",
+          "evidence": [
+            {
+              "line_index": 1,
+              "line": {
+                "text": "ID: DEMO-001",
+                "confidence": 0.9666679501533508,
+                "polygon": [
+                  [
+                    44,
+                    104
+                  ],
+                  [
+                    319,
+                    104
+                  ],
+                  [
+                    319,
+                    146
+                  ],
+                  [
+                    44,
+                    146
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "128.50",
+          "evidence": [
+            {
+              "line_index": 3,
+              "line": {
+                "text": "TOTAL: 128.50",
+                "confidence": 0.9638445973396301,
+                "polygon": [
+                  [
+                    42,
+                    242
+                  ],
+                  [
+                    334,
+                    242
+                  ],
+                  [
+                    334,
+                    288
+                  ],
+                  [
+                    42,
+                    288
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "verification": {
+    "initial_pid": 288856,
+    "restarted_pid": 311280,
+    "persisted_feedback_count": 2
+  }
+}

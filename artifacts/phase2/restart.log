@@ -1,0 +1,12 @@
+INFO:     Started server process [311280]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:60652 (Press CTRL+C to quit)
+INFO:     {"request_id": "6639987f-f1a1-429e-bbda-1730bb2c78f9", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 1.77, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:60653 - "GET /health HTTP/1.1" 200 OK
+INFO:     {"request_id": "2360eaf9-4084-4e8a-b9d5-739cb884456a", "scene": "fields", "document_id": "f497ef11-e39b-47d0-bc78-c42a4dd6918e", "backend": "sqlite", "status": 200, "latency_ms": 4.269, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:60653 - "GET /v1/documents/f497ef11-e39b-47d0-bc78-c42a4dd6918e/fields HTTP/1.1" 200 OK
+INFO:     {"request_id": "47c1965c-ff39-487d-8ae7-6bb308109a3f", "scene": "questions", "document_id": "f497ef11-e39b-47d0-bc78-c42a4dd6918e", "backend": "sqlite", "status": 200, "latency_ms": 3.715, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:60653 - "POST /v1/documents/f497ef11-e39b-47d0-bc78-c42a4dd6918e/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "06b35cbc-e927-4708-bb0b-65b3078c6015", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 0.327, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:60653 - "GET /health HTTP/1.1" 200 OK

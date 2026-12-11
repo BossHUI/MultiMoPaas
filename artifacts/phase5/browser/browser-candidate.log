@@ -1,0 +1,41 @@
+INFO:     Started server process [267972]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18765 (Press CTRL+C to quit)
+INFO:     {"request_id": "e9902584-9d67-484c-be5c-45d411f2d1b7", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 2.397, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:51415 - "GET /health HTTP/1.1" 200 OK
+INFO:     {"request_id": "c596a753-6a81-4609-8418-4fdc73ab6e89", "scene": "demo_home", "document_id": null, "backend": null, "status": 307, "latency_ms": 0.729, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61729 - "GET / HTTP/1.1" 307 Temporary Redirect
+INFO:     {"request_id": "0c188f98-8287-49cd-afb8-0fcfd1bbed63", "scene": "http", "document_id": null, "backend": null, "status": 200, "latency_ms": 42.269, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61729 - "GET /demo/ HTTP/1.1" 200 OK
+INFO:     {"request_id": "727e1adc-4b53-44f9-9e88-0726ea53a878", "scene": "http", "document_id": null, "backend": null, "status": 200, "latency_ms": 2.636, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61729 - "GET /demo/styles.css HTTP/1.1" 200 OK
+INFO:     {"request_id": "36345f0c-4008-48ee-9de0-21847b61abcf", "scene": "demo_sample", "document_id": null, "backend": null, "status": 200, "latency_ms": 2.542, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61454 - "GET /demo-assets/receipt.png HTTP/1.1" 200 OK
+INFO:     {"request_id": "10ba6aa4-0c5f-4d97-9a5d-91f8dc97a270", "scene": "http", "document_id": null, "backend": null, "status": 200, "latency_ms": 2.941, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:51872 - "GET /demo/app.js HTTP/1.1" 200 OK
+INFO:     {"request_id": "cc8ca714-1346-43aa-8bce-6e4125e046f7", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 0.872, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:51872 - "GET /health HTTP/1.1" 200 OK
+INFO:     {"request_id": "1e80d6d0-0c6d-4ddf-a67c-fa46498c80a2", "scene": "archived_evaluation", "document_id": null, "backend": null, "status": 200, "latency_ms": 3.517, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61454 - "GET /demo-assets/evaluation HTTP/1.1" 200 OK
+INFO: Could not find files for the given pattern(s).
+C:\Users\boss7\Desktop\MultiMoPaaS\.conda-stage5\Lib\site-packages\paddle\utils\cpp_extension\extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+Creating model: ('PP-OCRv5_mobile_det', 'C:\\Users\\boss7\\Desktop\\MultiMoPaaS\\.ocr-models\\PP-OCRv5_mobile_det_infer')
+Creating model: ('PP-OCRv5_mobile_rec', 'C:\\Users\\boss7\\Desktop\\MultiMoPaaS\\.ocr-models\\PP-OCRv5_mobile_rec_infer')
+INFO:     {"request_id": "4eab2067-4993-4b15-a745-384961e13663", "scene": "upload", "document_id": "8f302ba1-d20f-479c-a2ee-7000c38a4b9d", "backend": "paddle_cpu", "status": 201, "latency_ms": 36504.083, "ocr_ms": 36455.449, "ocr_predict_calls": 1, "failure": null}
+INFO:     127.0.0.1:61454 - "POST /v1/documents HTTP/1.1" 201 Created
+INFO:     {"request_id": "bffda351-9d66-4eef-8f0f-047536c7a059", "scene": "fields", "document_id": "8f302ba1-d20f-479c-a2ee-7000c38a4b9d", "backend": "sqlite", "status": 200, "latency_ms": 21.394, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61454 - "GET /v1/documents/8f302ba1-d20f-479c-a2ee-7000c38a4b9d/fields HTTP/1.1" 200 OK
+INFO:     {"request_id": "723c5d4b-08af-441f-952b-1fe0985aa92a", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 1.152, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61454 - "GET /health HTTP/1.1" 200 OK
+INFO:     {"request_id": "35b3a8f6-8385-4f64-8fbf-182cde832977", "scene": "questions", "document_id": "8f302ba1-d20f-479c-a2ee-7000c38a4b9d", "backend": "sqlite", "status": 200, "latency_ms": 21.455, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61454 - "POST /v1/documents/8f302ba1-d20f-479c-a2ee-7000c38a4b9d/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "5646087a-647e-4649-84c2-610602c88549", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 1.797, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61454 - "GET /health HTTP/1.1" 200 OK
+INFO:     {"request_id": "b4da6b8a-762a-41d2-8264-eabf834af5ea", "scene": "feedback", "document_id": "8f302ba1-d20f-479c-a2ee-7000c38a4b9d", "backend": "sqlite", "status": 201, "latency_ms": 16.703, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61454 - "POST /v1/feedback HTTP/1.1" 201 Created
+INFO:     {"request_id": "eb3cd30c-363b-4e72-8067-05fb65242e03", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 2.015, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61454 - "GET /health HTTP/1.1" 200 OK
+INFO:     {"request_id": "e2615ca0-ceb4-4b9a-868a-f6b1a20cb8c5", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 2.069, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:56696 - "GET /health HTTP/1.1" 200 OK

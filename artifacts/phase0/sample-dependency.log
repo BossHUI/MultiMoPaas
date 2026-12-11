@@ -1,0 +1,5 @@
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple/
+Collecting Pillow==12.2.0
+  Downloading pillow-12.2.0-cp312-cp312-win_amd64.whl (7.1 MB)
+Installing collected packages: Pillow
+Successfully installed Pillow-12.2.0

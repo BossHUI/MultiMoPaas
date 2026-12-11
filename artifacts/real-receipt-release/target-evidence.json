@@ -1,0 +1,72 @@
+{
+  "sample_id": "cord-v2-test-005",
+  "expected": [
+    {
+      "text": "TOTAL 31.000",
+      "bbox": [
+        691,
+        2163,
+        1834,
+        2240
+      ]
+    }
+  ],
+  "value": "31000.00",
+  "actual": [
+    {
+      "line_index": 7,
+      "line": {
+        "text": "TOTAL",
+        "confidence": 0.9992494583129883,
+        "polygon": [
+          [
+            687,
+            2153
+          ],
+          [
+            1030,
+            2159
+          ],
+          [
+            1029,
+            2241
+          ],
+          [
+            686,
+            2235
+          ]
+        ]
+      }
+    },
+    {
+      "line_index": 8,
+      "line": {
+        "text": "31.000",
+        "confidence": 0.9981386065483093,
+        "polygon": [
+          [
+            1418,
+            2160
+          ],
+          [
+            1836,
+            2164
+          ],
+          [
+            1836,
+            2246
+          ],
+          [
+            1417,
+            2242
+          ]
+        ]
+      }
+    }
+  ],
+  "evidence_score": {
+    "exact-v1": false,
+    "fragments-v2": false
+  },
+  "feedback_id": "52948675-6bab-4560-8fc8-9a8f8d2a3e49"
+}

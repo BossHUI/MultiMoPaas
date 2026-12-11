@@ -1,0 +1,1697 @@
+{
+  "version": "receipt-real-field-coverage-v1",
+  "scope": "gold coverage only",
+  "sources": {
+    "sroie": {
+      "id": "jsdnrs/ICDAR2019-SROIE",
+      "publisher": "ICDAR 2019 SROIE authors (Huang et al.); Hugging Face mirror by jsdnrs",
+      "source_url": "https://github.com/jsdnrs/ICDAR2019-SROIE/blob/main/DATASET.md",
+      "revision": "bffe40c26759f3376ec2b3ae9031dbba54cd587c",
+      "shard": "test-00000-of-00001.parquet",
+      "shard_sha256": "04f8f31b45944cc6e6459a7a95c851a721fc93ffec0a5c29ece9ded734a684c2",
+      "license": "CC-BY-4.0"
+    },
+    "cord": {
+      "id": "naver-clova-ix/cord-v2",
+      "publisher": "NAVER CLOVA and the CORD authors",
+      "title": "CORD: A Consolidated Receipt Dataset for Post-OCR Parsing",
+      "dataset_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+      "annotation_reference": "https://github.com/clovaai/cord",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "uses": [
+        "annotation",
+        "local_ocr",
+        "evaluation"
+      ],
+      "revision": "7f0115a4b758a71d6473b8d085751692da2fef98",
+      "upstream_split": "validation",
+      "shard": "validation-00000-of-00001-cc3c5779fe22e8ca.parquet",
+      "shard_sha256": "0d0f6dac11fdcc549de2746aa9f53136a3bc22a2a1aff2b0b847f7622ad60c15"
+    }
+  },
+  "overlap_audit": {
+    "cross_split_overlap": {
+      "original_group": [],
+      "template_group": [],
+      "sha256": [],
+      "pixel_sha256": []
+    },
+    "cross_split_image_pairs": 759,
+    "dhash_max_distance_for_review": 5,
+    "dhash_nearest_cross_split_pair": {
+      "historical": "cord-v2-test-021",
+      "coverage": "cord-v2-validation-049",
+      "distance": 11
+    },
+    "dhash_cross_split_flags": []
+  },
+  "samples": [
+    {
+      "id": "sroie-test-X00016469670",
+      "source": "sroie",
+      "source_row": 0,
+      "source_key": "X00016469670",
+      "origin_groups": [
+        "sroie-test-X00016469670"
+      ],
+      "variant": "original",
+      "image_ref": ".service-data/real-receipts/field-coverage-v1/sroie-test-X00016469670.jpg",
+      "size": [
+        463,
+        894
+      ],
+      "sha256": "cd436450d86f3a8c799447a997f6dd64012001990cd1d3fb8a5fc33c73199cf9",
+      "pixel_sha256": "8e1b27f893f4e24dc9c312abe1a516321de4e2176d8f1377cfb634ad26d1993a",
+      "dhash64": "f0f0e020b4a4e4ec",
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2019-01-15",
+          "evidence": [
+            {
+              "id": "word-12",
+              "text": "DATE",
+              "bbox": [
+                25,
+                347,
+                72,
+                365
+              ]
+            },
+            {
+              "id": "word-13",
+              "text": ": 15/01/2019 11:05:16 AM",
+              "bbox": [
+                121,
+                348,
+                326,
+                363
+              ]
+            }
+          ]
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "PEGIV-1030765",
+          "evidence": [
+            {
+              "id": "word-10",
+              "text": "INVOICE NO",
+              "bbox": [
+                27,
+                326,
+                109,
+                341
+              ]
+            },
+            {
+              "id": "word-11",
+              "text": ": PEGIV-1030765",
+              "bbox": [
+                116,
+                322,
+                259,
+                343
+              ]
+            }
+          ]
+        }
+      },
+      "image": ".service-data/real-receipts/field-coverage-v1/sroie-test-X00016469670.jpg",
+      "questions": [
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2019-01-15",
+          "evidence": [
+            {
+              "text": "DATE",
+              "bbox": [
+                25,
+                347,
+                72,
+                365
+              ]
+            },
+            {
+              "text": ": 15/01/2019 11:05:16 AM",
+              "bbox": [
+                121,
+                348,
+                326,
+                363
+              ]
+            }
+          ]
+        },
+        {
+          "question": "单据编号是多少？",
+          "status": "ok",
+          "answer": "PEGIV-1030765",
+          "evidence": [
+            {
+              "text": "INVOICE NO",
+              "bbox": [
+                27,
+                326,
+                109,
+                341
+              ]
+            },
+            {
+              "text": ": PEGIV-1030765",
+              "bbox": [
+                116,
+                322,
+                259,
+                343
+              ]
+            }
+          ]
+        }
+      ],
+      "split": "field-coverage",
+      "original_group": "sroie-test-X00016469670",
+      "template_group": null,
+      "difficulty": "reviewed",
+      "tags": [
+        "sroie",
+        "original"
+      ]
+    },
+    {
+      "id": "sroie-test-X51005200931",
+      "source": "sroie",
+      "source_row": 2,
+      "source_key": "X51005200931",
+      "origin_groups": [
+        "sroie-test-X51005200931"
+      ],
+      "variant": "original",
+      "image_ref": ".service-data/real-receipts/field-coverage-v1/sroie-test-X51005200931.jpg",
+      "size": [
+        992,
+        1403
+      ],
+      "sha256": "13cc0a6facb3787a88a6e1b9b7ec2dfc50a333a94edf40586ae65913fb43266a",
+      "pixel_sha256": "5a9cbca0b04808f973ce02a719321fa20abcdcb863816804073345fd08806708",
+      "dhash64": "0030706870707000",
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2018-02-09",
+          "evidence": [
+            {
+              "id": "word-11",
+              "text": "DATE:09/02/2018",
+              "bbox": [
+                557,
+                466,
+                661,
+                481
+              ]
+            }
+          ]
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "CS00082258",
+          "evidence": [
+            {
+              "id": "word-9",
+              "text": "RECEIPT#: CS00082258",
+              "bbox": [
+                332,
+                440,
+                484,
+                457
+              ]
+            }
+          ]
+        }
+      },
+      "image": ".service-data/real-receipts/field-coverage-v1/sroie-test-X51005200931.jpg",
+      "questions": [
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2018-02-09",
+          "evidence": [
+            {
+              "text": "DATE:09/02/2018",
+              "bbox": [
+                557,
+                466,
+                661,
+                481
+              ]
+            }
+          ]
+        },
+        {
+          "question": "单据编号是多少？",
+          "status": "ok",
+          "answer": "CS00082258",
+          "evidence": [
+            {
+              "text": "RECEIPT#: CS00082258",
+              "bbox": [
+                332,
+                440,
+                484,
+                457
+              ]
+            }
+          ]
+        }
+      ],
+      "split": "field-coverage",
+      "original_group": "sroie-test-X51005200931",
+      "template_group": null,
+      "difficulty": "reviewed",
+      "tags": [
+        "sroie",
+        "original"
+      ]
+    },
+    {
+      "id": "sroie-test-X51005230605",
+      "source": "sroie",
+      "source_row": 3,
+      "source_key": "X51005230605",
+      "origin_groups": [
+        "sroie-test-X51005230605"
+      ],
+      "variant": "original",
+      "image_ref": ".service-data/real-receipts/field-coverage-v1/sroie-test-X51005230605.jpg",
+      "size": [
+        616,
+        1336
+      ],
+      "sha256": "491b20de502e34b39f990d557c898cf50030fcc03564942ffaf0d5b3118ff4c4",
+      "pixel_sha256": "df56fdae333f38f6171cb1962d3ccd2f4bf5a67d011fc528003da776a2cc1da8",
+      "dhash64": "69797103c3837373",
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2018-02-01",
+          "evidence": [
+            {
+              "id": "word-15",
+              "text": "01/02/2018",
+              "bbox": [
+                23,
+                584,
+                161,
+                618
+              ]
+            }
+          ]
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "19729058",
+          "evidence": [
+            {
+              "id": "word-9",
+              "text": "TAX INVOICE NO: 19729058",
+              "bbox": [
+                31,
+                485,
+                356,
+                525
+              ]
+            }
+          ]
+        }
+      },
+      "image": ".service-data/real-receipts/field-coverage-v1/sroie-test-X51005230605.jpg",
+      "questions": [
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2018-02-01",
+          "evidence": [
+            {
+              "text": "01/02/2018",
+              "bbox": [
+                23,
+                584,
+                161,
+                618
+              ]
+            }
+          ]
+        },
+        {
+          "question": "单据编号是多少？",
+          "status": "ok",
+          "answer": "19729058",
+          "evidence": [
+            {
+              "text": "TAX INVOICE NO: 19729058",
+              "bbox": [
+                31,
+                485,
+                356,
+                525
+              ]
+            }
+          ]
+        }
+      ],
+      "split": "field-coverage",
+      "original_group": "sroie-test-X51005230605",
+      "template_group": null,
+      "difficulty": "reviewed",
+      "tags": [
+        "sroie",
+        "original"
+      ]
+    },
+    {
+      "id": "sroie-test-X51005288570",
+      "source": "sroie",
+      "source_row": 11,
+      "source_key": "X51005288570",
+      "origin_groups": [
+        "sroie-test-X51005288570"
+      ],
+      "variant": "original",
+      "image_ref": ".service-data/real-receipts/field-coverage-v1/sroie-test-X51005288570.jpg",
+      "size": [
+        447,
+        1127
+      ],
+      "sha256": "07d936dc5d4b62d89260878d7d985178969fec47140c80a6c8f6e2beda078884",
+      "pixel_sha256": "f06d89d77943213fbcbbc664dc55cc99f139a68564436d3ca5553eca4999b38d",
+      "dhash64": "c1c1d9c1c9d4cce0",
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2018-03-23",
+          "evidence": [
+            {
+              "id": "word-12",
+              "text": "ENTRY TIME :",
+              "bbox": [
+                84,
+                502,
+                233,
+                522
+              ]
+            },
+            {
+              "id": "word-13",
+              "text": "23.03.18",
+              "bbox": [
+                83,
+                531,
+                196,
+                554
+              ]
+            },
+            {
+              "id": "word-15",
+              "text": "EXIT TIME:",
+              "bbox": [
+                84,
+                560,
+                219,
+                583
+              ]
+            },
+            {
+              "id": "word-16",
+              "text": "23.03.18",
+              "bbox": [
+                83,
+                590,
+                195,
+                612
+              ]
+            }
+          ]
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "K0131800235697",
+          "evidence": [
+            {
+              "id": "word-10",
+              "text": "RECEIPT NUMBER:",
+              "bbox": [
+                82,
+                410,
+                286,
+                432
+              ]
+            },
+            {
+              "id": "word-11",
+              "text": "K0131800235697",
+              "bbox": [
+                82,
+                440,
+                276,
+                463
+              ]
+            }
+          ]
+        }
+      },
+      "image": ".service-data/real-receipts/field-coverage-v1/sroie-test-X51005288570.jpg",
+      "questions": [
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2018-03-23",
+          "evidence": [
+            {
+              "text": "ENTRY TIME :",
+              "bbox": [
+                84,
+                502,
+                233,
+                522
+              ]
+            },
+            {
+              "text": "23.03.18",
+              "bbox": [
+                83,
+                531,
+                196,
+                554
+              ]
+            }
+          ]
+        },
+        {
+          "question": "单据编号是多少？",
+          "status": "ok",
+          "answer": "K0131800235697",
+          "evidence": [
+            {
+              "text": "RECEIPT NUMBER:",
+              "bbox": [
+                82,
+                410,
+                286,
+                432
+              ]
+            },
+            {
+              "text": "K0131800235697",
+              "bbox": [
+                82,
+                440,
+                276,
+                463
+              ]
+            }
+          ]
+        }
+      ],
+      "split": "field-coverage",
+      "original_group": "sroie-test-X51005288570",
+      "template_group": null,
+      "difficulty": "reviewed",
+      "tags": [
+        "sroie",
+        "original"
+      ]
+    },
+    {
+      "id": "sroie-test-X51005361906",
+      "source": "sroie",
+      "source_row": 15,
+      "source_key": "X51005361906",
+      "origin_groups": [
+        "sroie-test-X51005361906"
+      ],
+      "variant": "original",
+      "image_ref": ".service-data/real-receipts/field-coverage-v1/sroie-test-X51005361906.jpg",
+      "size": [
+        1654,
+        2339
+      ],
+      "sha256": "db092fe759d3a012cbbcdf77966996a7e2aa6e449018cdc4ce966f1625c56ae8",
+      "pixel_sha256": "fd286a1444784616388f8dca0a7ceb3a6815cd00a0799c37149fcf733e59f8d3",
+      "dhash64": "3c1c1858121c1800",
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2018-01-27",
+          "evidence": [
+            {
+              "id": "word-10",
+              "text": "DATE : 27/01/2018",
+              "bbox": [
+                1170,
+                590,
+                1375,
+                612
+              ]
+            }
+          ]
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "CS1801/27175",
+          "evidence": [
+            {
+              "id": "word-9",
+              "text": "RECEIPT NO. : CS1801/27175",
+              "bbox": [
+                824,
+                592,
+                1138,
+                619
+              ]
+            }
+          ]
+        }
+      },
+      "image": ".service-data/real-receipts/field-coverage-v1/sroie-test-X51005361906.jpg",
+      "questions": [
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2018-01-27",
+          "evidence": [
+            {
+              "text": "DATE : 27/01/2018",
+              "bbox": [
+                1170,
+                590,
+                1375,
+                612
+              ]
+            }
+          ]
+        },
+        {
+          "question": "单据编号是多少？",
+          "status": "ok",
+          "answer": "CS1801/27175",
+          "evidence": [
+            {
+              "text": "RECEIPT NO. : CS1801/27175",
+              "bbox": [
+                824,
+                592,
+                1138,
+                619
+              ]
+            }
+          ]
+        }
+      ],
+      "split": "field-coverage",
+      "original_group": "sroie-test-X51005361906",
+      "template_group": null,
+      "difficulty": "reviewed",
+      "tags": [
+        "sroie",
+        "original"
+      ]
+    },
+    {
+      "id": "sroie-test-X51005433556",
+      "source": "sroie",
+      "source_row": 23,
+      "source_key": "X51005433556",
+      "origin_groups": [
+        "sroie-test-X51005433556"
+      ],
+      "variant": "original",
+      "image_ref": ".service-data/real-receipts/field-coverage-v1/sroie-test-X51005433556.jpg",
+      "size": [
+        1080,
+        1527
+      ],
+      "sha256": "fffa0e0974d1582656a5c0bc613394a8d1515df0574ae96226eecf1a77b273d7",
+      "pixel_sha256": "e491c2bd04b8101ca2ec37f9c61c5c62f90b439ecaf963640635a8155b2ec781",
+      "dhash64": "1060e0c0d0c02000",
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2018-03-11",
+          "evidence": [
+            {
+              "id": "word-10",
+              "text": "11/03/2018 07:09 PM",
+              "bbox": [
+                425,
+                412,
+                572,
+                431
+              ]
+            }
+          ]
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "003-1220845",
+          "evidence": [
+            {
+              "id": "word-11",
+              "text": "RECEIPT NO.:003-1220845",
+              "bbox": [
+                262,
+                429,
+                441,
+                448
+              ]
+            }
+          ]
+        }
+      },
+      "image": ".service-data/real-receipts/field-coverage-v1/sroie-test-X51005433556.jpg",
+      "questions": [
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2018-03-11",
+          "evidence": [
+            {
+              "text": "11/03/2018 07:09 PM",
+              "bbox": [
+                425,
+                412,
+                572,
+                431
+              ]
+            }
+          ]
+        },
+        {
+          "question": "单据编号是多少？",
+          "status": "ok",
+          "answer": "003-1220845",
+          "evidence": [
+            {
+              "text": "RECEIPT NO.:003-1220845",
+              "bbox": [
+                262,
+                429,
+                441,
+                448
+              ]
+            }
+          ]
+        }
+      ],
+      "split": "field-coverage",
+      "original_group": "sroie-test-X51005433556",
+      "template_group": null,
+      "difficulty": "reviewed",
+      "tags": [
+        "sroie",
+        "original"
+      ]
+    },
+    {
+      "id": "sroie-test-X51005442366",
+      "source": "sroie",
+      "source_row": 27,
+      "source_key": "X51005442366",
+      "origin_groups": [
+        "sroie-test-X51005442366"
+      ],
+      "variant": "original",
+      "image_ref": ".service-data/real-receipts/field-coverage-v1/sroie-test-X51005442366.jpg",
+      "size": [
+        1080,
+        1528
+      ],
+      "sha256": "c3f73cb5991d6940597ab937fbff5b0389fea2521617ed590501ce62c8357f25",
+      "pixel_sha256": "42f77c3994f8e8c99be3a764db344ea4f52daffbe554cb757f5cd5442689914a",
+      "dhash64": "0000307060280000",
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2018-03-22",
+          "evidence": [
+            {
+              "id": "word-4",
+              "text": "DATE: 22-03-2018 04:01:20 PM",
+              "bbox": [
+                462,
+                517,
+                665,
+                535
+              ]
+            }
+          ]
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "REC-0014888",
+          "evidence": [
+            {
+              "id": "word-3",
+              "text": "RECEIPT NO: REC-0014888",
+              "bbox": [
+                488,
+                501,
+                640,
+                517
+              ]
+            }
+          ]
+        }
+      },
+      "image": ".service-data/real-receipts/field-coverage-v1/sroie-test-X51005442366.jpg",
+      "questions": [
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2018-03-22",
+          "evidence": [
+            {
+              "text": "DATE: 22-03-2018 04:01:20 PM",
+              "bbox": [
+                462,
+                517,
+                665,
+                535
+              ]
+            }
+          ]
+        },
+        {
+          "question": "单据编号是多少？",
+          "status": "ok",
+          "answer": "REC-0014888",
+          "evidence": [
+            {
+              "text": "RECEIPT NO: REC-0014888",
+              "bbox": [
+                488,
+                501,
+                640,
+                517
+              ]
+            }
+          ]
+        }
+      ],
+      "split": "field-coverage",
+      "original_group": "sroie-test-X51005442366",
+      "template_group": null,
+      "difficulty": "reviewed",
+      "tags": [
+        "sroie",
+        "original"
+      ]
+    },
+    {
+      "id": "sroie-test-X51005663307",
+      "source": "sroie",
+      "source_row": 58,
+      "source_key": "X51005663307",
+      "origin_groups": [
+        "sroie-test-X51005663307"
+      ],
+      "variant": "original",
+      "image_ref": ".service-data/real-receipts/field-coverage-v1/sroie-test-X51005663307.jpg",
+      "size": [
+        939,
+        2280
+      ],
+      "sha256": "ff598e860bc563082e65ddc77660dd8dee04a1c138d68b98cb49364775af9262",
+      "pixel_sha256": "509a12ce6781c71a9172812a57f026f8a4c13845f04d7d1925cbe0d6fd5c6193",
+      "dhash64": "8dc02132d212c613",
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2018-02-09",
+          "evidence": [
+            {
+              "id": "word-10",
+              "text": "09/02/2018 09:21:19AM",
+              "bbox": [
+                310,
+                691,
+                697,
+                725
+              ]
+            }
+          ]
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "T01-006194",
+          "evidence": [
+            {
+              "id": "word-7",
+              "text": "INVOICE NO. :",
+              "bbox": [
+                44,
+                642,
+                242,
+                678
+              ]
+            },
+            {
+              "id": "word-8",
+              "text": "T01-006194",
+              "bbox": [
+                306,
+                639,
+                501,
+                675
+              ]
+            }
+          ]
+        }
+      },
+      "image": ".service-data/real-receipts/field-coverage-v1/sroie-test-X51005663307.jpg",
+      "questions": [
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2018-02-09",
+          "evidence": [
+            {
+              "text": "09/02/2018 09:21:19AM",
+              "bbox": [
+                310,
+                691,
+                697,
+                725
+              ]
+            }
+          ]
+        },
+        {
+          "question": "单据编号是多少？",
+          "status": "ok",
+          "answer": "T01-006194",
+          "evidence": [
+            {
+              "text": "INVOICE NO. :",
+              "bbox": [
+                44,
+                642,
+                242,
+                678
+              ]
+            },
+            {
+              "text": "T01-006194",
+              "bbox": [
+                306,
+                639,
+                501,
+                675
+              ]
+            }
+          ]
+        }
+      ],
+      "split": "field-coverage",
+      "original_group": "sroie-test-X51005663307",
+      "template_group": null,
+      "difficulty": "reviewed",
+      "tags": [
+        "sroie",
+        "original"
+      ]
+    },
+    {
+      "id": "cord-v2-validation-049",
+      "source": "cord",
+      "source_row": 49,
+      "origin_groups": [
+        "cord-v2-validation-049"
+      ],
+      "variant": "original",
+      "image_ref": ".service-data/real-receipts/field-coverage-v1/cord-v2-validation-049.png",
+      "size": [
+        1108,
+        1478
+      ],
+      "sha256": "b18465531f0a7b530d9caa66c9d4346ce28f0a7164d6ba0cdaaad4836822cba5",
+      "pixel_sha256": "45b1fd2b19956cbb3beba36dc596422c7d894e63b5bdda90269f0ace344d19bb",
+      "dhash64": "23230f0b0b1b332b",
+      "fields": {
+        "total_including_tax": {
+          "status": "missing",
+          "value": null,
+          "evidence": [],
+          "distractors": [
+            {
+              "id": "line-8",
+              "kind": "subtotal",
+              "source_category": "sub_total.subtotal_price",
+              "row_id": null,
+              "group_id": 5,
+              "text": "SubTTL 74.000",
+              "bbox": [
+                259,
+                677,
+                791,
+                730
+              ],
+              "words": [
+                {
+                  "text": "SubTTL",
+                  "role": "label",
+                  "quad": [
+                    [
+                      259,
+                      684
+                    ],
+                    [
+                      482,
+                      684
+                    ],
+                    [
+                      488,
+                      730
+                    ],
+                    [
+                      259,
+                      729
+                    ]
+                  ]
+                },
+                {
+                  "text": "74.000",
+                  "role": "value",
+                  "quad": [
+                    [
+                      667,
+                      678
+                    ],
+                    [
+                      785,
+                      677
+                    ],
+                    [
+                      791,
+                      725
+                    ],
+                    [
+                      668,
+                      727
+                    ]
+                  ]
+                }
+              ],
+              "value": "74000.00"
+            },
+            {
+              "id": "line-9",
+              "kind": "tax",
+              "source_category": "sub_total.tax_price",
+              "row_id": null,
+              "group_id": 5,
+              "text": "TAX 7.400",
+              "bbox": [
+                257,
+                823,
+                718,
+                874
+              ],
+              "words": [
+                {
+                  "text": "TAX",
+                  "role": "label",
+                  "quad": [
+                    [
+                      257,
+                      828
+                    ],
+                    [
+                      321,
+                      827
+                    ],
+                    [
+                      323,
+                      874
+                    ],
+                    [
+                      261,
+                      873
+                    ]
+                  ]
+                },
+                {
+                  "text": "7.400",
+                  "role": "value",
+                  "quad": [
+                    [
+                      616,
+                      823
+                    ],
+                    [
+                      715,
+                      823
+                    ],
+                    [
+                      718,
+                      868
+                    ],
+                    [
+                      613,
+                      870
+                    ]
+                  ]
+                }
+              ],
+              "value": "7400.00"
+            },
+            {
+              "id": "line-10",
+              "kind": "cash",
+              "source_category": "total.cashprice",
+              "row_id": null,
+              "group_id": 6,
+              "text": "CASH 81.400",
+              "bbox": [
+                256,
+                976,
+                792,
+                1029
+              ],
+              "words": [
+                {
+                  "text": "CASH",
+                  "role": "label",
+                  "quad": [
+                    [
+                      256,
+                      985
+                    ],
+                    [
+                      358,
+                      985
+                    ],
+                    [
+                      358,
+                      1029
+                    ],
+                    [
+                      256,
+                      1029
+                    ]
+                  ]
+                },
+                {
+                  "text": "81.400",
+                  "role": "value",
+                  "quad": [
+                    [
+                      561,
+                      978
+                    ],
+                    [
+                      789,
+                      976
+                    ],
+                    [
+                      792,
+                      1025
+                    ],
+                    [
+                      560,
+                      1027
+                    ]
+                  ]
+                }
+              ],
+              "value": "81400.00"
+            }
+          ],
+          "reason": "The original has a subtotal, a tax, and cash tendered. No explicit total is printed."
+        }
+      },
+      "image": ".service-data/real-receipts/field-coverage-v1/cord-v2-validation-049.png",
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "missing",
+          "answer": null,
+          "evidence": []
+        }
+      ],
+      "split": "field-coverage",
+      "original_group": "cord-v2-validation-049",
+      "template_group": null,
+      "difficulty": "reviewed",
+      "tags": [
+        "cord",
+        "original"
+      ]
+    },
+    {
+      "id": "cord-v2-real-photo-composite-045-067",
+      "source": "cord",
+      "origin_groups": [
+        "cord-v2-validation-045",
+        "cord-v2-validation-067"
+      ],
+      "variant": "real_photo_composite",
+      "parents": [
+        {
+          "origin_group": "cord-v2-validation-045",
+          "source_row": 45,
+          "image_ref": ".service-data/real-receipts/field-coverage-v1/cord-v2-validation-045.png",
+          "size": [
+            864,
+            1296
+          ],
+          "sha256": "942f2120d29a1a274fdbfa94b4b0f31461bb9e5604ea4ad92ea976439dec6a3d",
+          "pixel_sha256": "29653204ff941a497df4d2355a163dfd4997e15d8f0a575f7a0d868483d2f0ec",
+          "dhash64": "2e3aeec6ce8e1b53",
+          "crop_xyxy": [
+            0,
+            646,
+            864,
+            896
+          ],
+          "paste_xy": [
+            32,
+            36
+          ]
+        },
+        {
+          "origin_group": "cord-v2-validation-067",
+          "source_row": 67,
+          "image_ref": ".service-data/real-receipts/field-coverage-v1/cord-v2-validation-067.png",
+          "size": [
+            864,
+            1296
+          ],
+          "sha256": "8fcbac63e1080b0d857578d37478b81d63ee77b09d5100506724152f47b59c02",
+          "pixel_sha256": "1c8c7d591c956220cc325589383cc5c1b965ea0e6655b7e8a16efeace9658dc1",
+          "dhash64": "4160604440604c48",
+          "crop_xyxy": [
+            0,
+            881,
+            864,
+            1125
+          ],
+          "paste_xy": [
+            32,
+            342
+          ]
+        }
+      ],
+      "image_ref": ".service-data/real-receipts/field-coverage-v1/cord-v2-real-photo-composite-045-067.png",
+      "size": [
+        928,
+        622
+      ],
+      "sha256": "e4a15e9412e81e8a8146028b6f5c8ec4073f8c034787f817e3c94dbae7fa5472",
+      "pixel_sha256": "bd01effc76a5d3a87ce573a80466f821831f377eb50a28c3aff5529f51bdb533",
+      "dhash64": "868e8e8e34340c08",
+      "fields": {
+        "total_including_tax": {
+          "status": "conflict",
+          "value": null,
+          "evidence": [
+            {
+              "id": "cord-v2-validation-045:line-15",
+              "kind": "printed_total",
+              "source_category": "total.total_price",
+              "row_id": null,
+              "group_id": 8,
+              "text": "TOTAL 287,760",
+              "bbox": [
+                180,
+                211,
+                848,
+                261
+              ],
+              "words": [
+                {
+                  "text": "TOTAL",
+                  "role": "label",
+                  "quad": [
+                    [
+                      181,
+                      223
+                    ],
+                    [
+                      362,
+                      224
+                    ],
+                    [
+                      365,
+                      261
+                    ],
+                    [
+                      180,
+                      260
+                    ]
+                  ]
+                },
+                {
+                  "text": "287,760",
+                  "role": "value",
+                  "quad": [
+                    [
+                      579,
+                      212
+                    ],
+                    [
+                      846,
+                      211
+                    ],
+                    [
+                      848,
+                      255
+                    ],
+                    [
+                      580,
+                      261
+                    ]
+                  ]
+                }
+              ],
+              "value": "287760.00",
+              "origin_group": "cord-v2-validation-045"
+            },
+            {
+              "id": "cord-v2-validation-067:line-15",
+              "kind": "printed_total",
+              "source_category": "total.total_price",
+              "row_id": null,
+              "group_id": 5,
+              "text": "TOTAL 76,000",
+              "bbox": [
+                192,
+                481,
+                740,
+                561
+              ],
+              "words": [
+                {
+                  "text": "TOTAL",
+                  "role": "label",
+                  "quad": [
+                    [
+                      192,
+                      481
+                    ],
+                    [
+                      364,
+                      481
+                    ],
+                    [
+                      364,
+                      549
+                    ],
+                    [
+                      192,
+                      549
+                    ]
+                  ]
+                },
+                {
+                  "text": "76,000",
+                  "role": "value",
+                  "quad": [
+                    [
+                      532,
+                      481
+                    ],
+                    [
+                      740,
+                      481
+                    ],
+                    [
+                      740,
+                      561
+                    ],
+                    [
+                      532,
+                      561
+                    ]
+                  ]
+                }
+              ],
+              "value": "76000.00",
+              "origin_group": "cord-v2-validation-067"
+            }
+          ],
+          "tax_basis": [
+            {
+              "id": "cord-v2-validation-045:line-12",
+              "kind": "subtotal",
+              "source_category": "sub_total.subtotal_price",
+              "row_id": null,
+              "group_id": 14,
+              "text": "SUBTOTAL 240,000",
+              "bbox": [
+                186,
+                61,
+                837,
+                114
+              ],
+              "words": [
+                {
+                  "text": "SUBTOTAL",
+                  "role": "label",
+                  "quad": [
+                    [
+                      187,
+                      82
+                    ],
+                    [
+                      329,
+                      77
+                    ],
+                    [
+                      332,
+                      112
+                    ],
+                    [
+                      186,
+                      114
+                    ]
+                  ]
+                },
+                {
+                  "text": "240,000",
+                  "role": "value",
+                  "quad": [
+                    [
+                      707,
+                      66
+                    ],
+                    [
+                      836,
+                      61
+                    ],
+                    [
+                      837,
+                      103
+                    ],
+                    [
+                      705,
+                      108
+                    ]
+                  ]
+                }
+              ],
+              "value": "240000.00",
+              "origin_group": "cord-v2-validation-045"
+            },
+            {
+              "id": "cord-v2-validation-045:line-14",
+              "kind": "tax",
+              "source_category": "sub_total.tax_price",
+              "row_id": null,
+              "group_id": 14,
+              "text": "PB1 26,160",
+              "bbox": [
+                183,
+                138,
+                845,
+                190
+              ],
+              "words": [
+                {
+                  "text": "PB1",
+                  "role": "label",
+                  "quad": [
+                    [
+                      183,
+                      152
+                    ],
+                    [
+                      240,
+                      151
+                    ],
+                    [
+                      242,
+                      187
+                    ],
+                    [
+                      183,
+                      190
+                    ]
+                  ]
+                },
+                {
+                  "text": "26,160",
+                  "role": "value",
+                  "quad": [
+                    [
+                      720,
+                      141
+                    ],
+                    [
+                      844,
+                      138
+                    ],
+                    [
+                      845,
+                      177
+                    ],
+                    [
+                      726,
+                      187
+                    ]
+                  ]
+                }
+              ],
+              "value": "26160.00",
+              "origin_group": "cord-v2-validation-045"
+            },
+            {
+              "id": "cord-v2-validation-045:line-13",
+              "kind": "service",
+              "source_category": "sub_total.service_price",
+              "row_id": null,
+              "group_id": 14,
+              "text": "Service 21,600",
+              "bbox": [
+                185,
+                101,
+                841,
+                151
+              ],
+              "words": [
+                {
+                  "text": "Service",
+                  "role": "label",
+                  "quad": [
+                    [
+                      186,
+                      115
+                    ],
+                    [
+                      313,
+                      114
+                    ],
+                    [
+                      314,
+                      149
+                    ],
+                    [
+                      185,
+                      151
+                    ]
+                  ]
+                },
+                {
+                  "text": "21,600",
+                  "role": "value",
+                  "quad": [
+                    [
+                      726,
+                      102
+                    ],
+                    [
+                      840,
+                      101
+                    ],
+                    [
+                      841,
+                      140
+                    ],
+                    [
+                      723,
+                      145
+                    ]
+                  ]
+                }
+              ],
+              "value": "21600.00",
+              "origin_group": "cord-v2-validation-045"
+            },
+            {
+              "id": "cord-v2-validation-067:line-13",
+              "kind": "subtotal",
+              "source_category": "sub_total.subtotal_price",
+              "row_id": null,
+              "group_id": 4,
+              "text": "SUBTOTAL 69,091",
+              "bbox": [
+                364,
+                367,
+                736,
+                399
+              ],
+              "words": [
+                {
+                  "text": "SUBTOTAL",
+                  "role": "label",
+                  "quad": [
+                    [
+                      364,
+                      369
+                    ],
+                    [
+                      502,
+                      369
+                    ],
+                    [
+                      502,
+                      397
+                    ],
+                    [
+                      364,
+                      397
+                    ]
+                  ]
+                },
+                {
+                  "text": "69,091",
+                  "role": "value",
+                  "quad": [
+                    [
+                      634,
+                      367
+                    ],
+                    [
+                      736,
+                      367
+                    ],
+                    [
+                      736,
+                      399
+                    ],
+                    [
+                      634,
+                      399
+                    ]
+                  ]
+                }
+              ],
+              "value": "69091.00",
+              "origin_group": "cord-v2-validation-067"
+            },
+            {
+              "id": "cord-v2-validation-067:line-14",
+              "kind": "tax",
+              "source_category": "sub_total.tax_price",
+              "row_id": null,
+              "group_id": 4,
+              "text": "TAX 6,909",
+              "bbox": [
+                448,
+                397,
+                735,
+                435
+              ],
+              "words": [
+                {
+                  "text": "TAX",
+                  "role": "label",
+                  "quad": [
+                    [
+                      448,
+                      401
+                    ],
+                    [
+                      502,
+                      401
+                    ],
+                    [
+                      502,
+                      429
+                    ],
+                    [
+                      448,
+                      429
+                    ]
+                  ]
+                },
+                {
+                  "text": "6,909",
+                  "role": "value",
+                  "quad": [
+                    [
+                      646,
+                      402
+                    ],
+                    [
+                      733,
+                      397
+                    ],
+                    [
+                      735,
+                      431
+                    ],
+                    [
+                      648,
+                      435
+                    ]
+                  ]
+                }
+              ],
+              "value": "6909.00",
+              "origin_group": "cord-v2-validation-067"
+            }
+          ],
+          "reason": "Two distinct genuine receipt fragments are present. No single receipt is specified."
+        }
+      },
+      "image": ".service-data/real-receipts/field-coverage-v1/cord-v2-real-photo-composite-045-067.png",
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "conflict",
+          "answer": null,
+          "evidence": [
+            {
+              "text": "TOTAL 287,760",
+              "bbox": [
+                180,
+                211,
+                848,
+                261
+              ]
+            },
+            {
+              "text": "TOTAL 76,000",
+              "bbox": [
+                192,
+                481,
+                740,
+                561
+              ]
+            }
+          ]
+        }
+      ],
+      "split": "field-coverage",
+      "original_group": "cord-v2-real-photo-composite-045-067",
+      "template_group": null,
+      "difficulty": "reviewed",
+      "tags": [
+        "cord",
+        "real_photo_composite"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "dataset": "receipt-real-cord-splits-v2",
+  "development_manifest_sha256": "c952dfd9a71d65f5ab4a8a69a85c7095a3f5b19745956ad64c525125dd9b62e5",
+  "snapshot_archive_sha256": "a77a9253e9af9b7d203bc64af6360dec8dd3d007005845967d8521098063fb0d",
+  "triage_sha256": "3182e406c30f1cd800271c2cf4eecbd320531bff9a725832ee7ff2aa9602b1d6",
+  "feedback_id": "52948675-6bab-4560-8fc8-9a8f8d2a3e49",
+  "service_source_id": "sha256:3ebf9b01877deb8bc3d01aa7b78a0d201aa73fc059e4796f7e55afa72511c0d9",
+  "scoring_version": "receipt-dual-v1",
+  "experiment_sources": {
+    "receipt_failure_experiments.py": "8d104751da856764b0c98448d418d0a30739c04105fc8cea3310cb27617481d5",
+    "ocr_experiment_app.py": "f6e8e2c9ef148e2a2ddc63884394ec59d275962a9b8709956b8e04296aa95f94",
+    "receipt_eval_dual.py": "8be180dbb48f57928c308eb5c0248a594a3f5e1cdb61ea20f627107ff41bf1fb",
+    "receipt_eval_data.py": "088549fe63a5b490380894a8aa56daaf947d78aa09cc301e49fb3f66b29ed78c"
+  }
+}

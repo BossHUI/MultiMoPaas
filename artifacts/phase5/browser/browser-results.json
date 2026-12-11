@@ -1,0 +1,164 @@
+{
+  "upload": {
+    "document_id": "8f302ba1-d20f-479c-a2ee-7000c38a4b9d",
+    "request_id": "4eab2067-4993-4b15-a745-384961e13663",
+    "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2"
+  },
+  "answer": {
+    "request_id": "35b3a8f6-8385-4f64-8fbf-182cde832977",
+    "document_id": "8f302ba1-d20f-479c-a2ee-7000c38a4b9d",
+    "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+    "version": "receipt-rules-v2",
+    "status": "ok",
+    "field": "total_including_tax",
+    "answer": "128.50",
+    "evidence": [
+      {
+        "line_index": 3,
+        "line": {
+          "text": "TOTAL: 128.50",
+          "confidence": 0.9638445973396301,
+          "polygon": [
+            [
+              42,
+              242
+            ],
+            [
+              334,
+              242
+            ],
+            [
+              334,
+              288
+            ],
+            [
+              42,
+              288
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "feedback": {
+    "feedback_id": "b67f07f8-28eb-4861-b574-8a2a95a9c3a2",
+    "document_id": "8f302ba1-d20f-479c-a2ee-7000c38a4b9d",
+    "request_id": "b4da6b8a-762a-41d2-8264-eabf834af5ea",
+    "target_request_id": "35b3a8f6-8385-4f64-8fbf-182cde832977",
+    "version": "receipt-rules-v2",
+    "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2"
+  },
+  "rolled_back_fields": {
+    "request_id": "e87f4970-ed0a-4866-877e-587ffc0200d4",
+    "document_id": "8f302ba1-d20f-479c-a2ee-7000c38a4b9d",
+    "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+    "version": "receipt-rules-v1",
+    "fields": {
+      "date": {
+        "status": "ok",
+        "value": "2026-12-10",
+        "evidence": [
+          {
+            "line_index": 2,
+            "line": {
+              "text": "DATE: 2026-12-10",
+              "confidence": 0.9946292638778687,
+              "polygon": [
+                [
+                  42,
+                  172
+                ],
+                [
+                  394,
+                  172
+                ],
+                [
+                  394,
+                  217
+                ],
+                [
+                  42,
+                  217
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "document_id": {
+        "status": "ok",
+        "value": "DEMO-001",
+        "evidence": [
+          {
+            "line_index": 1,
+            "line": {
+              "text": "ID: DEMO-001",
+              "confidence": 0.9666679501533508,
+              "polygon": [
+                [
+                  44,
+                  104
+                ],
+                [
+                  319,
+                  104
+                ],
+                [
+                  319,
+                  146
+                ],
+                [
+                  44,
+                  146
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "total_including_tax": {
+        "status": "ok",
+        "value": "128.50",
+        "evidence": [
+          {
+            "line_index": 3,
+            "line": {
+              "text": "TOTAL: 128.50",
+              "confidence": 0.9638445973396301,
+              "polygon": [
+                [
+                  42,
+                  242
+                ],
+                [
+                  334,
+                  242
+                ],
+                [
+                  334,
+                  288
+                ],
+                [
+                  42,
+                  288
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "invalid": {
+    "request_id": "633c6a99-9708-4594-8a21-b9696218f17b",
+    "error": {
+      "code": "invalid_image",
+      "message": "Uploaded bytes could not be decoded as an image."
+    }
+  },
+  "elapsed_seconds": 38.2542736,
+  "ocr_calls_before_rollback": 1,
+  "ocr_calls_after_rollback": 0,
+  "mobile_width": 390,
+  "browser_errors": []
+}

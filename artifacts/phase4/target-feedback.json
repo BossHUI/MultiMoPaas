@@ -1,0 +1,114 @@
+{
+  "sample_id": "dev-register-a",
+  "field": "total_including_tax",
+  "image": "samples/receipt-eval/images/dev-register-a.png",
+  "sha256": "152e56637c2036bd96bd68ebf6abe55eb5637e2f9efee1436d99947254693045",
+  "expected": {
+    "status": "ok",
+    "value": "172.40"
+  },
+  "question": {
+    "question": "含税合计是多少？",
+    "status": "ok",
+    "answer": "172.40",
+    "evidence": [
+      {
+        "text": "TOTAL AMOUNT: 172.40",
+        "bbox": [
+          40,
+          259,
+          420,
+          281
+        ]
+      }
+    ]
+  },
+  "upload": {
+    "document_id": "772501fe-39fb-4104-b7e9-37910561a3f1",
+    "request_id": "ea4aa0f4-3470-4bfd-a2c1-062834f07bca",
+    "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2"
+  },
+  "original_response": {
+    "request_id": "17ccecec-fa80-4af3-ba44-31f3deb24e8d",
+    "document_id": "772501fe-39fb-4104-b7e9-37910561a3f1",
+    "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+    "version": "receipt-rules-v1",
+    "fields": {
+      "date": {
+        "status": "ok",
+        "value": "2026-11-02",
+        "evidence": [
+          {
+            "line_index": 2,
+            "line": {
+              "text": "DATE:2026/11/02",
+              "confidence": 0.9899154901504517,
+              "polygon": [
+                [
+                  37,
+                  143
+                ],
+                [
+                  347,
+                  143
+                ],
+                [
+                  347,
+                  181
+                ],
+                [
+                  37,
+                  181
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "document_id": {
+        "status": "ok",
+        "value": "000037",
+        "evidence": [
+          {
+            "line_index": 1,
+            "line": {
+              "text": "ID：000037",
+              "confidence": 0.9898241758346558,
+              "polygon": [
+                [
+                  39,
+                  93
+                ],
+                [
+                  231,
+                  93
+                ],
+                [
+                  231,
+                  128
+                ],
+                [
+                  39,
+                  128
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "total_including_tax": {
+        "status": "missing",
+        "value": null,
+        "evidence": []
+      }
+    }
+  },
+  "feedback": {
+    "feedback_id": "638944be-1528-46b8-aa34-22bbc3c5476a",
+    "document_id": "772501fe-39fb-4104-b7e9-37910561a3f1",
+    "request_id": "859ec546-894b-4639-ad83-23738f70c73b",
+    "target_request_id": "17ccecec-fa80-4af3-ba44-31f3deb24e8d",
+    "version": "receipt-rules-v1",
+    "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2"
+  }
+}

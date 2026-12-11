@@ -1,0 +1,2 @@
+request_id=e72ed175-8af1-4602-9f1b-010948a11eb1 device=cpu ocr_predict_calls=1
+All three fields and the answer match the shared OCR snapshot. Model hashes match stage 0.

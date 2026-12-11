@@ -1,0 +1,207 @@
+{
+  "dataset_version": "receipt-synthetic-v1",
+  "quality": {
+    "all": {
+      "fields": {
+        "correct": 41,
+        "total": 42,
+        "rate": 0.9761904761904762
+      },
+      "date": {
+        "correct": 14,
+        "total": 14,
+        "rate": 1.0
+      },
+      "document_id": {
+        "correct": 14,
+        "total": 14,
+        "rate": 1.0
+      },
+      "total_including_tax": {
+        "correct": 13,
+        "total": 14,
+        "rate": 0.9285714285714286
+      },
+      "all_fields_on_document": {
+        "correct": 13,
+        "total": 14,
+        "rate": 0.9285714285714286
+      },
+      "qa_answerable": {
+        "correct": 23,
+        "total": 24,
+        "rate": 0.9583333333333334
+      },
+      "qa_refusal": {
+        "correct": 8,
+        "total": 8,
+        "rate": 1.0
+      },
+      "qa_evidence": {
+        "correct": 22,
+        "total": 25,
+        "rate": 0.88
+      },
+      "qa_empty_evidence": {
+        "correct": 7,
+        "total": 7,
+        "rate": 1.0
+      },
+      "qa_refusal_by_status": {
+        "missing": {
+          "correct": 3,
+          "total": 3,
+          "rate": 1.0
+        },
+        "conflict": {
+          "correct": 1,
+          "total": 1,
+          "rate": 1.0
+        },
+        "unsupported": {
+          "correct": 4,
+          "total": 4,
+          "rate": 1.0
+        }
+      }
+    },
+    "dev": {
+      "fields": {
+        "correct": 41,
+        "total": 42,
+        "rate": 0.9761904761904762
+      },
+      "date": {
+        "correct": 14,
+        "total": 14,
+        "rate": 1.0
+      },
+      "document_id": {
+        "correct": 14,
+        "total": 14,
+        "rate": 1.0
+      },
+      "total_including_tax": {
+        "correct": 13,
+        "total": 14,
+        "rate": 0.9285714285714286
+      },
+      "all_fields_on_document": {
+        "correct": 13,
+        "total": 14,
+        "rate": 0.9285714285714286
+      },
+      "qa_answerable": {
+        "correct": 23,
+        "total": 24,
+        "rate": 0.9583333333333334
+      },
+      "qa_refusal": {
+        "correct": 8,
+        "total": 8,
+        "rate": 1.0
+      },
+      "qa_evidence": {
+        "correct": 22,
+        "total": 25,
+        "rate": 0.88
+      },
+      "qa_empty_evidence": {
+        "correct": 7,
+        "total": 7,
+        "rate": 1.0
+      },
+      "qa_refusal_by_status": {
+        "missing": {
+          "correct": 3,
+          "total": 3,
+          "rate": 1.0
+        },
+        "conflict": {
+          "correct": 1,
+          "total": 1,
+          "rate": 1.0
+        },
+        "unsupported": {
+          "correct": 4,
+          "total": 4,
+          "rate": 1.0
+        }
+      }
+    }
+  },
+  "performance": {
+    "host": {
+      "os": "Windows-11-10.0.26300-SP0",
+      "cpu": "Intel(R) Core(TM) i7-14700HX",
+      "logical_cpus": 28,
+      "ram_bytes": 16886714368
+    },
+    "profile_id": "receipt-http-single-v1",
+    "concurrency": 1,
+    "input_sizes": {
+      "720x360": 8,
+      "240x120": 1,
+      "180x90": 1,
+      "720x390": 4
+    },
+    "cold_start_ready_ms": 1216.6480999439955,
+    "cold_first_upload": {
+      "ok": true,
+      "status": 201,
+      "latency_ms": 18241.343600209802,
+      "request_id": "c090a714-7d2e-4e03-8987-4ca515d8505f",
+      "body": {
+        "document_id": "c4272024-4742-470b-93c2-6e70cbab6e40",
+        "request_id": "c090a714-7d2e-4e03-8987-4ca515d8505f",
+        "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2"
+      }
+    },
+    "warmup_upload": {
+      "ok": true,
+      "status": 201,
+      "latency_ms": 4625.493200030178,
+      "request_id": "25e5dc68-9426-46ed-8cc7-8469a5d6f4f4",
+      "body": {
+        "document_id": "b9acef39-4ff0-4589-8394-f9a7e8849da6",
+        "request_id": "25e5dc68-9426-46ed-8cc7-8469a5d6f4f4",
+        "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2"
+      }
+    },
+    "endpoints": {
+      "预热后上传": {
+        "planned": 14,
+        "attempted": 14,
+        "successful": 14,
+        "errors": 0,
+        "skipped": 0,
+        "p50_ms": 3996.487299911678,
+        "p95_ms": 7387.3278996907175,
+        "serial_success_per_second": 0.2354067730398501
+      },
+      "字段读取": {
+        "planned": 14,
+        "attempted": 14,
+        "successful": 14,
+        "errors": 0,
+        "skipped": 0,
+        "p50_ms": 20.335900131613016,
+        "p95_ms": 30.736600048840046,
+        "serial_success_per_second": 50.87174190006521
+      },
+      "问答读取": {
+        "planned": 32,
+        "attempted": 32,
+        "successful": 32,
+        "errors": 0,
+        "skipped": 0,
+        "p50_ms": 20.508599933236837,
+        "p95_ms": 31.858500093221664,
+        "serial_success_per_second": 48.44554154002944
+      }
+    },
+    "ocr_predict_calls_including_cold_and_warmup": 16,
+    "peak_rss_bytes": 491589632,
+    "peak_rss_method": "Windows process PeakWorkingSetSize"
+  }
+}

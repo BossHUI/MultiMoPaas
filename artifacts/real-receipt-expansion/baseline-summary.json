@@ -1,0 +1,272 @@
+{
+  "dataset_version": "receipt-real-cord-splits-v2",
+  "evidence_scoring": "exact-v1",
+  "quality": {
+    "all": {
+      "fields": {
+        "correct": 0,
+        "total": 29,
+        "rate": 0.0
+      },
+      "date": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "document_id": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "total_including_tax": {
+        "correct": 0,
+        "total": 29,
+        "rate": 0.0
+      },
+      "all_fields_on_document": {
+        "correct": 0,
+        "total": 29,
+        "rate": 0.0
+      },
+      "qa_answerable": {
+        "correct": 0,
+        "total": 29,
+        "rate": 0.0
+      },
+      "qa_refusal": {
+        "correct": 60,
+        "total": 60,
+        "rate": 1.0
+      },
+      "qa_evidence": {
+        "correct": 0,
+        "total": 29,
+        "rate": 0.0
+      },
+      "qa_empty_evidence": {
+        "correct": 60,
+        "total": 60,
+        "rate": 1.0
+      },
+      "qa_refusal_by_status": {
+        "missing": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "conflict": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "unsupported": {
+          "correct": 60,
+          "total": 60,
+          "rate": 1.0
+        }
+      }
+    },
+    "dev": {
+      "fields": {
+        "correct": 0,
+        "total": 17,
+        "rate": 0.0
+      },
+      "date": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "document_id": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "total_including_tax": {
+        "correct": 0,
+        "total": 17,
+        "rate": 0.0
+      },
+      "all_fields_on_document": {
+        "correct": 0,
+        "total": 17,
+        "rate": 0.0
+      },
+      "qa_answerable": {
+        "correct": 0,
+        "total": 17,
+        "rate": 0.0
+      },
+      "qa_refusal": {
+        "correct": 40,
+        "total": 40,
+        "rate": 1.0
+      },
+      "qa_evidence": {
+        "correct": 0,
+        "total": 17,
+        "rate": 0.0
+      },
+      "qa_empty_evidence": {
+        "correct": 40,
+        "total": 40,
+        "rate": 1.0
+      },
+      "qa_refusal_by_status": {
+        "missing": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "conflict": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "unsupported": {
+          "correct": 40,
+          "total": 40,
+          "rate": 1.0
+        }
+      }
+    },
+    "frozen": {
+      "fields": {
+        "correct": 0,
+        "total": 12,
+        "rate": 0.0
+      },
+      "date": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "document_id": {
+        "correct": 0,
+        "total": 0,
+        "rate": null
+      },
+      "total_including_tax": {
+        "correct": 0,
+        "total": 12,
+        "rate": 0.0
+      },
+      "all_fields_on_document": {
+        "correct": 0,
+        "total": 12,
+        "rate": 0.0
+      },
+      "qa_answerable": {
+        "correct": 0,
+        "total": 12,
+        "rate": 0.0
+      },
+      "qa_refusal": {
+        "correct": 20,
+        "total": 20,
+        "rate": 1.0
+      },
+      "qa_evidence": {
+        "correct": 0,
+        "total": 12,
+        "rate": 0.0
+      },
+      "qa_empty_evidence": {
+        "correct": 20,
+        "total": 20,
+        "rate": 1.0
+      },
+      "qa_refusal_by_status": {
+        "missing": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "conflict": {
+          "correct": 0,
+          "total": 0,
+          "rate": null
+        },
+        "unsupported": {
+          "correct": 20,
+          "total": 20,
+          "rate": 1.0
+        }
+      }
+    }
+  },
+  "performance": {
+    "host": {
+      "os": "Windows-11-10.0.26300-SP0",
+      "cpu": "Intel(R) Core(TM) i7-14700HX",
+      "logical_cpus": 28,
+      "ram_bytes": 16886714368
+    },
+    "profile_id": "receipt-http-single-v1",
+    "concurrency": 1,
+    "input_sizes": {
+      "432x648": 4,
+      "960x1280": 3,
+      "864x1296": 27,
+      "2304x4096": 1,
+      "576x864": 11,
+      "1836x3264": 2,
+      "450x640": 1,
+      "1108x1478": 2,
+      "1773x2364": 1,
+      "476x616": 1,
+      "2048x2048": 1,
+      "1152x1728": 2,
+      "648x1152": 1,
+      "720x1280": 1,
+      "776x1280": 1,
+      "605x1280": 1
+    },
+    "cold_start_ready_ms": 1251.7297999947914,
+    "cold_first_upload": {
+      "ok": true,
+      "status": 201,
+      "latency_ms": 19857.261200006178
+    },
+    "warmup_upload": {
+      "ok": true,
+      "status": 201,
+      "latency_ms": 4111.534600000596
+    },
+    "endpoints": {
+      "预热后上传": {
+        "planned": 60,
+        "attempted": 60,
+        "successful": 60,
+        "errors": 0,
+        "skipped": 0,
+        "p50_ms": 12692.874000000302,
+        "p95_ms": 32690.242199998465,
+        "serial_success_per_second": 0.06769313225228468
+      },
+      "字段读取": {
+        "planned": 60,
+        "attempted": 60,
+        "successful": 60,
+        "errors": 0,
+        "skipped": 0,
+        "p50_ms": 20.392500002344605,
+        "p95_ms": 27.919000000110827,
+        "serial_success_per_second": 50.5473008992417
+      },
+      "问答读取": {
+        "planned": 89,
+        "attempted": 89,
+        "successful": 89,
+        "errors": 0,
+        "skipped": 0,
+        "p50_ms": 20.247699998435564,
+        "p95_ms": 29.544600001827348,
+        "serial_success_per_second": 50.27053739388338
+      }
+    },
+    "ocr_predict_calls_including_cold_and_warmup": 62,
+    "peak_rss_bytes": 3070414848,
+    "peak_rss_method": "Windows process PeakWorkingSetSize"
+  }
+}

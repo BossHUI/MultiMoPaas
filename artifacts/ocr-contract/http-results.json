@@ -1,0 +1,754 @@
+{
+  "health_before": {
+    "http_status": 200,
+    "body": {
+      "status": "ok",
+      "request_id": "cff932cb-c1ec-4a22-bdd5-c3ab3310de57",
+      "ocr_predict_calls": 0
+    }
+  },
+  "upload": {
+    "http_status": 201,
+    "body": {
+      "document_id": "bd2cfdcd-ac64-4662-8b5b-4b131ffdb638",
+      "request_id": "7cf2101c-1ed2-4325-87d6-04ba8ce69996",
+      "ocr_version": "pp-ocrv5-mobile:f954fb5ef3caebec1ad31bf1e3f58260fe0cce75d384ebafbda572ea348e8a82",
+      "ocr_snapshot": {
+        "contract": "ocr-snapshot-v1",
+        "image_size": [
+          720,
+          360
+        ],
+        "coordinate_space": "original_display_pixels",
+        "reading_order": "backend"
+      }
+    }
+  },
+  "health_after_upload": {
+    "http_status": 200,
+    "body": {
+      "status": "ok",
+      "request_id": "2a674cf3-b678-488f-b271-47091b529bc2",
+      "ocr_predict_calls": 1
+    }
+  },
+  "fields": {
+    "http_status": 200,
+    "body": {
+      "request_id": "e26ebbca-96b6-4112-b180-383526f5d86c",
+      "document_id": "bd2cfdcd-ac64-4662-8b5b-4b131ffdb638",
+      "ocr_version": "pp-ocrv5-mobile:f954fb5ef3caebec1ad31bf1e3f58260fe0cce75d384ebafbda572ea348e8a82",
+      "version": "receipt-rules-v1",
+      "ocr_snapshot": {
+        "contract": "ocr-snapshot-v1",
+        "image_size": [
+          720,
+          360
+        ],
+        "coordinate_space": "original_display_pixels",
+        "reading_order": "backend"
+      },
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-12-10",
+          "evidence": [
+            {
+              "line_index": 2,
+              "line": {
+                "text": "DATE: 2026-12-10",
+                "confidence": 0.9961345791816711,
+                "polygon": [
+                  [
+                    42,
+                    173
+                  ],
+                  [
+                    395,
+                    173
+                  ],
+                  [
+                    395,
+                    218
+                  ],
+                  [
+                    42,
+                    218
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "DEMO-001",
+          "evidence": [
+            {
+              "line_index": 1,
+              "line": {
+                "text": "ID: DEMO-001",
+                "confidence": 0.9706317782402039,
+                "polygon": [
+                  [
+                    44,
+                    104
+                  ],
+                  [
+                    319,
+                    104
+                  ],
+                  [
+                    319,
+                    146
+                  ],
+                  [
+                    44,
+                    146
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "128.50",
+          "evidence": [
+            {
+              "line_index": 3,
+              "line": {
+                "text": "TOTAL: 128.50",
+                "confidence": 0.9613291621208191,
+                "polygon": [
+                  [
+                    42,
+                    242
+                  ],
+                  [
+                    334,
+                    242
+                  ],
+                  [
+                    334,
+                    288
+                  ],
+                  [
+                    42,
+                    288
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "question": {
+    "http_status": 200,
+    "body": {
+      "request_id": "c9b9744b-aec4-4edf-9c61-56db828e6f62",
+      "document_id": "bd2cfdcd-ac64-4662-8b5b-4b131ffdb638",
+      "ocr_version": "pp-ocrv5-mobile:f954fb5ef3caebec1ad31bf1e3f58260fe0cce75d384ebafbda572ea348e8a82",
+      "version": "receipt-rules-v1",
+      "ocr_snapshot": {
+        "contract": "ocr-snapshot-v1",
+        "image_size": [
+          720,
+          360
+        ],
+        "coordinate_space": "original_display_pixels",
+        "reading_order": "backend"
+      },
+      "status": "ok",
+      "field": "total_including_tax",
+      "answer": "128.50",
+      "evidence": [
+        {
+          "line_index": 3,
+          "line": {
+            "text": "TOTAL: 128.50",
+            "confidence": 0.9613291621208191,
+            "polygon": [
+              [
+                42,
+                242
+              ],
+              [
+                334,
+                242
+              ],
+              [
+                334,
+                288
+              ],
+              [
+                42,
+                288
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "field_feedback": {
+    "http_status": 201,
+    "body": {
+      "feedback_id": "c627a22d-4a54-4989-a477-3f65687d508c",
+      "document_id": "bd2cfdcd-ac64-4662-8b5b-4b131ffdb638",
+      "request_id": "63b607ec-ba15-4869-bbd0-d070c161bd58",
+      "target_request_id": "e26ebbca-96b6-4112-b180-383526f5d86c",
+      "version": "receipt-rules-v1",
+      "ocr_version": "pp-ocrv5-mobile:f954fb5ef3caebec1ad31bf1e3f58260fe0cce75d384ebafbda572ea348e8a82",
+      "review_id": "c627a22d-4a54-4989-a477-3f65687d508c"
+    }
+  },
+  "answer_feedback": {
+    "http_status": 201,
+    "body": {
+      "feedback_id": "fcb2a865-1afa-48d5-8640-d7dee45d8aa6",
+      "document_id": "bd2cfdcd-ac64-4662-8b5b-4b131ffdb638",
+      "request_id": "71705a9d-1b38-4b77-9f22-d275de472862",
+      "target_request_id": "c9b9744b-aec4-4edf-9c61-56db828e6f62",
+      "version": "receipt-rules-v1",
+      "ocr_version": "pp-ocrv5-mobile:f954fb5ef3caebec1ad31bf1e3f58260fe0cce75d384ebafbda572ea348e8a82",
+      "review_id": "fcb2a865-1afa-48d5-8640-d7dee45d8aa6"
+    }
+  },
+  "invalid_image": {
+    "http_status": 415,
+    "body": {
+      "request_id": "b114839b-95ce-418a-b089-77b83d612c72",
+      "error": {
+        "code": "invalid_image",
+        "message": "Uploaded bytes could not be decoded as an image."
+      }
+    }
+  },
+  "oversize_file": {
+    "http_status": 413,
+    "body": {
+      "request_id": "2c43bd39-04c6-40b0-9e87-39a80813d93b",
+      "error": {
+        "code": "image_too_large",
+        "message": "Image exceeds the 8 MiB file limit."
+      }
+    }
+  },
+  "oversize_body": {
+    "http_status": 413,
+    "body": {
+      "request_id": "ca6a4a25-f092-4bab-8a9e-6367efc9d1fa",
+      "error": {
+        "code": "body_too_large",
+        "message": "Request body exceeds the endpoint limit."
+      }
+    }
+  },
+  "oversize_chunked_body": {
+    "http_status": 413,
+    "body": {
+      "request_id": "6e72b98a-dc42-4225-b567-c10b1692dbc8",
+      "error": {
+        "code": "body_too_large",
+        "message": "Request body exceeds the endpoint limit."
+      }
+    }
+  },
+  "oversize_pixels": {
+    "http_status": 413,
+    "body": {
+      "request_id": "dba5209b-3359-4bab-b132-3ff353472aef",
+      "error": {
+        "code": "image_too_large",
+        "message": "Image exceeds the 16,000,000-pixel limit."
+      }
+    }
+  },
+  "missing_document": {
+    "http_status": 404,
+    "body": {
+      "request_id": "97e2dda4-0d75-4db6-ad02-41d30d42575b",
+      "error": {
+        "code": "document_not_found",
+        "message": "No document matches that ID."
+      }
+    }
+  },
+  "missing_document_question": {
+    "http_status": 404,
+    "body": {
+      "request_id": "8a0ca3fb-5fec-4f79-b054-500511c845bb",
+      "error": {
+        "code": "document_not_found",
+        "message": "No document matches that ID."
+      }
+    }
+  },
+  "invalid_question": {
+    "http_status": 422,
+    "body": {
+      "request_id": "fa4e0d4e-12b1-4b57-8b02-86d11cc08d5a",
+      "error": {
+        "code": "invalid_request",
+        "message": "Check the required fields and request format."
+      }
+    }
+  },
+  "invalid_feedback_target": {
+    "http_status": 404,
+    "body": {
+      "request_id": "0c492edb-bab1-4b5a-8bcd-54d703b9c6d0",
+      "error": {
+        "code": "feedback_target_not_found",
+        "message": "No field or question request matches that document and request ID."
+      }
+    }
+  },
+  "health_after": {
+    "http_status": 200,
+    "body": {
+      "status": "ok",
+      "request_id": "680b106c-bd5b-4a4f-a6a0-7b12867ba56d",
+      "ocr_predict_calls": 1
+    }
+  },
+  "restarted_fields": {
+    "http_status": 200,
+    "body": {
+      "request_id": "a9d66bed-297f-4919-89c2-8b4dd70279af",
+      "document_id": "bd2cfdcd-ac64-4662-8b5b-4b131ffdb638",
+      "ocr_version": "pp-ocrv5-mobile:f954fb5ef3caebec1ad31bf1e3f58260fe0cce75d384ebafbda572ea348e8a82",
+      "version": "receipt-rules-v1",
+      "ocr_snapshot": {
+        "contract": "ocr-snapshot-v1",
+        "image_size": [
+          720,
+          360
+        ],
+        "coordinate_space": "original_display_pixels",
+        "reading_order": "backend"
+      },
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-12-10",
+          "evidence": [
+            {
+              "line_index": 2,
+              "line": {
+                "text": "DATE: 2026-12-10",
+                "confidence": 0.9961345791816711,
+                "polygon": [
+                  [
+                    42,
+                    173
+                  ],
+                  [
+                    395,
+                    173
+                  ],
+                  [
+                    395,
+                    218
+                  ],
+                  [
+                    42,
+                    218
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "DEMO-001",
+          "evidence": [
+            {
+              "line_index": 1,
+              "line": {
+                "text": "ID: DEMO-001",
+                "confidence": 0.9706317782402039,
+                "polygon": [
+                  [
+                    44,
+                    104
+                  ],
+                  [
+                    319,
+                    104
+                  ],
+                  [
+                    319,
+                    146
+                  ],
+                  [
+                    44,
+                    146
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "128.50",
+          "evidence": [
+            {
+              "line_index": 3,
+              "line": {
+                "text": "TOTAL: 128.50",
+                "confidence": 0.9613291621208191,
+                "polygon": [
+                  [
+                    42,
+                    242
+                  ],
+                  [
+                    334,
+                    242
+                  ],
+                  [
+                    334,
+                    288
+                  ],
+                  [
+                    42,
+                    288
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "restarted_question": {
+    "http_status": 200,
+    "body": {
+      "request_id": "e4c27476-6430-4815-9ac0-64195e38181c",
+      "document_id": "bd2cfdcd-ac64-4662-8b5b-4b131ffdb638",
+      "ocr_version": "pp-ocrv5-mobile:f954fb5ef3caebec1ad31bf1e3f58260fe0cce75d384ebafbda572ea348e8a82",
+      "version": "receipt-rules-v1",
+      "ocr_snapshot": {
+        "contract": "ocr-snapshot-v1",
+        "image_size": [
+          720,
+          360
+        ],
+        "coordinate_space": "original_display_pixels",
+        "reading_order": "backend"
+      },
+      "status": "ok",
+      "field": "total_including_tax",
+      "answer": "128.50",
+      "evidence": [
+        {
+          "line_index": 3,
+          "line": {
+            "text": "TOTAL: 128.50",
+            "confidence": 0.9613291621208191,
+            "polygon": [
+              [
+                42,
+                242
+              ],
+              [
+                334,
+                242
+              ],
+              [
+                334,
+                288
+              ],
+              [
+                42,
+                288
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "restarted_health": {
+    "http_status": 200,
+    "body": {
+      "status": "ok",
+      "request_id": "08c0ec50-e2ef-4820-989d-2f10587c49da",
+      "ocr_predict_calls": 0
+    }
+  },
+  "ocr_failed": {
+    "http_status": 503,
+    "body": {
+      "request_id": "a18ef833-bfa8-406d-9cc8-64ced21a42c5",
+      "error": {
+        "code": "ocr_failed",
+        "message": "The local OCR backend could not process the image."
+      }
+    }
+  },
+  "read_during_ocr_failure": {
+    "http_status": 200,
+    "body": {
+      "request_id": "c20b517f-a288-4d74-92a2-23c5067824e7",
+      "document_id": "bd2cfdcd-ac64-4662-8b5b-4b131ffdb638",
+      "ocr_version": "pp-ocrv5-mobile:f954fb5ef3caebec1ad31bf1e3f58260fe0cce75d384ebafbda572ea348e8a82",
+      "version": "receipt-rules-v1",
+      "ocr_snapshot": {
+        "contract": "ocr-snapshot-v1",
+        "image_size": [
+          720,
+          360
+        ],
+        "coordinate_space": "original_display_pixels",
+        "reading_order": "backend"
+      },
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-12-10",
+          "evidence": [
+            {
+              "line_index": 2,
+              "line": {
+                "text": "DATE: 2026-12-10",
+                "confidence": 0.9961345791816711,
+                "polygon": [
+                  [
+                    42,
+                    173
+                  ],
+                  [
+                    395,
+                    173
+                  ],
+                  [
+                    395,
+                    218
+                  ],
+                  [
+                    42,
+                    218
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "DEMO-001",
+          "evidence": [
+            {
+              "line_index": 1,
+              "line": {
+                "text": "ID: DEMO-001",
+                "confidence": 0.9706317782402039,
+                "polygon": [
+                  [
+                    44,
+                    104
+                  ],
+                  [
+                    319,
+                    104
+                  ],
+                  [
+                    319,
+                    146
+                  ],
+                  [
+                    44,
+                    146
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "128.50",
+          "evidence": [
+            {
+              "line_index": 3,
+              "line": {
+                "text": "TOTAL: 128.50",
+                "confidence": 0.9613291621208191,
+                "polygon": [
+                  [
+                    42,
+                    242
+                  ],
+                  [
+                    334,
+                    242
+                  ],
+                  [
+                    334,
+                    288
+                  ],
+                  [
+                    42,
+                    288
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "ocr_contract": {
+    "encoded_size": [
+      360,
+      720
+    ],
+    "display_size": [
+      720,
+      360
+    ],
+    "exif_orientation": 6,
+    "reference_polygon_iou": [
+      {
+        "text": "SAMPLE RECEIPT",
+        "reference_iou": 1.0
+      },
+      {
+        "text": "ID: DEMO-001",
+        "reference_iou": 1.0
+      },
+      {
+        "text": "DATE: 2026-12-10",
+        "reference_iou": 0.9538707889388434
+      },
+      {
+        "text": "TOTAL: 128.50",
+        "reference_iou": 1.0
+      }
+    ],
+    "snapshot": {
+      "lines": [
+        {
+          "text": "SAMPLE RECEIPT",
+          "confidence": 0.9833975434303284,
+          "polygon": [
+            [
+              43,
+              34
+            ],
+            [
+              409,
+              34
+            ],
+            [
+              409,
+              76
+            ],
+            [
+              43,
+              76
+            ]
+          ]
+        },
+        {
+          "text": "ID: DEMO-001",
+          "confidence": 0.9706317782402039,
+          "polygon": [
+            [
+              44,
+              104
+            ],
+            [
+              319,
+              104
+            ],
+            [
+              319,
+              146
+            ],
+            [
+              44,
+              146
+            ]
+          ]
+        },
+        {
+          "text": "DATE: 2026-12-10",
+          "confidence": 0.9961345791816711,
+          "polygon": [
+            [
+              42,
+              173
+            ],
+            [
+              395,
+              173
+            ],
+            [
+              395,
+              218
+            ],
+            [
+              42,
+              218
+            ]
+          ]
+        },
+        {
+          "text": "TOTAL: 128.50",
+          "confidence": 0.9613291621208191,
+          "polygon": [
+            [
+              42,
+              242
+            ],
+            [
+              334,
+              242
+            ],
+            [
+              334,
+              288
+            ],
+            [
+              42,
+              288
+            ]
+          ]
+        }
+      ],
+      "model_files_sha256": {
+        "PP-OCRv5_mobile_det": {
+          "inference.json": "05feef1acb00aa4cd7362b15f7f501fc4f99d7b1fa73c1c871e0c7b1504b0f5c",
+          "inference.pdiparams": "afa1820cb16c1fd0dad589d0f8b389139061c1ef6d68019685fd07be997dda5b",
+          "inference.yml": "98069072e1b6b37d727fd9d9f11725faa46d6ea0de012f2ed26caea011c37699"
+        },
+        "PP-OCRv5_mobile_rec": {
+          "inference.json": "24587345250c7332d0fc6f9a44e794d078cdaeb64c302fef906f325619de2569",
+          "inference.pdiparams": "2460da90875937c94db97eba74ae3d9e5d4c4c57c42f1f41531c09a26bcc771a",
+          "inference.yml": "5dfeb2777f6d0db8177d8128a8acfcf6e6276dc4ac73ea3bf0dc06d6a5e85d8e"
+        }
+      },
+      "prediction_ms": 4624.04,
+      "image_size": [
+        720,
+        360
+      ]
+    },
+    "preprocessing": "exif-display-raster-v1"
+  },
+  "verification": {
+    "initial_pid": 70380,
+    "restarted_pid": 45932,
+    "persisted_feedback_count": 2
+  }
+}

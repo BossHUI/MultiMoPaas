@@ -1,0 +1,1162 @@
+{
+  "passed": true,
+  "checks": {
+    "all_uploads_and_reads_succeeded": true,
+    "one_ocr_per_image": true,
+    "fields_value_gain": true,
+    "fields_joint_gain": true,
+    "fields_no_regression": true,
+    "questions_value_gain": true,
+    "questions_joint_gain": true,
+    "questions_no_regression": true,
+    "refusals_preserved": true
+  },
+  "metrics": {
+    "baseline": {
+      "fields": {
+        "value_correct": {
+          "correct": 0,
+          "total": 9,
+          "rate": 0.0
+        },
+        "evidence_correct": {
+          "exact-v1": {
+            "correct": 0,
+            "total": 9,
+            "rate": 0.0
+          },
+          "fragments-v2": {
+            "correct": 0,
+            "total": 9,
+            "rate": 0.0
+          },
+          "receipt-amount-evidence-roles-v1": {
+            "correct": 0,
+            "total": 9,
+            "rate": 0.0
+          }
+        },
+        "joint_correct": {
+          "exact-v1": {
+            "correct": 0,
+            "total": 9,
+            "rate": 0.0
+          },
+          "fragments-v2": {
+            "correct": 0,
+            "total": 9,
+            "rate": 0.0
+          },
+          "receipt-amount-evidence-roles-v1": {
+            "correct": 0,
+            "total": 9,
+            "rate": 0.0
+          }
+        },
+        "tax_as_total": {
+          "correct": 0,
+          "total": 9,
+          "rate": 0.0
+        }
+      },
+      "questions": {
+        "value_correct": {
+          "correct": 0,
+          "total": 9,
+          "rate": 0.0
+        },
+        "evidence_correct": {
+          "exact-v1": {
+            "correct": 0,
+            "total": 9,
+            "rate": 0.0
+          },
+          "fragments-v2": {
+            "correct": 0,
+            "total": 9,
+            "rate": 0.0
+          },
+          "receipt-amount-evidence-roles-v1": {
+            "correct": 0,
+            "total": 9,
+            "rate": 0.0
+          }
+        },
+        "joint_correct": {
+          "exact-v1": {
+            "correct": 0,
+            "total": 9,
+            "rate": 0.0
+          },
+          "fragments-v2": {
+            "correct": 0,
+            "total": 9,
+            "rate": 0.0
+          },
+          "receipt-amount-evidence-roles-v1": {
+            "correct": 0,
+            "total": 9,
+            "rate": 0.0
+          }
+        },
+        "tax_as_total": {
+          "correct": 0,
+          "total": 9,
+          "rate": 0.0
+        }
+      },
+      "unsupported_refusal": {
+        "correct": 9,
+        "total": 9,
+        "rate": 1.0
+      }
+    },
+    "candidate": {
+      "fields": {
+        "value_correct": {
+          "correct": 2,
+          "total": 9,
+          "rate": 0.2222222222222222
+        },
+        "evidence_correct": {
+          "exact-v1": {
+            "correct": 0,
+            "total": 9,
+            "rate": 0.0
+          },
+          "fragments-v2": {
+            "correct": 0,
+            "total": 9,
+            "rate": 0.0
+          },
+          "receipt-amount-evidence-roles-v1": {
+            "correct": 2,
+            "total": 9,
+            "rate": 0.2222222222222222
+          }
+        },
+        "joint_correct": {
+          "exact-v1": {
+            "correct": 0,
+            "total": 9,
+            "rate": 0.0
+          },
+          "fragments-v2": {
+            "correct": 0,
+            "total": 9,
+            "rate": 0.0
+          },
+          "receipt-amount-evidence-roles-v1": {
+            "correct": 2,
+            "total": 9,
+            "rate": 0.2222222222222222
+          }
+        },
+        "tax_as_total": {
+          "correct": 0,
+          "total": 9,
+          "rate": 0.0
+        }
+      },
+      "questions": {
+        "value_correct": {
+          "correct": 2,
+          "total": 9,
+          "rate": 0.2222222222222222
+        },
+        "evidence_correct": {
+          "exact-v1": {
+            "correct": 0,
+            "total": 9,
+            "rate": 0.0
+          },
+          "fragments-v2": {
+            "correct": 0,
+            "total": 9,
+            "rate": 0.0
+          },
+          "receipt-amount-evidence-roles-v1": {
+            "correct": 2,
+            "total": 9,
+            "rate": 0.2222222222222222
+          }
+        },
+        "joint_correct": {
+          "exact-v1": {
+            "correct": 0,
+            "total": 9,
+            "rate": 0.0
+          },
+          "fragments-v2": {
+            "correct": 0,
+            "total": 9,
+            "rate": 0.0
+          },
+          "receipt-amount-evidence-roles-v1": {
+            "correct": 2,
+            "total": 9,
+            "rate": 0.2222222222222222
+          }
+        },
+        "tax_as_total": {
+          "correct": 0,
+          "total": 9,
+          "rate": 0.0
+        }
+      },
+      "unsupported_refusal": {
+        "correct": 9,
+        "total": 9,
+        "rate": 1.0
+      }
+    }
+  },
+  "failures": [],
+  "ocr_calls": 9,
+  "runtimes": {
+    "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2": {
+      "model_files_sha256": {
+        "PP-OCRv5_mobile_det": {
+          "inference.json": "05feef1acb00aa4cd7362b15f7f501fc4f99d7b1fa73c1c871e0c7b1504b0f5c",
+          "inference.pdiparams": "afa1820cb16c1fd0dad589d0f8b389139061c1ef6d68019685fd07be997dda5b",
+          "inference.yml": "98069072e1b6b37d727fd9d9f11725faa46d6ea0de012f2ed26caea011c37699"
+        },
+        "PP-OCRv5_mobile_rec": {
+          "inference.json": "24587345250c7332d0fc6f9a44e794d078cdaeb64c302fef906f325619de2569",
+          "inference.pdiparams": "2460da90875937c94db97eba74ae3d9e5d4c4c57c42f1f41531c09a26bcc771a",
+          "inference.yml": "5dfeb2777f6d0db8177d8128a8acfcf6e6276dc4ac73ea3bf0dc06d6a5e85d8e"
+        }
+      },
+      "runtime": {
+        "python": "3.12.16",
+        "paddlepaddle": "3.2.0",
+        "paddleocr": "3.3.2",
+        "paddlex": "3.3.10",
+        "Pillow": "12.2.0",
+        "device": "cpu",
+        "cuda_build": false,
+        "cpu_threads": 4,
+        "mkldnn": false
+      },
+      "preprocessing": "original-image-v1"
+    }
+  },
+  "service_source_id": "sha256:3ebf9b01877deb8bc3d01aa7b78a0d201aa73fc059e4796f7e55afa72511c0d9",
+  "pairs": [
+    {
+      "id": "cord-v2-validation-005",
+      "gold": "8000.00",
+      "image_sha256": "f2f39d5f12253390f4c8264a8fa96e9bfdde78009e57068cb05ca5ad3c5b7d02",
+      "baseline": {
+        "unsupported_refusal": true,
+        "fields": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        },
+        "questions": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        }
+      },
+      "candidate": {
+        "unsupported_refusal": true,
+        "fields": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        },
+        "questions": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        }
+      }
+    },
+    {
+      "id": "cord-v2-validation-011",
+      "gold": "89100.00",
+      "image_sha256": "b6ed97de45b7f317bdc9fa6ff739d281cf4095761b145e07450bc06d627d59e2",
+      "baseline": {
+        "unsupported_refusal": true,
+        "fields": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        },
+        "questions": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        }
+      },
+      "candidate": {
+        "unsupported_refusal": true,
+        "fields": {
+          "status": "ok",
+          "value": "89100.00",
+          "citations": [
+            {
+              "line_index": 13,
+              "line": {
+                "text": "Total",
+                "confidence": 0.9963141679763794,
+                "polygon": [
+                  [
+                    98,
+                    833
+                  ],
+                  [
+                    185,
+                    831
+                  ],
+                  [
+                    187,
+                    871
+                  ],
+                  [
+                    99,
+                    873
+                  ]
+                ]
+              }
+            },
+            {
+              "line_index": 14,
+              "line": {
+                "text": "89.100",
+                "confidence": 0.9958705306053162,
+                "polygon": [
+                  [
+                    732,
+                    825
+                  ],
+                  [
+                    831,
+                    825
+                  ],
+                  [
+                    831,
+                    861
+                  ],
+                  [
+                    732,
+                    861
+                  ]
+                ]
+              }
+            }
+          ],
+          "value_correct": true,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": true
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": true
+          }
+        },
+        "questions": {
+          "status": "ok",
+          "value": "89100.00",
+          "citations": [
+            {
+              "line_index": 13,
+              "line": {
+                "text": "Total",
+                "confidence": 0.9963141679763794,
+                "polygon": [
+                  [
+                    98,
+                    833
+                  ],
+                  [
+                    185,
+                    831
+                  ],
+                  [
+                    187,
+                    871
+                  ],
+                  [
+                    99,
+                    873
+                  ]
+                ]
+              }
+            },
+            {
+              "line_index": 14,
+              "line": {
+                "text": "89.100",
+                "confidence": 0.9958705306053162,
+                "polygon": [
+                  [
+                    732,
+                    825
+                  ],
+                  [
+                    831,
+                    825
+                  ],
+                  [
+                    831,
+                    861
+                  ],
+                  [
+                    732,
+                    861
+                  ]
+                ]
+              }
+            }
+          ],
+          "value_correct": true,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": true
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": true
+          }
+        }
+      }
+    },
+    {
+      "id": "cord-v2-validation-013",
+      "gold": "45500.00",
+      "image_sha256": "ea239a07e2d5e7afe77c15d7854ce32e340be3c50561ec0d4c4bb504a99a965e",
+      "baseline": {
+        "unsupported_refusal": true,
+        "fields": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        },
+        "questions": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        }
+      },
+      "candidate": {
+        "unsupported_refusal": true,
+        "fields": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        },
+        "questions": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        }
+      }
+    },
+    {
+      "id": "cord-v2-validation-021",
+      "gold": "224908.00",
+      "image_sha256": "07310d0365e5b86c720d2b2a37ea9ff1868366ca33ab7eb31bc54fe1a58ed09c",
+      "baseline": {
+        "unsupported_refusal": true,
+        "fields": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        },
+        "questions": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        }
+      },
+      "candidate": {
+        "unsupported_refusal": true,
+        "fields": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        },
+        "questions": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        }
+      }
+    },
+    {
+      "id": "cord-v2-validation-022",
+      "gold": "308000.00",
+      "image_sha256": "d27f10eeadc2f3a4f1b7e277f07fd2a2c4c06ed24378b5ec949786ec39949c7b",
+      "baseline": {
+        "unsupported_refusal": true,
+        "fields": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        },
+        "questions": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        }
+      },
+      "candidate": {
+        "unsupported_refusal": true,
+        "fields": {
+          "status": "ok",
+          "value": "308000.00",
+          "citations": [
+            {
+              "line_index": 10,
+              "line": {
+                "text": "TOTAL",
+                "confidence": 0.9975821375846863,
+                "polygon": [
+                  [
+                    104,
+                    589
+                  ],
+                  [
+                    208,
+                    589
+                  ],
+                  [
+                    208,
+                    613
+                  ],
+                  [
+                    104,
+                    613
+                  ]
+                ]
+              }
+            },
+            {
+              "line_index": 11,
+              "line": {
+                "text": "308,000",
+                "confidence": 0.9365319609642029,
+                "polygon": [
+                  [
+                    332,
+                    588
+                  ],
+                  [
+                    489,
+                    590
+                  ],
+                  [
+                    489,
+                    621
+                  ],
+                  [
+                    332,
+                    619
+                  ]
+                ]
+              }
+            }
+          ],
+          "value_correct": true,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": true
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": true
+          }
+        },
+        "questions": {
+          "status": "ok",
+          "value": "308000.00",
+          "citations": [
+            {
+              "line_index": 10,
+              "line": {
+                "text": "TOTAL",
+                "confidence": 0.9975821375846863,
+                "polygon": [
+                  [
+                    104,
+                    589
+                  ],
+                  [
+                    208,
+                    589
+                  ],
+                  [
+                    208,
+                    613
+                  ],
+                  [
+                    104,
+                    613
+                  ]
+                ]
+              }
+            },
+            {
+              "line_index": 11,
+              "line": {
+                "text": "308,000",
+                "confidence": 0.9365319609642029,
+                "polygon": [
+                  [
+                    332,
+                    588
+                  ],
+                  [
+                    489,
+                    590
+                  ],
+                  [
+                    489,
+                    621
+                  ],
+                  [
+                    332,
+                    619
+                  ]
+                ]
+              }
+            }
+          ],
+          "value_correct": true,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": true
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": true
+          }
+        }
+      }
+    },
+    {
+      "id": "cord-v2-validation-023",
+      "gold": "20000.00",
+      "image_sha256": "e36fc1ae44633f01ddaa6632074333c8dfeb2e1463ceebd91c0ecb9ee7247385",
+      "baseline": {
+        "unsupported_refusal": true,
+        "fields": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        },
+        "questions": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        }
+      },
+      "candidate": {
+        "unsupported_refusal": true,
+        "fields": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        },
+        "questions": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        }
+      }
+    },
+    {
+      "id": "cord-v2-validation-061",
+      "gold": "8250.00",
+      "image_sha256": "aa2de89a0a51024f43ed5a0579453354447fba47b7714f4a19605fd96a0a67c4",
+      "baseline": {
+        "unsupported_refusal": true,
+        "fields": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        },
+        "questions": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        }
+      },
+      "candidate": {
+        "unsupported_refusal": true,
+        "fields": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        },
+        "questions": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        }
+      }
+    },
+    {
+      "id": "cord-v2-validation-062",
+      "gold": "62000.00",
+      "image_sha256": "225878d8720ee666d97c9cefd624d98fcd7647b8fb9aa79aafe0c06c0754110a",
+      "baseline": {
+        "unsupported_refusal": true,
+        "fields": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        },
+        "questions": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        }
+      },
+      "candidate": {
+        "unsupported_refusal": true,
+        "fields": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        },
+        "questions": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        }
+      }
+    },
+    {
+      "id": "cord-v2-validation-070",
+      "gold": "121798.00",
+      "image_sha256": "5114a62427b15bab6b9e37ab604f77224f69300b52ac24e9e9b2428733475c22",
+      "baseline": {
+        "unsupported_refusal": true,
+        "fields": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        },
+        "questions": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        }
+      },
+      "candidate": {
+        "unsupported_refusal": true,
+        "fields": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        },
+        "questions": {
+          "status": "missing",
+          "value": null,
+          "citations": [],
+          "value_correct": false,
+          "evidence_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          },
+          "tax_as_total": false,
+          "joint_correct": {
+            "exact-v1": false,
+            "fragments-v2": false,
+            "receipt-amount-evidence-roles-v1": false
+          }
+        }
+      }
+    }
+  ]
+}

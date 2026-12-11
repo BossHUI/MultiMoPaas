@@ -1,0 +1,274 @@
+{
+  "dataset_version": "receipt-synthetic-v1",
+  "quality": {
+    "all": {
+      "fields": {
+        "correct": 62,
+        "total": 66,
+        "rate": 0.9393939393939394
+      },
+      "date": {
+        "correct": 22,
+        "total": 22,
+        "rate": 1.0
+      },
+      "document_id": {
+        "correct": 21,
+        "total": 22,
+        "rate": 0.9545454545454546
+      },
+      "total_including_tax": {
+        "correct": 19,
+        "total": 22,
+        "rate": 0.8636363636363636
+      },
+      "all_fields_on_document": {
+        "correct": 19,
+        "total": 22,
+        "rate": 0.8636363636363636
+      },
+      "qa_answerable": {
+        "correct": 35,
+        "total": 38,
+        "rate": 0.9210526315789473
+      },
+      "qa_refusal": {
+        "correct": 18,
+        "total": 18,
+        "rate": 1.0
+      },
+      "qa_evidence": {
+        "correct": 35,
+        "total": 40,
+        "rate": 0.875
+      },
+      "qa_empty_evidence": {
+        "correct": 16,
+        "total": 16,
+        "rate": 1.0
+      },
+      "qa_refusal_by_status": {
+        "missing": {
+          "correct": 4,
+          "total": 4,
+          "rate": 1.0
+        },
+        "conflict": {
+          "correct": 2,
+          "total": 2,
+          "rate": 1.0
+        },
+        "unsupported": {
+          "correct": 12,
+          "total": 12,
+          "rate": 1.0
+        }
+      }
+    },
+    "dev": {
+      "fields": {
+        "correct": 41,
+        "total": 42,
+        "rate": 0.9761904761904762
+      },
+      "date": {
+        "correct": 14,
+        "total": 14,
+        "rate": 1.0
+      },
+      "document_id": {
+        "correct": 14,
+        "total": 14,
+        "rate": 1.0
+      },
+      "total_including_tax": {
+        "correct": 13,
+        "total": 14,
+        "rate": 0.9285714285714286
+      },
+      "all_fields_on_document": {
+        "correct": 13,
+        "total": 14,
+        "rate": 0.9285714285714286
+      },
+      "qa_answerable": {
+        "correct": 23,
+        "total": 24,
+        "rate": 0.9583333333333334
+      },
+      "qa_refusal": {
+        "correct": 8,
+        "total": 8,
+        "rate": 1.0
+      },
+      "qa_evidence": {
+        "correct": 22,
+        "total": 25,
+        "rate": 0.88
+      },
+      "qa_empty_evidence": {
+        "correct": 7,
+        "total": 7,
+        "rate": 1.0
+      },
+      "qa_refusal_by_status": {
+        "missing": {
+          "correct": 3,
+          "total": 3,
+          "rate": 1.0
+        },
+        "conflict": {
+          "correct": 1,
+          "total": 1,
+          "rate": 1.0
+        },
+        "unsupported": {
+          "correct": 4,
+          "total": 4,
+          "rate": 1.0
+        }
+      }
+    },
+    "frozen": {
+      "fields": {
+        "correct": 21,
+        "total": 24,
+        "rate": 0.875
+      },
+      "date": {
+        "correct": 8,
+        "total": 8,
+        "rate": 1.0
+      },
+      "document_id": {
+        "correct": 7,
+        "total": 8,
+        "rate": 0.875
+      },
+      "total_including_tax": {
+        "correct": 6,
+        "total": 8,
+        "rate": 0.75
+      },
+      "all_fields_on_document": {
+        "correct": 6,
+        "total": 8,
+        "rate": 0.75
+      },
+      "qa_answerable": {
+        "correct": 12,
+        "total": 14,
+        "rate": 0.8571428571428571
+      },
+      "qa_refusal": {
+        "correct": 10,
+        "total": 10,
+        "rate": 1.0
+      },
+      "qa_evidence": {
+        "correct": 13,
+        "total": 15,
+        "rate": 0.8666666666666667
+      },
+      "qa_empty_evidence": {
+        "correct": 9,
+        "total": 9,
+        "rate": 1.0
+      },
+      "qa_refusal_by_status": {
+        "missing": {
+          "correct": 1,
+          "total": 1,
+          "rate": 1.0
+        },
+        "conflict": {
+          "correct": 1,
+          "total": 1,
+          "rate": 1.0
+        },
+        "unsupported": {
+          "correct": 8,
+          "total": 8,
+          "rate": 1.0
+        }
+      }
+    }
+  },
+  "performance": {
+    "host": {
+      "os": "Windows-11-10.0.26300-SP0",
+      "cpu": "Intel(R) Core(TM) i7-14700HX",
+      "logical_cpus": 28,
+      "ram_bytes": 16886714368
+    },
+    "profile_id": "receipt-http-single-v1",
+    "concurrency": 1,
+    "input_sizes": {
+      "720x360": 8,
+      "240x120": 1,
+      "180x90": 1,
+      "720x390": 4,
+      "820x460": 3,
+      "410x230": 1,
+      "640x520": 4
+    },
+    "cold_start_ready_ms": 599.2163000628352,
+    "cold_first_upload": {
+      "ok": true,
+      "status": 201,
+      "latency_ms": 15776.183700188994,
+      "request_id": "69fce8c8-ee6a-41cc-8525-0164b20d817c",
+      "body": {
+        "document_id": "1b54ab13-29e7-414d-83b1-5a4a39692a4d",
+        "request_id": "69fce8c8-ee6a-41cc-8525-0164b20d817c",
+        "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2"
+      }
+    },
+    "warmup_upload": {
+      "ok": true,
+      "status": 201,
+      "latency_ms": 4548.478700220585,
+      "request_id": "bc0153a6-dafd-4280-aea0-0775e26540b8",
+      "body": {
+        "document_id": "52557197-cbcc-4731-ad17-9ba0cd7dc02c",
+        "request_id": "bc0153a6-dafd-4280-aea0-0775e26540b8",
+        "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2"
+      }
+    },
+    "endpoints": {
+      "预热后上传": {
+        "planned": 22,
+        "attempted": 22,
+        "successful": 22,
+        "errors": 0,
+        "skipped": 0,
+        "p50_ms": 5923.77860005945,
+        "p95_ms": 7861.101899761707,
+        "serial_success_per_second": 0.18077378191082658
+      },
+      "字段读取": {
+        "planned": 22,
+        "attempted": 22,
+        "successful": 22,
+        "errors": 0,
+        "skipped": 0,
+        "p50_ms": 21.12470008432865,
+        "p95_ms": 28.262500185519457,
+        "serial_success_per_second": 47.31723127660453
+      },
+      "问答读取": {
+        "planned": 56,
+        "attempted": 56,
+        "successful": 56,
+        "errors": 0,
+        "skipped": 0,
+        "p50_ms": 21.020600106567144,
+        "p95_ms": 25.156099814921618,
+        "serial_success_per_second": 48.87931505070667
+      }
+    },
+    "ocr_predict_calls_including_cold_and_warmup": 24,
+    "peak_rss_bytes": 527548416,
+    "peak_rss_method": "Windows process PeakWorkingSetSize"
+  }
+}

@@ -1,0 +1,139 @@
+INFO:     Started server process [303108]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:63001 (Press CTRL+C to quit)
+INFO:     {"request_id": "6af697a8-ef94-409f-b1a9-0e31d0daba59", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 1.638, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "GET /health HTTP/1.1" 200 OK
+INFO:     {"request_id": "44114404-917a-4a52-8a8a-8f7e089035da", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 0.3, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "GET /health HTTP/1.1" 200 OK
+INFO: Could not find files for the given pattern(s).
+C:\Users\boss7\Desktop\MultiMoPaaS\.conda-ocr\Lib\site-packages\paddle\utils\cpp_extension\extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+Creating model: ('PP-OCRv5_mobile_det', 'C:\\Users\\boss7\\Desktop\\MultiMoPaaS\\.ocr-models\\PP-OCRv5_mobile_det_infer')
+Creating model: ('PP-OCRv5_mobile_rec', 'C:\\Users\\boss7\\Desktop\\MultiMoPaaS\\.ocr-models\\PP-OCRv5_mobile_rec_infer')
+INFO:     {"request_id": "c090a714-7d2e-4e03-8987-4ca515d8505f", "scene": "upload", "document_id": "c4272024-4742-470b-93c2-6e70cbab6e40", "backend": "paddle_cpu", "status": 201, "latency_ms": 18237.568, "ocr_ms": 18201.296, "ocr_predict_calls": 1, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents HTTP/1.1" 201 Created
+INFO:     {"request_id": "25e5dc68-9426-46ed-8cc7-8469a5d6f4f4", "scene": "upload", "document_id": "b9acef39-4ff0-4589-8394-f9a7e8849da6", "backend": "paddle_cpu", "status": 201, "latency_ms": 4619.333, "ocr_ms": 4558.78, "ocr_predict_calls": 1, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents HTTP/1.1" 201 Created
+INFO:     {"request_id": "129e4b70-84aa-4635-8b4b-306dea883022", "scene": "upload", "document_id": "c7de8af6-9a62-4e92-8d48-fa43cff8f65c", "backend": "paddle_cpu", "status": 201, "latency_ms": 4531.004, "ocr_ms": 4469.4, "ocr_predict_calls": 1, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents HTTP/1.1" 201 Created
+INFO:     {"request_id": "2953bd4b-f457-43b6-9e9f-e06f0a7de9fd", "scene": "fields", "document_id": "c7de8af6-9a62-4e92-8d48-fa43cff8f65c", "backend": "sqlite", "status": 200, "latency_ms": 25.038, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "GET /v1/documents/c7de8af6-9a62-4e92-8d48-fa43cff8f65c/fields HTTP/1.1" 200 OK
+INFO:     {"request_id": "4520ddc0-f995-46fd-a634-ff7fe9d01b2b", "scene": "questions", "document_id": "c7de8af6-9a62-4e92-8d48-fa43cff8f65c", "backend": "sqlite", "status": 200, "latency_ms": 27.469, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/c7de8af6-9a62-4e92-8d48-fa43cff8f65c/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "c3ca29a4-d914-4b12-87c3-6187c7e3bda1", "scene": "questions", "document_id": "c7de8af6-9a62-4e92-8d48-fa43cff8f65c", "backend": "sqlite", "status": 200, "latency_ms": 20.162, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/c7de8af6-9a62-4e92-8d48-fa43cff8f65c/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "f766885f-7d5f-47b3-9dbc-0beaca94e41f", "scene": "upload", "document_id": "417bcd26-f90e-4a28-ba74-bed47ce0e05d", "backend": "paddle_cpu", "status": 201, "latency_ms": 4434.639, "ocr_ms": 4407.972, "ocr_predict_calls": 1, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents HTTP/1.1" 201 Created
+INFO:     {"request_id": "0794c2b0-dd4e-4121-95b5-30cabb2adcdb", "scene": "fields", "document_id": "417bcd26-f90e-4a28-ba74-bed47ce0e05d", "backend": "sqlite", "status": 200, "latency_ms": 15.813, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "GET /v1/documents/417bcd26-f90e-4a28-ba74-bed47ce0e05d/fields HTTP/1.1" 200 OK
+INFO:     {"request_id": "5a8b4130-6276-4b21-9623-e8d65dbbccb0", "scene": "questions", "document_id": "417bcd26-f90e-4a28-ba74-bed47ce0e05d", "backend": "sqlite", "status": 200, "latency_ms": 16.234, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/417bcd26-f90e-4a28-ba74-bed47ce0e05d/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "32be0895-9926-4301-ad94-8508a3675e09", "scene": "questions", "document_id": "417bcd26-f90e-4a28-ba74-bed47ce0e05d", "backend": "sqlite", "status": 200, "latency_ms": 17.531, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/417bcd26-f90e-4a28-ba74-bed47ce0e05d/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "409317f0-2682-4e9a-aaa3-5fe67acf28c9", "scene": "upload", "document_id": "e8164f61-5148-4994-af14-dc67de1ac84a", "backend": "paddle_cpu", "status": 201, "latency_ms": 4278.64, "ocr_ms": 4252.747, "ocr_predict_calls": 1, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents HTTP/1.1" 201 Created
+INFO:     {"request_id": "aacce195-1611-44b4-87d4-d555684b0b71", "scene": "fields", "document_id": "e8164f61-5148-4994-af14-dc67de1ac84a", "backend": "sqlite", "status": 200, "latency_ms": 16.509, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "GET /v1/documents/e8164f61-5148-4994-af14-dc67de1ac84a/fields HTTP/1.1" 200 OK
+INFO:     {"request_id": "d0f00515-1e14-4a79-9ce6-558db7835892", "scene": "questions", "document_id": "e8164f61-5148-4994-af14-dc67de1ac84a", "backend": "sqlite", "status": 200, "latency_ms": 15.121, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/e8164f61-5148-4994-af14-dc67de1ac84a/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "77453b19-4ee9-4b57-b17a-be19637dc8a0", "scene": "questions", "document_id": "e8164f61-5148-4994-af14-dc67de1ac84a", "backend": "sqlite", "status": 200, "latency_ms": 16.235, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/e8164f61-5148-4994-af14-dc67de1ac84a/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "71492b19-ddc5-477c-a133-19420d7d46eb", "scene": "upload", "document_id": "0be9ad0b-2e45-45bf-bffb-81a235b3d952", "backend": "paddle_cpu", "status": 201, "latency_ms": 4064.204, "ocr_ms": 4036.445, "ocr_predict_calls": 1, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents HTTP/1.1" 201 Created
+INFO:     {"request_id": "57286906-26dc-4d62-ba1f-a80069ce7ffe", "scene": "fields", "document_id": "0be9ad0b-2e45-45bf-bffb-81a235b3d952", "backend": "sqlite", "status": 200, "latency_ms": 14.148, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "GET /v1/documents/0be9ad0b-2e45-45bf-bffb-81a235b3d952/fields HTTP/1.1" 200 OK
+INFO:     {"request_id": "c4810a81-9815-4ad8-8258-d23992c6a944", "scene": "questions", "document_id": "0be9ad0b-2e45-45bf-bffb-81a235b3d952", "backend": "sqlite", "status": 200, "latency_ms": 15.447, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/0be9ad0b-2e45-45bf-bffb-81a235b3d952/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "4c78b165-fc1d-4b6f-a18e-d5dae458472c", "scene": "questions", "document_id": "0be9ad0b-2e45-45bf-bffb-81a235b3d952", "backend": "sqlite", "status": 200, "latency_ms": 13.57, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/0be9ad0b-2e45-45bf-bffb-81a235b3d952/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "9e9c5d26-2138-4546-8109-abaea470f85c", "scene": "upload", "document_id": "0d84016f-1ca7-4d98-987c-2b34f5be5c14", "backend": "paddle_cpu", "status": 201, "latency_ms": 3991.748, "ocr_ms": 3964.238, "ocr_predict_calls": 1, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents HTTP/1.1" 201 Created
+INFO:     {"request_id": "a0553051-7424-490e-9605-2a2819fe43b9", "scene": "fields", "document_id": "0d84016f-1ca7-4d98-987c-2b34f5be5c14", "backend": "sqlite", "status": 200, "latency_ms": 14.08, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "GET /v1/documents/0d84016f-1ca7-4d98-987c-2b34f5be5c14/fields HTTP/1.1" 200 OK
+INFO:     {"request_id": "f73835d4-2478-45d7-a174-4c10656535d7", "scene": "questions", "document_id": "0d84016f-1ca7-4d98-987c-2b34f5be5c14", "backend": "sqlite", "status": 200, "latency_ms": 14.516, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/0d84016f-1ca7-4d98-987c-2b34f5be5c14/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "82998710-f819-49a1-8ec2-0e76317a3487", "scene": "questions", "document_id": "0d84016f-1ca7-4d98-987c-2b34f5be5c14", "backend": "sqlite", "status": 200, "latency_ms": 15.3, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/0d84016f-1ca7-4d98-987c-2b34f5be5c14/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "a5877ea5-5d5d-495a-85e4-681f2357d758", "scene": "upload", "document_id": "9b42fe5d-52e9-49b2-a759-1697ac60b656", "backend": "paddle_cpu", "status": 201, "latency_ms": 2853.74, "ocr_ms": 2834.168, "ocr_predict_calls": 1, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents HTTP/1.1" 201 Created
+INFO:     {"request_id": "004c8407-bc8e-475c-8e4e-44a07dadd4cf", "scene": "fields", "document_id": "9b42fe5d-52e9-49b2-a759-1697ac60b656", "backend": "sqlite", "status": 200, "latency_ms": 15.669, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "GET /v1/documents/9b42fe5d-52e9-49b2-a759-1697ac60b656/fields HTTP/1.1" 200 OK
+INFO:     {"request_id": "2de12636-2eb4-4e87-abbd-bd08d4b412e5", "scene": "questions", "document_id": "9b42fe5d-52e9-49b2-a759-1697ac60b656", "backend": "sqlite", "status": 200, "latency_ms": 15.347, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/9b42fe5d-52e9-49b2-a759-1697ac60b656/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "57d846e0-a6df-4694-ba4d-4ae38b795743", "scene": "questions", "document_id": "9b42fe5d-52e9-49b2-a759-1697ac60b656", "backend": "sqlite", "status": 200, "latency_ms": 15.836, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/9b42fe5d-52e9-49b2-a759-1697ac60b656/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "b60b64a1-151d-4f86-b645-5ce18b562d12", "scene": "upload", "document_id": "c88076e1-3f99-48dc-9541-faf460636591", "backend": "paddle_cpu", "status": 201, "latency_ms": 3180.587, "ocr_ms": 3157.828, "ocr_predict_calls": 1, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents HTTP/1.1" 201 Created
+INFO:     {"request_id": "387b0e3a-077b-41db-b0ab-9ee895789c47", "scene": "fields", "document_id": "c88076e1-3f99-48dc-9541-faf460636591", "backend": "sqlite", "status": 200, "latency_ms": 15.304, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "GET /v1/documents/c88076e1-3f99-48dc-9541-faf460636591/fields HTTP/1.1" 200 OK
+INFO:     {"request_id": "8f1e566e-564b-46ee-a27c-571338cdda74", "scene": "questions", "document_id": "c88076e1-3f99-48dc-9541-faf460636591", "backend": "sqlite", "status": 200, "latency_ms": 16.493, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/c88076e1-3f99-48dc-9541-faf460636591/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "b0f08f7a-d459-4b13-b712-c79141fe8b3b", "scene": "questions", "document_id": "c88076e1-3f99-48dc-9541-faf460636591", "backend": "sqlite", "status": 200, "latency_ms": 15.725, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/c88076e1-3f99-48dc-9541-faf460636591/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "e237b65b-52cb-47e0-b8ed-71bb4d6f27f5", "scene": "upload", "document_id": "b4680a48-d385-4d19-a8bd-ee0f200fa2c2", "backend": "paddle_cpu", "status": 201, "latency_ms": 3544.42, "ocr_ms": 3518.119, "ocr_predict_calls": 1, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents HTTP/1.1" 201 Created
+INFO:     {"request_id": "452b37b4-8186-4e5f-b0aa-3effcb737294", "scene": "fields", "document_id": "b4680a48-d385-4d19-a8bd-ee0f200fa2c2", "backend": "sqlite", "status": 200, "latency_ms": 15.276, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "GET /v1/documents/b4680a48-d385-4d19-a8bd-ee0f200fa2c2/fields HTTP/1.1" 200 OK
+INFO:     {"request_id": "a3bc519e-861c-4701-8d68-de49bfeb558a", "scene": "questions", "document_id": "b4680a48-d385-4d19-a8bd-ee0f200fa2c2", "backend": "sqlite", "status": 200, "latency_ms": 17.137, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/b4680a48-d385-4d19-a8bd-ee0f200fa2c2/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "ee097c0e-2eac-40b7-8508-3e5b3ec582c7", "scene": "questions", "document_id": "b4680a48-d385-4d19-a8bd-ee0f200fa2c2", "backend": "sqlite", "status": 200, "latency_ms": 15.603, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/b4680a48-d385-4d19-a8bd-ee0f200fa2c2/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "d16e7d9a-ae62-459a-b53a-9b360d325975", "scene": "upload", "document_id": "24ba6464-5618-4492-9cae-38721df03ac0", "backend": "paddle_cpu", "status": 201, "latency_ms": 3309.968, "ocr_ms": 3291.711, "ocr_predict_calls": 1, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents HTTP/1.1" 201 Created
+INFO:     {"request_id": "a6ea2a9c-04cd-48f0-a48f-929af1234978", "scene": "fields", "document_id": "24ba6464-5618-4492-9cae-38721df03ac0", "backend": "sqlite", "status": 200, "latency_ms": 11.99, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "GET /v1/documents/24ba6464-5618-4492-9cae-38721df03ac0/fields HTTP/1.1" 200 OK
+INFO:     {"request_id": "334bc939-c450-46d6-a1b0-d36fa800059d", "scene": "questions", "document_id": "24ba6464-5618-4492-9cae-38721df03ac0", "backend": "sqlite", "status": 200, "latency_ms": 11.585, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/24ba6464-5618-4492-9cae-38721df03ac0/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "5fc0e663-1b04-4416-a7fc-f2666f0b9287", "scene": "questions", "document_id": "24ba6464-5618-4492-9cae-38721df03ac0", "backend": "sqlite", "status": 200, "latency_ms": 14.085, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/24ba6464-5618-4492-9cae-38721df03ac0/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "207e8259-0ae0-43d8-aea8-adc0bab24577", "scene": "upload", "document_id": "a67a0a6a-81b8-4d2d-af7c-a9f1afd3a7b3", "backend": "paddle_cpu", "status": 201, "latency_ms": 3581.353, "ocr_ms": 3560.577, "ocr_predict_calls": 1, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents HTTP/1.1" 201 Created
+INFO:     {"request_id": "a0639d9a-9f51-49d4-bdbb-3d8835256a73", "scene": "fields", "document_id": "a67a0a6a-81b8-4d2d-af7c-a9f1afd3a7b3", "backend": "sqlite", "status": 200, "latency_ms": 17.39, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "GET /v1/documents/a67a0a6a-81b8-4d2d-af7c-a9f1afd3a7b3/fields HTTP/1.1" 200 OK
+INFO:     {"request_id": "ee8478b9-b4f5-433a-afb1-eac06670cb85", "scene": "questions", "document_id": "a67a0a6a-81b8-4d2d-af7c-a9f1afd3a7b3", "backend": "sqlite", "status": 200, "latency_ms": 17.148, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/a67a0a6a-81b8-4d2d-af7c-a9f1afd3a7b3/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "25e3fd1a-d284-4028-8f91-7ad7aad7b4b5", "scene": "questions", "document_id": "a67a0a6a-81b8-4d2d-af7c-a9f1afd3a7b3", "backend": "sqlite", "status": 200, "latency_ms": 15.816, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/a67a0a6a-81b8-4d2d-af7c-a9f1afd3a7b3/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "f354b118-5a67-4474-8459-862274323a33", "scene": "upload", "document_id": "50df06aa-bd08-4a25-8b71-5e038959422d", "backend": "paddle_cpu", "status": 201, "latency_ms": 5947.922, "ocr_ms": 5928.735, "ocr_predict_calls": 1, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents HTTP/1.1" 201 Created
+INFO:     {"request_id": "1311601f-85e6-4a95-8986-c373221ae84b", "scene": "fields", "document_id": "50df06aa-bd08-4a25-8b71-5e038959422d", "backend": "sqlite", "status": 200, "latency_ms": 7.213, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "GET /v1/documents/50df06aa-bd08-4a25-8b71-5e038959422d/fields HTTP/1.1" 200 OK
+INFO:     {"request_id": "c980178d-c365-4dfc-9280-4c05136034d2", "scene": "questions", "document_id": "50df06aa-bd08-4a25-8b71-5e038959422d", "backend": "sqlite", "status": 200, "latency_ms": 6.301, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/50df06aa-bd08-4a25-8b71-5e038959422d/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "b0c16fe9-e7dc-4fc5-b883-895eaa8c2ade", "scene": "questions", "document_id": "50df06aa-bd08-4a25-8b71-5e038959422d", "backend": "sqlite", "status": 200, "latency_ms": 6.167, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/50df06aa-bd08-4a25-8b71-5e038959422d/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "a4114847-ac99-449e-bc52-e7dfc959e72d", "scene": "questions", "document_id": "50df06aa-bd08-4a25-8b71-5e038959422d", "backend": "sqlite", "status": 200, "latency_ms": 6.05, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/50df06aa-bd08-4a25-8b71-5e038959422d/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "9b3ba19e-7200-4c6e-bcc3-06974df2ea42", "scene": "upload", "document_id": "0cfea9c5-ad22-4fd2-8fee-f37d34897ed2", "backend": "paddle_cpu", "status": 201, "latency_ms": 1032.741, "ocr_ms": 987.799, "ocr_predict_calls": 1, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents HTTP/1.1" 201 Created
+INFO:     {"request_id": "c3b9e63c-63df-43b7-9c1a-938440edf98d", "scene": "fields", "document_id": "0cfea9c5-ad22-4fd2-8fee-f37d34897ed2", "backend": "sqlite", "status": 200, "latency_ms": 8.596, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "GET /v1/documents/0cfea9c5-ad22-4fd2-8fee-f37d34897ed2/fields HTTP/1.1" 200 OK
+INFO:     {"request_id": "c4d0f7c8-b913-4766-a5d0-e0286d23f67a", "scene": "questions", "document_id": "0cfea9c5-ad22-4fd2-8fee-f37d34897ed2", "backend": "sqlite", "status": 200, "latency_ms": 15.202, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/0cfea9c5-ad22-4fd2-8fee-f37d34897ed2/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "302f4b65-98d6-445c-931b-92e7f793de9e", "scene": "questions", "document_id": "0cfea9c5-ad22-4fd2-8fee-f37d34897ed2", "backend": "sqlite", "status": 200, "latency_ms": 9.403, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/0cfea9c5-ad22-4fd2-8fee-f37d34897ed2/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "925a67e4-b777-4561-9829-61d79b5f67cb", "scene": "questions", "document_id": "0cfea9c5-ad22-4fd2-8fee-f37d34897ed2", "backend": "sqlite", "status": 200, "latency_ms": 15.565, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/0cfea9c5-ad22-4fd2-8fee-f37d34897ed2/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "ec546ecf-c505-4b67-99b3-3a3944ac2338", "scene": "upload", "document_id": "8d74b179-460b-45af-aa84-d8b29be852e5", "backend": "paddle_cpu", "status": 201, "latency_ms": 7381.895, "ocr_ms": 7353.902, "ocr_predict_calls": 1, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents HTTP/1.1" 201 Created
+INFO:     {"request_id": "c062d0a7-6fed-4248-a9b9-6e83a0423654", "scene": "fields", "document_id": "8d74b179-460b-45af-aa84-d8b29be852e5", "backend": "sqlite", "status": 200, "latency_ms": 18.896, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "GET /v1/documents/8d74b179-460b-45af-aa84-d8b29be852e5/fields HTTP/1.1" 200 OK
+INFO:     {"request_id": "c5f3a195-c7f7-4014-9526-64eb10c7e751", "scene": "questions", "document_id": "8d74b179-460b-45af-aa84-d8b29be852e5", "backend": "sqlite", "status": 200, "latency_ms": 20.981, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/8d74b179-460b-45af-aa84-d8b29be852e5/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "3dbb2c16-e139-4d5f-a7e5-56c7fb431649", "scene": "questions", "document_id": "8d74b179-460b-45af-aa84-d8b29be852e5", "backend": "sqlite", "status": 200, "latency_ms": 20.364, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/8d74b179-460b-45af-aa84-d8b29be852e5/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "076d0ebf-79f6-413b-865c-6dfb54715317", "scene": "questions", "document_id": "8d74b179-460b-45af-aa84-d8b29be852e5", "backend": "sqlite", "status": 200, "latency_ms": 18.267, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/8d74b179-460b-45af-aa84-d8b29be852e5/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "3b749339-d2b1-499b-80f4-60578146c5fd", "scene": "upload", "document_id": "ab3e646c-342c-40f7-b5df-cd4e9f319bd7", "backend": "paddle_cpu", "status": 201, "latency_ms": 7274.252, "ocr_ms": 7202.41, "ocr_predict_calls": 1, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents HTTP/1.1" 201 Created
+INFO:     {"request_id": "07b73991-ff47-435e-b06b-cac08ab593a5", "scene": "fields", "document_id": "ab3e646c-342c-40f7-b5df-cd4e9f319bd7", "backend": "sqlite", "status": 200, "latency_ms": 19.133, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "GET /v1/documents/ab3e646c-342c-40f7-b5df-cd4e9f319bd7/fields HTTP/1.1" 200 OK
+INFO:     {"request_id": "2a94289d-c80f-4add-8fa9-52ad073c161b", "scene": "questions", "document_id": "ab3e646c-342c-40f7-b5df-cd4e9f319bd7", "backend": "sqlite", "status": 200, "latency_ms": 22.732, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/ab3e646c-342c-40f7-b5df-cd4e9f319bd7/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "e401fa46-f093-400b-bca9-ad65c8ab4923", "scene": "questions", "document_id": "ab3e646c-342c-40f7-b5df-cd4e9f319bd7", "backend": "sqlite", "status": 200, "latency_ms": 26.045, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/ab3e646c-342c-40f7-b5df-cd4e9f319bd7/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "0d1fb723-4806-4996-98fe-50b628e5157e", "scene": "questions", "document_id": "ab3e646c-342c-40f7-b5df-cd4e9f319bd7", "backend": "sqlite", "status": 200, "latency_ms": 24.235, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "POST /v1/documents/ab3e646c-342c-40f7-b5df-cd4e9f319bd7/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "c61e73ce-fe57-42e0-a0e6-5b4825e2d216", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 2.067, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:61756 - "GET /health HTTP/1.1" 200 OK

@@ -1,0 +1,53 @@
+# 本地环境、依赖和模型缓存
+/.conda-*/
+/.venv/
+/venv/
+/.pip-cache/
+/.ocr-models/
+/.ocr-runtime/
+node_modules/
+
+# 服务数据库、发布指针和本地评测重跑
+/.service-data/
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+# 发布演练复现使用的合成反馈数据库
+!/artifacts/phase4/feedback.sqlite3
+/artifacts/**/replay/
+/artifacts/**/replay-*/
+/artifacts/**/*-replay/
+/artifacts/**/replay-*.json
+/artifacts/**/live-*.json
+/artifacts/**/manual-rollback.json
+
+# Python 缓存和测试输出
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# 本机配置
+/.codex/
+/debug.log
+.env
+.env.*
+!.env.example
+!.env.sample
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 项目构建与运行不依赖的本地参考资料
+/多产品线AI中台架构设计与性能优化方案.pdf
+/MultiMoPaaS 项目实施方案（优化版）.md
+/MultiMoPaaS：多模态多场景AI中台项目方案.md

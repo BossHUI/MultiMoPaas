@@ -1,0 +1,990 @@
+{
+  "selection_version": "receipt-real-cord-review-v2",
+  "samples": [
+    {
+      "source_row": 0,
+      "receipt_total": "60000.00",
+      "total_evidence": [
+        "line-8"
+      ],
+      "template_group": "cord-ticket-discount-summary",
+      "difficulty": "challenging",
+      "tags": [
+        "discount",
+        "nearby_tax",
+        "same_value_subtotal",
+        "same_value_payment"
+      ],
+      "review_note": "票面合计为 60,000，折扣与税额均可见。小计、税额和折扣的组合未能从该图确认，含税标签暂留空。"
+    },
+    {
+      "source_row": 1,
+      "receipt_total": "91000.00",
+      "total_evidence": [
+        "line-6"
+      ],
+      "template_group": "cord-reviewed-layout-001",
+      "difficulty": "standard",
+      "tags": [
+        "same_value_payment"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 2,
+      "receipt_total": "28000.00",
+      "total_evidence": [
+        "line-6"
+      ],
+      "template_group": "cord-pos-sales-items-cash",
+      "difficulty": "challenging",
+      "tags": [
+        "same_value_subtotal",
+        "cash_and_change",
+        "shadow",
+        "adjacent_amount_columns"
+      ],
+      "review_note": "销售总额为 28,000，旁边有小计、总件数、现金和找零。阴影覆盖了金额区的一部分。"
+    },
+    {
+      "source_row": 3,
+      "receipt_total": "11000.00",
+      "total_evidence": [
+        "line-6"
+      ],
+      "template_group": "cord-reviewed-layout-003",
+      "difficulty": "standard",
+      "tags": [
+        "same_value_subtotal",
+        "same_value_payment"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 4,
+      "receipt_total": "174600.00",
+      "total_evidence": [
+        "line-11"
+      ],
+      "template_group": "cord-reviewed-layout-004",
+      "difficulty": "challenging",
+      "tags": [
+        "discount",
+        "cash_and_change"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 5,
+      "receipt_total": "31000.00",
+      "total_evidence": [
+        "line-5"
+      ],
+      "tax_basis": {
+        "subtotal": "line-3",
+        "tax": "line-4"
+      },
+      "template_group": "cord-pos-subttl-pb1-cash",
+      "difficulty": "standard",
+      "tags": [
+        "nearby_tax",
+        "same_value_payment",
+        "dot_thousands"
+      ],
+      "review_note": "确认票面小计 28,182、税额 2,818、总额 31,000。现金行也打印 31,000。"
+    },
+    {
+      "source_row": 6,
+      "receipt_total": "46000.00",
+      "total_evidence": [
+        "line-9"
+      ],
+      "template_group": "cord-pos-compact-cash-change",
+      "difficulty": "standard",
+      "tags": [
+        "cash_and_change"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 7,
+      "receipt_total": "111000.00",
+      "total_evidence": [
+        "line-6"
+      ],
+      "tax_basis": {
+        "subtotal": "line-4",
+        "tax": "line-5"
+      },
+      "template_group": "cord-pos-wide-spaced-blue-print",
+      "difficulty": "challenging",
+      "tags": [
+        "nearby_tax",
+        "same_value_payment",
+        "faint_print",
+        "adjacent_amount_columns"
+      ],
+      "review_note": "确认票面小计 100,909、税额 10,091、总额 111,000。标签与右侧金额相距较远，蓝色热敏字偏淡。"
+    },
+    {
+      "source_row": 8,
+      "receipt_total": "50000.00",
+      "total_evidence": [
+        "line-12"
+      ],
+      "tax_basis": {
+        "subtotal": "line-9",
+        "tax": "line-10"
+      },
+      "template_group": "cord-pos-pb1-rounding-payment",
+      "difficulty": "standard",
+      "tags": [
+        "nearby_tax",
+        "rounding_zero",
+        "same_value_payment",
+        "same_template_pair"
+      ],
+      "review_note": "确认小计 45,455、税额 4,545、舍入 0 和总额 50,000。与第 16 行票据共享结算版式。"
+    },
+    {
+      "source_row": 10,
+      "receipt_total": "17000.00",
+      "total_evidence": [
+        "line-5"
+      ],
+      "template_group": "cord-reviewed-layout-010",
+      "difficulty": "standard",
+      "tags": [
+        "cash_and_change",
+        "same_value_subtotal"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 11,
+      "receipt_total": "230000.00",
+      "total_evidence": [
+        "line-3"
+      ],
+      "template_group": "cord-pos-compact-cash-change",
+      "difficulty": "challenging",
+      "tags": [
+        "same_value_payment",
+        "shadow",
+        "cash_and_change"
+      ],
+      "review_note": "确认总额 230,000，现金值相同。拍摄阴影与反光明显，未确认税务组成。"
+    },
+    {
+      "source_row": 12,
+      "receipt_total": "120000.00",
+      "total_evidence": [
+        "line-12"
+      ],
+      "template_group": "cord-reviewed-layout-012",
+      "difficulty": "standard",
+      "tags": [
+        "same_value_payment"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 13,
+      "receipt_total": "51300.00",
+      "total_evidence": [
+        "line-11"
+      ],
+      "tax_basis": {
+        "subtotal": "line-9",
+        "tax": "line-10"
+      },
+      "template_group": "cord-pos-dpp-tax-grand-total",
+      "difficulty": "challenging",
+      "tags": [
+        "nearby_tax",
+        "subtotal_labeled_total",
+        "cash_and_change",
+        "faint_print"
+      ],
+      "review_note": "票面 TOTAL 行 46,636 是小计，与 DPP 同值。TAX 4,664 后的 GRAND TOTAL 51,300 才是目标。"
+    },
+    {
+      "source_row": 14,
+      "receipt_total": "281435.00",
+      "total_evidence": [
+        "line-21"
+      ],
+      "tax_basis": {
+        "subtotal": "line-18",
+        "tax": "line-20",
+        "service": "line-19"
+      },
+      "template_group": "cord-pos-service-pb1-coupon",
+      "difficulty": "challenging",
+      "tags": [
+        "nearby_tax",
+        "service_charge",
+        "coupon",
+        "cash_and_change",
+        "adjacent_amount_columns"
+      ],
+      "review_note": "票面小计 238,000、服务费 17,850 和税额 25,585 合计 281,435。券、现金和找零列在总额之后。"
+    },
+    {
+      "source_row": 15,
+      "receipt_total": "63000.00",
+      "total_evidence": [
+        "line-6"
+      ],
+      "template_group": "cord-pos-cinema-cash-change",
+      "difficulty": "standard",
+      "tags": [
+        "cash_and_change"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 16,
+      "receipt_total": "70000.00",
+      "total_evidence": [
+        "line-18"
+      ],
+      "tax_basis": {
+        "subtotal": "line-15",
+        "tax": "line-16"
+      },
+      "template_group": "cord-pos-pb1-rounding-payment",
+      "difficulty": "standard",
+      "tags": [
+        "nearby_tax",
+        "rounding_zero",
+        "same_template_pair",
+        "cash_and_change"
+      ],
+      "review_note": "确认小计 63,636、税额 6,364、舍入 0 和总额 70,000。与第 8 行票据同组。"
+    },
+    {
+      "source_row": 17,
+      "receipt_total": "91000.00",
+      "total_evidence": [
+        "line-20"
+      ],
+      "template_group": "cord-pos-rp-discount-debit",
+      "difficulty": "challenging",
+      "tags": [
+        "discount",
+        "same_value_subtotal",
+        "same_value_payment",
+        "adjacent_amount_columns"
+      ],
+      "review_note": "总额 91,000，票面有同值小计、借记支付和零折扣。单据在画面中较小，商品行有多列数字。"
+    },
+    {
+      "source_row": 18,
+      "receipt_total": "156000.00",
+      "total_evidence": [
+        "line-4"
+      ],
+      "template_group": "cord-reviewed-layout-018",
+      "difficulty": "standard",
+      "tags": [
+        "cash_and_change",
+        "same_value_payment"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 19,
+      "receipt_total": "176000.00",
+      "total_evidence": [
+        "line-8"
+      ],
+      "template_group": "cord-reviewed-layout-019",
+      "difficulty": "challenging",
+      "tags": [
+        "nearby_tax",
+        "amount_due_label"
+      ],
+      "review_note": "CORD printed total and evidence agree. Inclusive total uses reconciled printed components.",
+      "tax_basis": {
+        "subtotal": "line-6",
+        "tax": "line-7"
+      }
+    },
+    {
+      "source_row": 20,
+      "receipt_total": "377859.00",
+      "total_evidence": [
+        "line-18"
+      ],
+      "template_group": "cord-reviewed-layout-020",
+      "difficulty": "challenging",
+      "tags": [
+        "nearby_tax",
+        "service_charge",
+        "faint_print"
+      ],
+      "review_note": "CORD printed total and evidence agree. Inclusive total uses reconciled printed components.",
+      "tax_basis": {
+        "subtotal": "line-15",
+        "tax": "line-17",
+        "service": "line-16"
+      }
+    },
+    {
+      "source_row": 21,
+      "receipt_total": "38000.00",
+      "total_evidence": [
+        "line-8"
+      ],
+      "template_group": "cord-reviewed-layout-021",
+      "difficulty": "standard",
+      "tags": [
+        "cash_and_change"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 22,
+      "receipt_total": "40000.00",
+      "total_evidence": [
+        "line-6"
+      ],
+      "template_group": "cord-pos-compact-cash-change",
+      "difficulty": "standard",
+      "tags": [
+        "cash_and_change"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 24,
+      "receipt_total": "118000.00",
+      "total_evidence": [
+        "line-13"
+      ],
+      "template_group": "cord-pos-total-items-currency-payment",
+      "difficulty": "standard",
+      "tags": [
+        "same_value_payment"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 27,
+      "receipt_total": "61600.00",
+      "total_evidence": [
+        "line-7"
+      ],
+      "template_group": "cord-pos-dpp-tax-grand-total",
+      "difficulty": "standard",
+      "tags": [
+        "nearby_tax",
+        "same_value_payment"
+      ],
+      "review_note": "CORD printed total and evidence agree. Inclusive total uses reconciled printed components.",
+      "tax_basis": {
+        "subtotal": "line-5",
+        "tax": "line-6"
+      }
+    },
+    {
+      "source_row": 28,
+      "receipt_total": "426195.00",
+      "total_evidence": [
+        "line-13"
+      ],
+      "template_group": "cord-reviewed-layout-028",
+      "difficulty": "challenging",
+      "tags": [
+        "nearby_tax",
+        "discount",
+        "service_charge",
+        "zero_discount"
+      ],
+      "review_note": "CORD printed total and evidence agree. Inclusive total uses reconciled printed components.",
+      "tax_basis": {
+        "subtotal": "line-9",
+        "tax": "line-11",
+        "service": "line-10"
+      }
+    },
+    {
+      "source_row": 29,
+      "receipt_total": "145900.00",
+      "total_evidence": [
+        "line-26"
+      ],
+      "template_group": "cord-reviewed-layout-029",
+      "difficulty": "challenging",
+      "tags": [
+        "nearby_tax",
+        "adjacent_amount_columns"
+      ],
+      "review_note": "CORD printed total and evidence agree. Inclusive total uses reconciled printed components.",
+      "tax_basis": {
+        "subtotal": "line-24",
+        "tax": "line-25"
+      }
+    },
+    {
+      "source_row": 30,
+      "receipt_total": "31500.00",
+      "total_evidence": [
+        "line-4"
+      ],
+      "template_group": "cord-pos-wide-spaced-blue-print",
+      "difficulty": "standard",
+      "tags": [
+        "nearby_tax",
+        "cash_and_change"
+      ],
+      "review_note": "CORD printed total and evidence agree. Inclusive total uses reconciled printed components.",
+      "tax_basis": {
+        "subtotal": "line-2",
+        "tax": "line-3"
+      }
+    },
+    {
+      "source_row": 33,
+      "receipt_total": "148127.00",
+      "total_evidence": [
+        "line-13"
+      ],
+      "template_group": "cord-reviewed-layout-033",
+      "difficulty": "standard",
+      "tags": [
+        "nearby_tax",
+        "service_charge"
+      ],
+      "review_note": "CORD printed total and evidence agree. Inclusive total uses reconciled printed components.",
+      "tax_basis": {
+        "subtotal": "line-10",
+        "tax": "line-12",
+        "service": "line-11"
+      }
+    },
+    {
+      "source_row": 40,
+      "receipt_total": "68000.00",
+      "total_evidence": [
+        "line-8"
+      ],
+      "template_group": "cord-reviewed-layout-040",
+      "difficulty": "challenging",
+      "tags": [
+        "cash_and_change",
+        "faint_print"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 41,
+      "receipt_total": "365000.00",
+      "total_evidence": [
+        "line-22"
+      ],
+      "template_group": "cord-reviewed-layout-041",
+      "difficulty": "challenging",
+      "tags": [
+        "service_charge",
+        "shadow"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 42,
+      "receipt_total": "16500.00",
+      "total_evidence": [
+        "line-5"
+      ],
+      "template_group": "cord-reviewed-layout-042",
+      "difficulty": "standard",
+      "tags": [
+        "nearby_tax",
+        "cash_and_change"
+      ],
+      "review_note": "CORD printed total and evidence agree. Inclusive total uses reconciled printed components.",
+      "tax_basis": {
+        "subtotal": "line-3",
+        "tax": "line-4"
+      }
+    },
+    {
+      "source_row": 46,
+      "receipt_total": "40000.00",
+      "total_evidence": [
+        "line-10"
+      ],
+      "template_group": "cord-reviewed-layout-046",
+      "difficulty": "standard",
+      "tags": [
+        "cash_and_change",
+        "same_value_payment"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 47,
+      "receipt_total": "63000.00",
+      "total_evidence": [
+        "line-15"
+      ],
+      "template_group": "cord-reviewed-layout-047",
+      "difficulty": "standard",
+      "tags": [
+        "discount",
+        "same_value_payment"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 48,
+      "receipt_total": "25000.00",
+      "total_evidence": [
+        "line-8"
+      ],
+      "template_group": "cord-reviewed-layout-048",
+      "difficulty": "challenging",
+      "tags": [
+        "nearby_tax",
+        "cash_and_change",
+        "tax_before_subtotal",
+        "shadow"
+      ],
+      "review_note": "CORD printed total and evidence agree. Inclusive total uses reconciled printed components.",
+      "tax_basis": {
+        "subtotal": "line-7",
+        "tax": "line-6"
+      }
+    },
+    {
+      "source_row": 49,
+      "receipt_total": "23000.00",
+      "total_evidence": [
+        "line-7"
+      ],
+      "template_group": "cord-reviewed-layout-049",
+      "difficulty": "standard",
+      "tags": [
+        "cash_and_change",
+        "same_value_subtotal"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 50,
+      "receipt_total": "19500.00",
+      "total_evidence": [
+        "line-5"
+      ],
+      "template_group": "cord-pos-pb1-watermark",
+      "difficulty": "challenging",
+      "tags": [
+        "nearby_tax",
+        "cash_and_change"
+      ],
+      "review_note": "CORD printed total and evidence agree. Inclusive total uses reconciled printed components.",
+      "tax_basis": {
+        "subtotal": "line-3",
+        "tax": "line-4"
+      }
+    },
+    {
+      "source_row": 52,
+      "receipt_total": "40000.00",
+      "total_evidence": [
+        "line-9"
+      ],
+      "template_group": "cord-reviewed-layout-052",
+      "difficulty": "challenging",
+      "tags": [
+        "cash_and_change",
+        "same_value_subtotal"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 53,
+      "receipt_total": "123585.00",
+      "total_evidence": [
+        "line-12"
+      ],
+      "template_group": "cord-reviewed-layout-053",
+      "difficulty": "challenging",
+      "tags": [
+        "nearby_tax",
+        "service_charge",
+        "extra_item_columns"
+      ],
+      "review_note": "CORD printed total and evidence agree. Inclusive total uses reconciled printed components.",
+      "tax_basis": {
+        "subtotal": "line-9",
+        "tax": "line-11",
+        "service": "line-10"
+      }
+    },
+    {
+      "source_row": 55,
+      "receipt_total": "54000.00",
+      "total_evidence": [
+        "line-6"
+      ],
+      "template_group": "cord-pos-compact-cash-change",
+      "difficulty": "standard",
+      "tags": [
+        "same_value_payment"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 56,
+      "receipt_total": "8999.00",
+      "total_evidence": [
+        "line-4"
+      ],
+      "template_group": "cord-reviewed-layout-056",
+      "difficulty": "standard",
+      "tags": [
+        "nearby_tax",
+        "cash_and_change"
+      ],
+      "review_note": "CORD printed total and evidence agree. Inclusive total uses reconciled printed components.",
+      "tax_basis": {
+        "subtotal": "line-2",
+        "tax": "line-3"
+      }
+    },
+    {
+      "source_row": 60,
+      "receipt_total": "26250.00",
+      "total_evidence": [
+        "line-10"
+      ],
+      "template_group": "cord-reviewed-layout-060",
+      "difficulty": "challenging",
+      "tags": [
+        "nearby_tax",
+        "same_value_subtotal"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 63,
+      "receipt_total": "57000.00",
+      "total_evidence": [
+        "line-11"
+      ],
+      "template_group": "cord-reviewed-layout-063",
+      "difficulty": "standard",
+      "tags": [
+        "cash_and_change",
+        "same_value_subtotal"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 66,
+      "receipt_total": "40000.00",
+      "total_evidence": [
+        "line-6"
+      ],
+      "template_group": "cord-reviewed-layout-066",
+      "difficulty": "challenging",
+      "tags": [
+        "nearby_tax",
+        "cash_and_change",
+        "faint_print"
+      ],
+      "review_note": "CORD printed total and evidence agree. Inclusive total uses reconciled printed components.",
+      "tax_basis": {
+        "subtotal": "line-4",
+        "tax": "line-5"
+      }
+    },
+    {
+      "source_row": 67,
+      "receipt_total": "9500.00",
+      "total_evidence": [
+        "line-6"
+      ],
+      "template_group": "cord-pos-total-items-currency-payment",
+      "difficulty": "standard",
+      "tags": [
+        "same_value_payment"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 70,
+      "receipt_total": "1565938.00",
+      "total_evidence": [
+        "line-42"
+      ],
+      "template_group": "cord-reviewed-layout-070",
+      "difficulty": "challenging",
+      "tags": [
+        "nearby_tax",
+        "service_charge",
+        "amount_due_label",
+        "adjacent_amount_columns"
+      ],
+      "review_note": "CORD printed total and evidence agree. Inclusive total uses reconciled printed components.",
+      "tax_basis": {
+        "subtotal": "line-39",
+        "tax": "line-41",
+        "service": "line-40"
+      }
+    },
+    {
+      "source_row": 72,
+      "receipt_total": "17500.00",
+      "total_evidence": [
+        "line-5"
+      ],
+      "template_group": "cord-pos-pb1-watermark",
+      "difficulty": "standard",
+      "tags": [
+        "nearby_tax",
+        "cash_and_change"
+      ],
+      "review_note": "CORD printed total and evidence agree. Inclusive total uses reconciled printed components.",
+      "tax_basis": {
+        "subtotal": "line-3",
+        "tax": "line-4"
+      }
+    },
+    {
+      "source_row": 75,
+      "receipt_total": "282000.00",
+      "total_evidence": [
+        "line-20"
+      ],
+      "template_group": "cord-reviewed-layout-075",
+      "difficulty": "challenging",
+      "tags": [
+        "nearby_tax",
+        "faint_print"
+      ],
+      "review_note": "CORD printed total and evidence agree. Inclusive total uses reconciled printed components.",
+      "tax_basis": {
+        "subtotal": "line-18",
+        "tax": "line-19"
+      }
+    },
+    {
+      "source_row": 80,
+      "receipt_total": "25000.00",
+      "total_evidence": [
+        "line-6"
+      ],
+      "template_group": "cord-reviewed-layout-080",
+      "difficulty": "standard",
+      "tags": [
+        "cash_and_change",
+        "same_value_subtotal",
+        "same_value_payment"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 82,
+      "receipt_total": "385000.00",
+      "total_evidence": [
+        "line-13"
+      ],
+      "template_group": "cord-reviewed-layout-082",
+      "difficulty": "challenging",
+      "tags": [
+        "same_value_subtotal",
+        "same_value_payment",
+        "shadow"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 83,
+      "receipt_total": "23000.00",
+      "total_evidence": [
+        "line-5"
+      ],
+      "template_group": "cord-reviewed-layout-083",
+      "difficulty": "challenging",
+      "tags": [
+        "nearby_tax",
+        "cash_and_change"
+      ],
+      "review_note": "CORD printed total and evidence agree. Inclusive total uses reconciled printed components.",
+      "tax_basis": {
+        "subtotal": "line-3",
+        "tax": "line-4"
+      }
+    },
+    {
+      "source_row": 84,
+      "receipt_total": "39600.00",
+      "total_evidence": [
+        "line-10"
+      ],
+      "template_group": "cord-reviewed-layout-084",
+      "difficulty": "standard",
+      "tags": [
+        "nearby_tax",
+        "same_value_payment"
+      ],
+      "review_note": "CORD printed total and evidence agree. Inclusive total uses reconciled printed components.",
+      "tax_basis": {
+        "subtotal": "line-8",
+        "tax": "line-9"
+      }
+    },
+    {
+      "source_row": 85,
+      "receipt_total": "197450.00",
+      "total_evidence": [
+        "line-35"
+      ],
+      "template_group": "cord-reviewed-layout-085",
+      "difficulty": "standard",
+      "tags": [
+        "nearby_tax",
+        "same_value_payment"
+      ],
+      "review_note": "CORD printed total and evidence agree. Inclusive total uses reconciled printed components.",
+      "tax_basis": {
+        "subtotal": "line-33",
+        "tax": "line-34"
+      }
+    },
+    {
+      "source_row": 87,
+      "receipt_total": "40150.00",
+      "total_evidence": [
+        "line-7"
+      ],
+      "template_group": "cord-reviewed-layout-087",
+      "difficulty": "challenging",
+      "tags": [
+        "nearby_tax",
+        "same_value_payment",
+        "folded_receipt"
+      ],
+      "review_note": "CORD printed total and evidence agree. Inclusive total uses reconciled printed components.",
+      "tax_basis": {
+        "subtotal": "line-3",
+        "tax": "line-5"
+      }
+    },
+    {
+      "source_row": 90,
+      "receipt_total": "29500.00",
+      "total_evidence": [
+        "line-5"
+      ],
+      "template_group": "cord-reviewed-layout-090",
+      "difficulty": "standard",
+      "tags": [
+        "nearby_tax",
+        "same_value_payment"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 92,
+      "receipt_total": "240000.00",
+      "total_evidence": [
+        "line-6"
+      ],
+      "template_group": "cord-ticket-discount-summary",
+      "difficulty": "challenging",
+      "tags": [
+        "cash_and_change"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 93,
+      "receipt_total": "17999.00",
+      "total_evidence": [
+        "line-7"
+      ],
+      "template_group": "cord-reviewed-layout-093",
+      "difficulty": "standard",
+      "tags": [
+        "nearby_tax"
+      ],
+      "review_note": "CORD printed total and evidence agree. Inclusive total uses reconciled printed components.",
+      "tax_basis": {
+        "subtotal": "line-5",
+        "tax": "line-6"
+      }
+    },
+    {
+      "source_row": 95,
+      "receipt_total": "61799.00",
+      "total_evidence": [
+        "line-10"
+      ],
+      "template_group": "cord-pos-dpp-tax-grand-total",
+      "difficulty": "challenging",
+      "tags": [
+        "nearby_tax",
+        "subtotal_labeled_total"
+      ],
+      "review_note": "CORD printed total and evidence agree. Inclusive total uses reconciled printed components.",
+      "tax_basis": {
+        "subtotal": "line-8",
+        "tax": "line-9"
+      }
+    },
+    {
+      "source_row": 97,
+      "receipt_total": "55000.00",
+      "total_evidence": [
+        "line-11"
+      ],
+      "template_group": "cord-reviewed-layout-097",
+      "difficulty": "standard",
+      "tags": [
+        "same_value_payment"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    },
+    {
+      "source_row": 98,
+      "receipt_total": "250690.00",
+      "total_evidence": [
+        "line-12"
+      ],
+      "template_group": "cord-reviewed-layout-098",
+      "difficulty": "challenging",
+      "tags": [
+        "nearby_tax",
+        "service_charge"
+      ],
+      "review_note": "CORD printed total and evidence agree. Inclusive total uses reconciled printed components.",
+      "tax_basis": {
+        "subtotal": "line-9",
+        "tax": "line-11",
+        "service": "line-10"
+      }
+    },
+    {
+      "source_row": 99,
+      "receipt_total": "75000.00",
+      "total_evidence": [
+        "line-28"
+      ],
+      "template_group": "cord-reviewed-layout-099",
+      "difficulty": "challenging",
+      "tags": [
+        "nearby_tax",
+        "discount",
+        "cash_and_change",
+        "same_value_payment",
+        "multiple_tax_labels"
+      ],
+      "review_note": "CORD printed total and evidence agree. Tax inclusion is unconfirmed."
+    }
+  ]
+}

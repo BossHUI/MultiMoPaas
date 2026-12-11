@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "dataset_version": "receipt-real-cord-splits-v2",
+  "frozen_on": "2026-12-11",
+  "hash_method": "sha256-utf8-lf",
+  "manifest_sha256": {
+    "pool": "981519e3e5da7fd5e62770ae2ba035aee089213d21fd19c8fcce6470941c4c9b",
+    "dev": "c952dfd9a71d65f5ab4a8a69a85c7095a3f5b19745956ad64c525125dd9b62e5",
+    "frozen": "886b983ef6f147a7ae980fcee4c055c9b65d13823ad3bd3bab99032ec01c8fb1"
+  }
+}

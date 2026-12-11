@@ -1,0 +1,454 @@
+{
+  "scoring_version": "receipt-dual-v1",
+  "evidence_scorers": [
+    "exact-v1",
+    "fragments-v2"
+  ],
+  "dataset_version": "receipt-real-cord-splits-v1",
+  "split": "all",
+  "manifest_sha256": {
+    "pool": "e7786f6b5ae9846394af94b8c2a067773333a1f4b956350b101287936630a761",
+    "dev": "2ae080730ceab142f53c42a7df563b1b7cf04b9629be854d7573c5806c241999",
+    "frozen": "3091b52c7b3721d3319deb077246138d04f5e42ffc71fff28ed5008a797aeeb3",
+    "lock": "5a64ac0c5d52fd9af71331fa082f16039b164c5c927c5ea67153d3fdc9a5e6a0"
+  },
+  "rules_versions": [
+    "receipt-rules-v1"
+  ],
+  "input_sha256": {
+    "samples.jsonl": "675a66a2f4e8f6aebecbc2c432521907b888965fca485eb125776992799b73e3",
+    "versions.json": "a21a27883518d571a46025f79847771562569a71b7db64f6635dd792a97fd156"
+  },
+  "scorer_source_sha256": {
+    "receipt_eval_dual.py": "8be180dbb48f57928c308eb5c0248a594a3f5e1cdb61ea20f627107ff41bf1fb",
+    "receipt_eval_data.py": "088549fe63a5b490380894a8aa56daaf947d78aa09cc301e49fb3f66b29ed78c"
+  },
+  "metrics": {
+    "all": {
+      "fields": {
+        "status_and_value": {
+          "correct": 0,
+          "total": 6,
+          "rate": 0.0
+        },
+        "answerable_value": {
+          "correct": 0,
+          "total": 6,
+          "rate": 0.0
+        },
+        "refusal_by_status": {
+          "missing": {
+            "correct": 0,
+            "total": 0,
+            "rate": null
+          },
+          "conflict": {
+            "correct": 0,
+            "total": 0,
+            "rate": null
+          },
+          "unsupported": {
+            "correct": 0,
+            "total": 0,
+            "rate": null
+          }
+        },
+        "evidence": {
+          "exact-v1": {
+            "required_evidence": {
+              "correct": 0,
+              "total": 6,
+              "rate": 0.0
+            },
+            "empty_evidence": {
+              "correct": 0,
+              "total": 0,
+              "rate": null
+            },
+            "value_and_evidence": {
+              "correct": 0,
+              "total": 6,
+              "rate": 0.0
+            }
+          },
+          "fragments-v2": {
+            "required_evidence": {
+              "correct": 0,
+              "total": 6,
+              "rate": 0.0
+            },
+            "empty_evidence": {
+              "correct": 0,
+              "total": 0,
+              "rate": null
+            },
+            "value_and_evidence": {
+              "correct": 0,
+              "total": 6,
+              "rate": 0.0
+            }
+          }
+        },
+        "tax_as_total": {
+          "cases": 0,
+          "eligible": 6,
+          "sample_ids": []
+        }
+      },
+      "questions": {
+        "status_and_value": {
+          "correct": 10,
+          "total": 16,
+          "rate": 0.625
+        },
+        "answerable_value": {
+          "correct": 0,
+          "total": 6,
+          "rate": 0.0
+        },
+        "refusal_by_status": {
+          "missing": {
+            "correct": 0,
+            "total": 0,
+            "rate": null
+          },
+          "conflict": {
+            "correct": 0,
+            "total": 0,
+            "rate": null
+          },
+          "unsupported": {
+            "correct": 10,
+            "total": 10,
+            "rate": 1.0
+          }
+        },
+        "evidence": {
+          "exact-v1": {
+            "required_evidence": {
+              "correct": 0,
+              "total": 6,
+              "rate": 0.0
+            },
+            "empty_evidence": {
+              "correct": 10,
+              "total": 10,
+              "rate": 1.0
+            },
+            "value_and_evidence": {
+              "correct": 0,
+              "total": 6,
+              "rate": 0.0
+            }
+          },
+          "fragments-v2": {
+            "required_evidence": {
+              "correct": 0,
+              "total": 6,
+              "rate": 0.0
+            },
+            "empty_evidence": {
+              "correct": 10,
+              "total": 10,
+              "rate": 1.0
+            },
+            "value_and_evidence": {
+              "correct": 0,
+              "total": 6,
+              "rate": 0.0
+            }
+          }
+        },
+        "tax_as_total": {
+          "cases": 0,
+          "eligible": 6,
+          "sample_ids": []
+        }
+      }
+    },
+    "dev": {
+      "fields": {
+        "status_and_value": {
+          "correct": 0,
+          "total": 3,
+          "rate": 0.0
+        },
+        "answerable_value": {
+          "correct": 0,
+          "total": 3,
+          "rate": 0.0
+        },
+        "refusal_by_status": {
+          "missing": {
+            "correct": 0,
+            "total": 0,
+            "rate": null
+          },
+          "conflict": {
+            "correct": 0,
+            "total": 0,
+            "rate": null
+          },
+          "unsupported": {
+            "correct": 0,
+            "total": 0,
+            "rate": null
+          }
+        },
+        "evidence": {
+          "exact-v1": {
+            "required_evidence": {
+              "correct": 0,
+              "total": 3,
+              "rate": 0.0
+            },
+            "empty_evidence": {
+              "correct": 0,
+              "total": 0,
+              "rate": null
+            },
+            "value_and_evidence": {
+              "correct": 0,
+              "total": 3,
+              "rate": 0.0
+            }
+          },
+          "fragments-v2": {
+            "required_evidence": {
+              "correct": 0,
+              "total": 3,
+              "rate": 0.0
+            },
+            "empty_evidence": {
+              "correct": 0,
+              "total": 0,
+              "rate": null
+            },
+            "value_and_evidence": {
+              "correct": 0,
+              "total": 3,
+              "rate": 0.0
+            }
+          }
+        },
+        "tax_as_total": {
+          "cases": 0,
+          "eligible": 3,
+          "sample_ids": []
+        }
+      },
+      "questions": {
+        "status_and_value": {
+          "correct": 6,
+          "total": 9,
+          "rate": 0.6666666666666666
+        },
+        "answerable_value": {
+          "correct": 0,
+          "total": 3,
+          "rate": 0.0
+        },
+        "refusal_by_status": {
+          "missing": {
+            "correct": 0,
+            "total": 0,
+            "rate": null
+          },
+          "conflict": {
+            "correct": 0,
+            "total": 0,
+            "rate": null
+          },
+          "unsupported": {
+            "correct": 6,
+            "total": 6,
+            "rate": 1.0
+          }
+        },
+        "evidence": {
+          "exact-v1": {
+            "required_evidence": {
+              "correct": 0,
+              "total": 3,
+              "rate": 0.0
+            },
+            "empty_evidence": {
+              "correct": 6,
+              "total": 6,
+              "rate": 1.0
+            },
+            "value_and_evidence": {
+              "correct": 0,
+              "total": 3,
+              "rate": 0.0
+            }
+          },
+          "fragments-v2": {
+            "required_evidence": {
+              "correct": 0,
+              "total": 3,
+              "rate": 0.0
+            },
+            "empty_evidence": {
+              "correct": 6,
+              "total": 6,
+              "rate": 1.0
+            },
+            "value_and_evidence": {
+              "correct": 0,
+              "total": 3,
+              "rate": 0.0
+            }
+          }
+        },
+        "tax_as_total": {
+          "cases": 0,
+          "eligible": 3,
+          "sample_ids": []
+        }
+      }
+    },
+    "frozen": {
+      "fields": {
+        "status_and_value": {
+          "correct": 0,
+          "total": 3,
+          "rate": 0.0
+        },
+        "answerable_value": {
+          "correct": 0,
+          "total": 3,
+          "rate": 0.0
+        },
+        "refusal_by_status": {
+          "missing": {
+            "correct": 0,
+            "total": 0,
+            "rate": null
+          },
+          "conflict": {
+            "correct": 0,
+            "total": 0,
+            "rate": null
+          },
+          "unsupported": {
+            "correct": 0,
+            "total": 0,
+            "rate": null
+          }
+        },
+        "evidence": {
+          "exact-v1": {
+            "required_evidence": {
+              "correct": 0,
+              "total": 3,
+              "rate": 0.0
+            },
+            "empty_evidence": {
+              "correct": 0,
+              "total": 0,
+              "rate": null
+            },
+            "value_and_evidence": {
+              "correct": 0,
+              "total": 3,
+              "rate": 0.0
+            }
+          },
+          "fragments-v2": {
+            "required_evidence": {
+              "correct": 0,
+              "total": 3,
+              "rate": 0.0
+            },
+            "empty_evidence": {
+              "correct": 0,
+              "total": 0,
+              "rate": null
+            },
+            "value_and_evidence": {
+              "correct": 0,
+              "total": 3,
+              "rate": 0.0
+            }
+          }
+        },
+        "tax_as_total": {
+          "cases": 0,
+          "eligible": 3,
+          "sample_ids": []
+        }
+      },
+      "questions": {
+        "status_and_value": {
+          "correct": 4,
+          "total": 7,
+          "rate": 0.5714285714285714
+        },
+        "answerable_value": {
+          "correct": 0,
+          "total": 3,
+          "rate": 0.0
+        },
+        "refusal_by_status": {
+          "missing": {
+            "correct": 0,
+            "total": 0,
+            "rate": null
+          },
+          "conflict": {
+            "correct": 0,
+            "total": 0,
+            "rate": null
+          },
+          "unsupported": {
+            "correct": 4,
+            "total": 4,
+            "rate": 1.0
+          }
+        },
+        "evidence": {
+          "exact-v1": {
+            "required_evidence": {
+              "correct": 0,
+              "total": 3,
+              "rate": 0.0
+            },
+            "empty_evidence": {
+              "correct": 4,
+              "total": 4,
+              "rate": 1.0
+            },
+            "value_and_evidence": {
+              "correct": 0,
+              "total": 3,
+              "rate": 0.0
+            }
+          },
+          "fragments-v2": {
+            "required_evidence": {
+              "correct": 0,
+              "total": 3,
+              "rate": 0.0
+            },
+            "empty_evidence": {
+              "correct": 4,
+              "total": 4,
+              "rate": 1.0
+            },
+            "value_and_evidence": {
+              "correct": 0,
+              "total": 3,
+              "rate": 0.0
+            }
+          }
+        },
+        "tax_as_total": {
+          "cases": 0,
+          "eligible": 3,
+          "sample_ids": []
+        }
+      }
+    }
+  }
+}

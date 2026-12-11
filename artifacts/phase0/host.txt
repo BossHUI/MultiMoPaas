@@ -1,0 +1,15 @@
+Windows caption: Windows 10 Home China
+Display version: 26H2
+Build: 26300.9974
+OS architecture: X64
+CPU: Intel(R) Core(TM) i7-14700HX
+AVX: True
+AVX2: True
+Memory visible to the process (bytes): 16886714368
+Python 3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]
+ -V:3.14 *        C:\Python314\python.exe
+Python 3.13.13 | packaged by conda-forge | (main, Apr  8 2026, 01:56:49) [MSC v.1944 64 bit (AMD64)]
+Python 3.12.14 | packaged by conda-forge | (main, Aug 21 2026, 22:37:19) [MSC v.1944 64 bit (AMD64)]
+Python 3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:27:10) [MSC v.1944 64 bit (AMD64)]
+conda 26.7.0
+Python 3.12.16 | packaged by conda-forge | (main, Oct 26 2026, 11:29:01) [MSC v.1944 64 bit (AMD64)]

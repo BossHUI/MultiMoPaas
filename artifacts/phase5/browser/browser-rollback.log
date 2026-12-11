@@ -1,0 +1,30 @@
+INFO:     Started server process [269192]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18765 (Press CTRL+C to quit)
+INFO:     {"request_id": "a38da258-e188-4785-948e-df478214aa41", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 1.601, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:56710 - "GET /health HTTP/1.1" 200 OK
+INFO:     {"request_id": "e87f4970-ed0a-4866-877e-587ffc0200d4", "scene": "fields", "document_id": "8f302ba1-d20f-479c-a2ee-7000c38a4b9d", "backend": "sqlite", "status": 200, "latency_ms": 4.287, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:55930 - "GET /v1/documents/8f302ba1-d20f-479c-a2ee-7000c38a4b9d/fields HTTP/1.1" 200 OK
+INFO:     {"request_id": "e60bb917-9406-4e60-a396-d61f80ecc0a9", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 0.385, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:55930 - "GET /health HTTP/1.1" 200 OK
+INFO:     {"request_id": "311306c9-85f5-4f2c-8afb-38c3957fd417", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 0.467, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:56710 - "GET /health HTTP/1.1" 200 OK
+INFO:     {"request_id": "dbbcb031-8c5b-488b-9564-8972c2736ab0", "scene": "http", "document_id": null, "backend": null, "status": 200, "latency_ms": 39.46, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:60293 - "GET /demo/ HTTP/1.1" 200 OK
+INFO:     {"request_id": "bbd0b9d9-fc87-4b19-bd15-3f36bbe4aaf2", "scene": "http", "document_id": null, "backend": null, "status": 200, "latency_ms": 2.617, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:60293 - "GET /demo/styles.css HTTP/1.1" 200 OK
+INFO:     {"request_id": "e5e353a5-2556-451c-af18-f60156c516f0", "scene": "http", "document_id": null, "backend": null, "status": 200, "latency_ms": 2.993, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:50698 - "GET /demo/app.js HTTP/1.1" 200 OK
+INFO:     {"request_id": "f58458c7-e24e-4916-b579-d9b64887e4c2", "scene": "demo_sample", "document_id": null, "backend": null, "status": 200, "latency_ms": 4.162, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:50183 - "GET /demo-assets/receipt.png HTTP/1.1" 200 OK
+INFO:     {"request_id": "2f566c5c-7fe5-4674-ab25-21fd7ce3a661", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 0.868, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:50183 - "GET /health HTTP/1.1" 200 OK
+INFO:     {"request_id": "64676fcc-d5bb-40eb-b844-baa3ae7f1719", "scene": "archived_evaluation", "document_id": null, "backend": null, "status": 200, "latency_ms": 3.929, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:50698 - "GET /demo-assets/evaluation HTTP/1.1" 200 OK
+INFO:     {"request_id": "633c6a99-9708-4594-8a21-b9696218f17b", "scene": "upload", "document_id": null, "backend": null, "status": 415, "latency_ms": 113.423, "ocr_ms": null, "ocr_predict_calls": 0, "failure": "invalid_image"}
+INFO:     127.0.0.1:50698 - "POST /v1/documents HTTP/1.1" 415 Unsupported Media Type
+INFO:     {"request_id": "3fc338cf-5082-4706-96a5-514c301d035f", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 0.438, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:50698 - "GET /health HTTP/1.1" 200 OK
+INFO:     {"request_id": "6fd33f8c-3624-49cf-9592-141a5278422f", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 0.434, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:56710 - "GET /health HTTP/1.1" 200 OK

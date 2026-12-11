@@ -1,0 +1,101 @@
+{
+  "selection_version": "receipt-real-cord-review-v1",
+  "samples": [
+    {
+      "source_row": 0,
+      "receipt_total": "60000.00",
+      "total_evidence": ["line-8"],
+      "template_group": "cord-ticket-discount-summary",
+      "difficulty": "challenging",
+      "tags": ["discount", "nearby_tax", "same_value_subtotal", "same_value_payment"],
+      "review_note": "票面合计为 60,000，折扣与税额均可见。小计、税额和折扣的组合未能从该图确认，含税标签暂留空。"
+    },
+    {
+      "source_row": 2,
+      "receipt_total": "28000.00",
+      "total_evidence": ["line-6"],
+      "template_group": "cord-pos-sales-items-cash",
+      "difficulty": "challenging",
+      "tags": ["same_value_subtotal", "cash_and_change", "shadow", "adjacent_amount_columns"],
+      "review_note": "销售总额为 28,000，旁边有小计、总件数、现金和找零。阴影覆盖了金额区的一部分。"
+    },
+    {
+      "source_row": 5,
+      "receipt_total": "31000.00",
+      "total_evidence": ["line-5"],
+      "tax_basis": {"subtotal": "line-3", "tax": "line-4"},
+      "template_group": "cord-pos-subttl-pb1-cash",
+      "difficulty": "standard",
+      "tags": ["nearby_tax", "same_value_payment", "dot_thousands"],
+      "review_note": "确认票面小计 28,182、税额 2,818、总额 31,000。现金行也打印 31,000。"
+    },
+    {
+      "source_row": 7,
+      "receipt_total": "111000.00",
+      "total_evidence": ["line-6"],
+      "tax_basis": {"subtotal": "line-4", "tax": "line-5"},
+      "template_group": "cord-pos-wide-spaced-blue-print",
+      "difficulty": "challenging",
+      "tags": ["nearby_tax", "same_value_payment", "faint_print", "adjacent_amount_columns"],
+      "review_note": "确认票面小计 100,909、税额 10,091、总额 111,000。标签与右侧金额相距较远，蓝色热敏字偏淡。"
+    },
+    {
+      "source_row": 8,
+      "receipt_total": "50000.00",
+      "total_evidence": ["line-12"],
+      "tax_basis": {"subtotal": "line-9", "tax": "line-10"},
+      "template_group": "cord-pos-pb1-rounding-payment",
+      "difficulty": "standard",
+      "tags": ["nearby_tax", "rounding_zero", "same_value_payment", "same_template_pair"],
+      "review_note": "确认小计 45,455、税额 4,545、舍入 0 和总额 50,000。与第 16 行票据共享结算版式。"
+    },
+    {
+      "source_row": 11,
+      "receipt_total": "230000.00",
+      "total_evidence": ["line-3"],
+      "template_group": "cord-pos-compact-cash-change",
+      "difficulty": "challenging",
+      "tags": ["same_value_payment", "shadow", "cash_and_change"],
+      "review_note": "确认总额 230,000，现金值相同。拍摄阴影与反光明显，未确认税务组成。"
+    },
+    {
+      "source_row": 13,
+      "receipt_total": "51300.00",
+      "total_evidence": ["line-11"],
+      "tax_basis": {"subtotal": "line-9", "tax": "line-10"},
+      "template_group": "cord-pos-dpp-tax-grand-total",
+      "difficulty": "challenging",
+      "tags": ["nearby_tax", "subtotal_labeled_total", "cash_and_change", "faint_print"],
+      "review_note": "票面 TOTAL 行 46,636 是小计，与 DPP 同值。TAX 4,664 后的 GRAND TOTAL 51,300 才是目标。"
+    },
+    {
+      "source_row": 14,
+      "receipt_total": "281435.00",
+      "total_evidence": ["line-21"],
+      "tax_basis": {"subtotal": "line-18", "tax": "line-20", "service": "line-19"},
+      "template_group": "cord-pos-service-pb1-coupon",
+      "difficulty": "challenging",
+      "tags": ["nearby_tax", "service_charge", "coupon", "cash_and_change", "adjacent_amount_columns"],
+      "review_note": "票面小计 238,000、服务费 17,850 和税额 25,585 合计 281,435。券、现金和找零列在总额之后。"
+    },
+    {
+      "source_row": 16,
+      "receipt_total": "70000.00",
+      "total_evidence": ["line-18"],
+      "tax_basis": {"subtotal": "line-15", "tax": "line-16"},
+      "template_group": "cord-pos-pb1-rounding-payment",
+      "difficulty": "standard",
+      "tags": ["nearby_tax", "rounding_zero", "same_template_pair", "cash_and_change"],
+      "review_note": "确认小计 63,636、税额 6,364、舍入 0 和总额 70,000。与第 8 行票据同组。"
+    },
+    {
+      "source_row": 17,
+      "receipt_total": "91000.00",
+      "total_evidence": ["line-20"],
+      "template_group": "cord-pos-rp-discount-debit",
+      "difficulty": "challenging",
+      "tags": ["discount", "same_value_subtotal", "same_value_payment", "adjacent_amount_columns"],
+      "review_note": "总额 91,000，票面有同值小计、借记支付和零折扣。单据在画面中较小，商品行有多列数字。"
+    }
+  ]
+}

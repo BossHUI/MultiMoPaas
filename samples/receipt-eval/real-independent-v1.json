@@ -1,0 +1,6381 @@
+{
+  "version": "receipt-real-independent-v1",
+  "source": {
+    "id": "naver-clova-ix/cord-v2",
+    "publisher": "NAVER CLOVA and the CORD authors",
+    "title": "CORD: A Consolidated Receipt Dataset for Post-OCR Parsing",
+    "dataset_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+    "annotation_reference": "https://github.com/clovaai/cord",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "uses": [
+      "annotation",
+      "local_ocr",
+      "evaluation"
+    ],
+    "revision": "7f0115a4b758a71d6473b8d085751692da2fef98",
+    "upstream_split": "validation",
+    "shard": "validation-00000-of-00001-cc3c5779fe22e8ca.parquet",
+    "shard_sha256": "0d0f6dac11fdcc549de2746aa9f53136a3bc22a2a1aff2b0b847f7622ad60c15"
+  },
+  "frozen": [
+    {
+      "id": "cord-v2-validation-005",
+      "image_ref": ".service-data/real-receipts/cord-v2/images/validation/cord-v2-validation-005.png",
+      "size": [
+        960,
+        1280
+      ],
+      "sha256": "f2f39d5f12253390f4c8264a8fa96e9bfdde78009e57068cb05ca5ad3c5b7d02",
+      "pixel_sha256": "792c9bfd49e8ee1460bf52d8348961f555d8ba25c3be7dff73ee591d08d78195",
+      "dhash64": "0703233323232302",
+      "source_row": 5,
+      "original_group": "cord-v2-validation-005",
+      "template_group": "validation:net-amount-tax-pale-print",
+      "variant": "original",
+      "difficulty": "reviewed",
+      "tags": [
+        "real",
+        "tax_basis_verified"
+      ],
+      "amount_candidates": [
+        {
+          "id": "line-1",
+          "kind": "line_amount",
+          "source_category": "menu.price",
+          "row_id": null,
+          "group_id": 19,
+          "text": "8,000",
+          "bbox": [
+            588,
+            647,
+            687,
+            696
+          ],
+          "words": [
+            {
+              "text": "8,000",
+              "role": "value",
+              "quad": [
+                [
+                  590,
+                  647
+                ],
+                [
+                  687,
+                  648
+                ],
+                [
+                  687,
+                  696
+                ],
+                [
+                  588,
+                  693
+                ]
+              ]
+            }
+          ],
+          "value": "8000.00"
+        },
+        {
+          "id": "line-3",
+          "kind": "subtotal",
+          "source_category": "sub_total.subtotal_price",
+          "row_id": null,
+          "group_id": 6,
+          "text": "NET1 AMT 7,273",
+          "bbox": [
+            228,
+            730,
+            686,
+            786
+          ],
+          "words": [
+            {
+              "text": "NET1",
+              "role": "label",
+              "quad": [
+                [
+                  230,
+                  731
+                ],
+                [
+                  306,
+                  730
+                ],
+                [
+                  306,
+                  783
+                ],
+                [
+                  228,
+                  781
+                ]
+              ]
+            },
+            {
+              "text": "AMT",
+              "role": "label",
+              "quad": [
+                [
+                  319,
+                  736
+                ],
+                [
+                  379,
+                  736
+                ],
+                [
+                  379,
+                  779
+                ],
+                [
+                  314,
+                  783
+                ]
+              ]
+            },
+            {
+              "text": "7,273",
+              "role": "value",
+              "quad": [
+                [
+                  592,
+                  736
+                ],
+                [
+                  686,
+                  738
+                ],
+                [
+                  685,
+                  786
+                ],
+                [
+                  592,
+                  783
+                ]
+              ]
+            }
+          ],
+          "value": "7273.00"
+        },
+        {
+          "id": "line-4",
+          "kind": "tax",
+          "source_category": "sub_total.tax_price",
+          "row_id": null,
+          "group_id": 6,
+          "text": "TAX AMT 727",
+          "bbox": [
+            236,
+            779,
+            694,
+            830
+          ],
+          "words": [
+            {
+              "text": "TAX",
+              "role": "label",
+              "quad": [
+                [
+                  236,
+                  779
+                ],
+                [
+                  303,
+                  780
+                ],
+                [
+                  299,
+                  830
+                ],
+                [
+                  237,
+                  826
+                ]
+              ]
+            },
+            {
+              "text": "AMT",
+              "role": "label",
+              "quad": [
+                [
+                  307,
+                  779
+                ],
+                [
+                  369,
+                  780
+                ],
+                [
+                  367,
+                  827
+                ],
+                [
+                  307,
+                  825
+                ]
+              ]
+            },
+            {
+              "text": "727",
+              "role": "value",
+              "quad": [
+                [
+                  635,
+                  782
+                ],
+                [
+                  693,
+                  783
+                ],
+                [
+                  694,
+                  828
+                ],
+                [
+                  632,
+                  829
+                ]
+              ]
+            }
+          ],
+          "value": "727.00"
+        },
+        {
+          "id": "line-5",
+          "kind": "printed_total",
+          "source_category": "total.total_price",
+          "row_id": null,
+          "group_id": 24,
+          "text": "TOTAL 8,000",
+          "bbox": [
+            226,
+            825,
+            688,
+            877
+          ],
+          "words": [
+            {
+              "text": "TOTAL",
+              "role": "label",
+              "quad": [
+                [
+                  227,
+                  825
+                ],
+                [
+                  318,
+                  826
+                ],
+                [
+                  322,
+                  873
+                ],
+                [
+                  226,
+                  872
+                ]
+              ]
+            },
+            {
+              "text": "8,000",
+              "role": "value",
+              "quad": [
+                [
+                  588,
+                  828
+                ],
+                [
+                  686,
+                  830
+                ],
+                [
+                  688,
+                  877
+                ],
+                [
+                  591,
+                  877
+                ]
+              ]
+            }
+          ],
+          "value": "8000.00"
+        },
+        {
+          "id": "line-6",
+          "kind": "cash",
+          "source_category": "total.cashprice",
+          "row_id": null,
+          "group_id": 24,
+          "text": "CASH 8,000",
+          "bbox": [
+            229,
+            870,
+            696,
+            928
+          ],
+          "words": [
+            {
+              "text": "CASH",
+              "role": "label",
+              "quad": [
+                [
+                  232,
+                  870
+                ],
+                [
+                  318,
+                  871
+                ],
+                [
+                  319,
+                  921
+                ],
+                [
+                  229,
+                  922
+                ]
+              ]
+            },
+            {
+              "text": "8,000",
+              "role": "value",
+              "quad": [
+                [
+                  600,
+                  875
+                ],
+                [
+                  696,
+                  875
+                ],
+                [
+                  695,
+                  928
+                ],
+                [
+                  597,
+                  925
+                ]
+              ]
+            }
+          ],
+          "value": "8000.00"
+        }
+      ],
+      "fields": {
+        "total_including_tax": {
+          "status": "ok",
+          "value": "8000.00"
+        }
+      },
+      "amount_reference": {
+        "id": "line-5",
+        "kind": "printed_total",
+        "source_category": "total.total_price",
+        "row_id": null,
+        "group_id": 24,
+        "text": "TOTAL 8,000",
+        "bbox": [
+          226,
+          825,
+          688,
+          877
+        ],
+        "words": [
+          {
+            "text": "TOTAL",
+            "role": "label",
+            "quad": [
+              [
+                227,
+                825
+              ],
+              [
+                318,
+                826
+              ],
+              [
+                322,
+                873
+              ],
+              [
+                226,
+                872
+              ]
+            ]
+          },
+          {
+            "text": "8,000",
+            "role": "value",
+            "quad": [
+              [
+                588,
+                828
+              ],
+              [
+                686,
+                830
+              ],
+              [
+                688,
+                877
+              ],
+              [
+                591,
+                877
+              ]
+            ]
+          }
+        ],
+        "value": "8000.00"
+      },
+      "tax_basis": [
+        {
+          "id": "line-3",
+          "kind": "subtotal",
+          "source_category": "sub_total.subtotal_price",
+          "row_id": null,
+          "group_id": 6,
+          "text": "NET1 AMT 7,273",
+          "bbox": [
+            228,
+            730,
+            686,
+            786
+          ],
+          "words": [
+            {
+              "text": "NET1",
+              "role": "label",
+              "quad": [
+                [
+                  230,
+                  731
+                ],
+                [
+                  306,
+                  730
+                ],
+                [
+                  306,
+                  783
+                ],
+                [
+                  228,
+                  781
+                ]
+              ]
+            },
+            {
+              "text": "AMT",
+              "role": "label",
+              "quad": [
+                [
+                  319,
+                  736
+                ],
+                [
+                  379,
+                  736
+                ],
+                [
+                  379,
+                  779
+                ],
+                [
+                  314,
+                  783
+                ]
+              ]
+            },
+            {
+              "text": "7,273",
+              "role": "value",
+              "quad": [
+                [
+                  592,
+                  736
+                ],
+                [
+                  686,
+                  738
+                ],
+                [
+                  685,
+                  786
+                ],
+                [
+                  592,
+                  783
+                ]
+              ]
+            }
+          ],
+          "value": "7273.00"
+        },
+        {
+          "id": "line-4",
+          "kind": "tax",
+          "source_category": "sub_total.tax_price",
+          "row_id": null,
+          "group_id": 6,
+          "text": "TAX AMT 727",
+          "bbox": [
+            236,
+            779,
+            694,
+            830
+          ],
+          "words": [
+            {
+              "text": "TAX",
+              "role": "label",
+              "quad": [
+                [
+                  236,
+                  779
+                ],
+                [
+                  303,
+                  780
+                ],
+                [
+                  299,
+                  830
+                ],
+                [
+                  237,
+                  826
+                ]
+              ]
+            },
+            {
+              "text": "AMT",
+              "role": "label",
+              "quad": [
+                [
+                  307,
+                  779
+                ],
+                [
+                  369,
+                  780
+                ],
+                [
+                  367,
+                  827
+                ],
+                [
+                  307,
+                  825
+                ]
+              ]
+            },
+            {
+              "text": "727",
+              "role": "value",
+              "quad": [
+                [
+                  635,
+                  782
+                ],
+                [
+                  693,
+                  783
+                ],
+                [
+                  694,
+                  828
+                ],
+                [
+                  632,
+                  829
+                ]
+              ]
+            }
+          ],
+          "value": "727.00"
+        }
+      ],
+      "split": "frozen",
+      "image": ".service-data/real-receipts/cord-v2/images/validation/cord-v2-validation-005.png",
+      "dhash": 505286285735437058,
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "8000.00",
+          "evidence": [
+            {
+              "text": "TOTAL 8,000",
+              "bbox": [
+                226,
+                825,
+                688,
+                877
+              ]
+            }
+          ]
+        },
+        {
+          "question": "商家的地址是什么？",
+          "status": "unsupported",
+          "answer": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "cord-v2-validation-011",
+      "image_ref": ".service-data/real-receipts/cord-v2/images/validation/cord-v2-validation-011.png",
+      "size": [
+        907,
+        1280
+      ],
+      "sha256": "b6ed97de45b7f317bdc9fa6ff739d281cf4095761b145e07450bc06d627d59e2",
+      "pixel_sha256": "a3d6a2f7a54b6bed9ac3ee8531a4686d1391200a2849c2f98acd7e7a22490099",
+      "dhash64": "6d71715a5f1f7171",
+      "source_row": 11,
+      "original_group": "cord-v2-validation-011",
+      "template_group": "validation:wide-pb1-card-return",
+      "variant": "original",
+      "difficulty": "reviewed",
+      "tags": [
+        "real",
+        "tax_basis_verified"
+      ],
+      "amount_candidates": [
+        {
+          "id": "line-2",
+          "kind": "line_amount",
+          "source_category": "menu.price",
+          "row_id": null,
+          "group_id": 3,
+          "text": "20.000",
+          "bbox": [
+            728,
+            524,
+            833,
+            560
+          ],
+          "words": [
+            {
+              "text": "20.000",
+              "role": "value",
+              "quad": [
+                [
+                  729,
+                  524
+                ],
+                [
+                  831,
+                  524
+                ],
+                [
+                  833,
+                  560
+                ],
+                [
+                  728,
+                  560
+                ]
+              ]
+            }
+          ],
+          "value": "20000.00"
+        },
+        {
+          "id": "line-5",
+          "kind": "line_amount",
+          "source_category": "menu.price",
+          "row_id": null,
+          "group_id": 4,
+          "text": "35.000",
+          "bbox": [
+            730,
+            564,
+            833,
+            599
+          ],
+          "words": [
+            {
+              "text": "35.000",
+              "role": "value",
+              "quad": [
+                [
+                  732,
+                  564
+                ],
+                [
+                  832,
+                  564
+                ],
+                [
+                  833,
+                  599
+                ],
+                [
+                  730,
+                  599
+                ]
+              ]
+            }
+          ],
+          "value": "35000.00"
+        },
+        {
+          "id": "line-8",
+          "kind": "line_amount",
+          "source_category": "menu.price",
+          "row_id": null,
+          "group_id": 5,
+          "text": "10.000",
+          "bbox": [
+            733,
+            601,
+            833,
+            636
+          ],
+          "words": [
+            {
+              "text": "10.000",
+              "role": "value",
+              "quad": [
+                [
+                  733,
+                  601
+                ],
+                [
+                  833,
+                  601
+                ],
+                [
+                  833,
+                  636
+                ],
+                [
+                  733,
+                  634
+                ]
+              ]
+            }
+          ],
+          "value": "10000.00"
+        },
+        {
+          "id": "line-11",
+          "kind": "line_amount",
+          "source_category": "menu.price",
+          "row_id": null,
+          "group_id": 6,
+          "text": "16.000",
+          "bbox": [
+            733,
+            638,
+            832,
+            673
+          ],
+          "words": [
+            {
+              "text": "16.000",
+              "role": "value",
+              "quad": [
+                [
+                  734,
+                  638
+                ],
+                [
+                  832,
+                  639
+                ],
+                [
+                  832,
+                  673
+                ],
+                [
+                  733,
+                  672
+                ]
+              ]
+            }
+          ],
+          "value": "16000.00"
+        },
+        {
+          "id": "line-12",
+          "kind": "subtotal",
+          "source_category": "sub_total.subtotal_price",
+          "row_id": null,
+          "group_id": 7,
+          "text": "Subtotal 81.000",
+          "bbox": [
+            99,
+            711,
+            833,
+            756
+          ],
+          "words": [
+            {
+              "text": "Subtotal",
+              "role": "label",
+              "quad": [
+                [
+                  99,
+                  719
+                ],
+                [
+                  232,
+                  715
+                ],
+                [
+                  233,
+                  753
+                ],
+                [
+                  99,
+                  756
+                ]
+              ]
+            },
+            {
+              "text": "81.000",
+              "role": "value",
+              "quad": [
+                [
+                  730,
+                  713
+                ],
+                [
+                  831,
+                  711
+                ],
+                [
+                  833,
+                  747
+                ],
+                [
+                  731,
+                  749
+                ]
+              ]
+            }
+          ],
+          "value": "81000.00"
+        },
+        {
+          "id": "line-13",
+          "kind": "tax",
+          "source_category": "sub_total.tax_price",
+          "row_id": null,
+          "group_id": 7,
+          "text": "PB 1 10% 8.100",
+          "bbox": [
+            99,
+            753,
+            829,
+            795
+          ],
+          "words": [
+            {
+              "text": "PB",
+              "role": "label",
+              "quad": [
+                [
+                  100,
+                  758
+                ],
+                [
+                  136,
+                  758
+                ],
+                [
+                  138,
+                  794
+                ],
+                [
+                  99,
+                  795
+                ]
+              ]
+            },
+            {
+              "text": "1",
+              "role": "label",
+              "quad": [
+                [
+                  152,
+                  760
+                ],
+                [
+                  166,
+                  758
+                ],
+                [
+                  166,
+                  792
+                ],
+                [
+                  152,
+                  790
+                ]
+              ]
+            },
+            {
+              "text": "10%",
+              "role": "label",
+              "quad": [
+                [
+                  199,
+                  756
+                ],
+                [
+                  249,
+                  753
+                ],
+                [
+                  252,
+                  792
+                ],
+                [
+                  200,
+                  792
+                ]
+              ]
+            },
+            {
+              "text": "8.100",
+              "role": "value",
+              "quad": [
+                [
+                  749,
+                  753
+                ],
+                [
+                  829,
+                  753
+                ],
+                [
+                  829,
+                  785
+                ],
+                [
+                  749,
+                  785
+                ]
+              ]
+            }
+          ],
+          "value": "8100.00"
+        },
+        {
+          "id": "line-14",
+          "kind": "printed_total",
+          "source_category": "total.total_price",
+          "row_id": null,
+          "group_id": 8,
+          "text": "Total 89.100",
+          "bbox": [
+            99,
+            826,
+            834,
+            873
+          ],
+          "words": [
+            {
+              "text": "Total",
+              "role": "label",
+              "quad": [
+                [
+                  101,
+                  837
+                ],
+                [
+                  183,
+                  834
+                ],
+                [
+                  184,
+                  873
+                ],
+                [
+                  99,
+                  873
+                ]
+              ]
+            },
+            {
+              "text": "89.100",
+              "role": "value",
+              "quad": [
+                [
+                  733,
+                  827
+                ],
+                [
+                  832,
+                  826
+                ],
+                [
+                  834,
+                  861
+                ],
+                [
+                  733,
+                  861
+                ]
+              ]
+            }
+          ],
+          "value": "89100.00"
+        },
+        {
+          "id": "line-15",
+          "kind": "card_payment",
+          "source_category": "total.creditcardprice",
+          "row_id": null,
+          "group_id": 8,
+          "text": "89.100",
+          "bbox": [
+            733,
+            901,
+            833,
+            937
+          ],
+          "words": [
+            {
+              "text": "89.100",
+              "role": "value",
+              "quad": [
+                [
+                  733,
+                  901
+                ],
+                [
+                  832,
+                  901
+                ],
+                [
+                  833,
+                  937
+                ],
+                [
+                  734,
+                  937
+                ]
+              ]
+            }
+          ],
+          "value": "89100.00"
+        },
+        {
+          "id": "line-16",
+          "kind": "change",
+          "source_category": "total.changeprice",
+          "row_id": null,
+          "group_id": 8,
+          "text": "Kembali 0",
+          "bbox": [
+            98,
+            944,
+            831,
+            990
+          ],
+          "words": [
+            {
+              "text": "Kembali",
+              "role": "label",
+              "quad": [
+                [
+                  98,
+                  954
+                ],
+                [
+                  215,
+                  949
+                ],
+                [
+                  216,
+                  986
+                ],
+                [
+                  99,
+                  990
+                ]
+              ]
+            },
+            {
+              "text": "0",
+              "role": "value",
+              "quad": [
+                [
+                  812,
+                  944
+                ],
+                [
+                  831,
+                  944
+                ],
+                [
+                  831,
+                  974
+                ],
+                [
+                  812,
+                  974
+                ]
+              ]
+            }
+          ],
+          "value": "0.00"
+        }
+      ],
+      "fields": {
+        "total_including_tax": {
+          "status": "ok",
+          "value": "89100.00"
+        }
+      },
+      "amount_reference": {
+        "id": "line-14",
+        "kind": "printed_total",
+        "source_category": "total.total_price",
+        "row_id": null,
+        "group_id": 8,
+        "text": "Total 89.100",
+        "bbox": [
+          99,
+          826,
+          834,
+          873
+        ],
+        "words": [
+          {
+            "text": "Total",
+            "role": "label",
+            "quad": [
+              [
+                101,
+                837
+              ],
+              [
+                183,
+                834
+              ],
+              [
+                184,
+                873
+              ],
+              [
+                99,
+                873
+              ]
+            ]
+          },
+          {
+            "text": "89.100",
+            "role": "value",
+            "quad": [
+              [
+                733,
+                827
+              ],
+              [
+                832,
+                826
+              ],
+              [
+                834,
+                861
+              ],
+              [
+                733,
+                861
+              ]
+            ]
+          }
+        ],
+        "value": "89100.00"
+      },
+      "tax_basis": [
+        {
+          "id": "line-12",
+          "kind": "subtotal",
+          "source_category": "sub_total.subtotal_price",
+          "row_id": null,
+          "group_id": 7,
+          "text": "Subtotal 81.000",
+          "bbox": [
+            99,
+            711,
+            833,
+            756
+          ],
+          "words": [
+            {
+              "text": "Subtotal",
+              "role": "label",
+              "quad": [
+                [
+                  99,
+                  719
+                ],
+                [
+                  232,
+                  715
+                ],
+                [
+                  233,
+                  753
+                ],
+                [
+                  99,
+                  756
+                ]
+              ]
+            },
+            {
+              "text": "81.000",
+              "role": "value",
+              "quad": [
+                [
+                  730,
+                  713
+                ],
+                [
+                  831,
+                  711
+                ],
+                [
+                  833,
+                  747
+                ],
+                [
+                  731,
+                  749
+                ]
+              ]
+            }
+          ],
+          "value": "81000.00"
+        },
+        {
+          "id": "line-13",
+          "kind": "tax",
+          "source_category": "sub_total.tax_price",
+          "row_id": null,
+          "group_id": 7,
+          "text": "PB 1 10% 8.100",
+          "bbox": [
+            99,
+            753,
+            829,
+            795
+          ],
+          "words": [
+            {
+              "text": "PB",
+              "role": "label",
+              "quad": [
+                [
+                  100,
+                  758
+                ],
+                [
+                  136,
+                  758
+                ],
+                [
+                  138,
+                  794
+                ],
+                [
+                  99,
+                  795
+                ]
+              ]
+            },
+            {
+              "text": "1",
+              "role": "label",
+              "quad": [
+                [
+                  152,
+                  760
+                ],
+                [
+                  166,
+                  758
+                ],
+                [
+                  166,
+                  792
+                ],
+                [
+                  152,
+                  790
+                ]
+              ]
+            },
+            {
+              "text": "10%",
+              "role": "label",
+              "quad": [
+                [
+                  199,
+                  756
+                ],
+                [
+                  249,
+                  753
+                ],
+                [
+                  252,
+                  792
+                ],
+                [
+                  200,
+                  792
+                ]
+              ]
+            },
+            {
+              "text": "8.100",
+              "role": "value",
+              "quad": [
+                [
+                  749,
+                  753
+                ],
+                [
+                  829,
+                  753
+                ],
+                [
+                  829,
+                  785
+                ],
+                [
+                  749,
+                  785
+                ]
+              ]
+            }
+          ],
+          "value": "8100.00"
+        }
+      ],
+      "split": "frozen",
+      "image": ".service-data/real-receipts/cord-v2/images/validation/cord-v2-validation-011.png",
+      "dhash": 7886209055459340657,
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "89100.00",
+          "evidence": [
+            {
+              "text": "Total 89.100",
+              "bbox": [
+                99,
+                826,
+                834,
+                873
+              ]
+            }
+          ]
+        },
+        {
+          "question": "商家的地址是什么？",
+          "status": "unsupported",
+          "answer": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "cord-v2-validation-013",
+      "image_ref": ".service-data/real-receipts/cord-v2/images/validation/cord-v2-validation-013.png",
+      "size": [
+        1108,
+        1478
+      ],
+      "sha256": "ea239a07e2d5e7afe77c15d7854ce32e340be3c50561ec0d4c4bb504a99a965e",
+      "pixel_sha256": "72583a938658f57ed380982ba492012d04daf786fad25433882855d893ab71d7",
+      "dhash64": "4d45634d75756161",
+      "source_row": 13,
+      "original_group": "cord-v2-validation-013",
+      "template_group": "validation:born-ga-heavy-cash-footer",
+      "variant": "original",
+      "difficulty": "reviewed",
+      "tags": [
+        "real",
+        "tax_basis_verified"
+      ],
+      "amount_candidates": [
+        {
+          "id": "line-2",
+          "kind": "line_amount",
+          "source_category": "menu.price",
+          "row_id": null,
+          "group_id": 3,
+          "text": "7,727",
+          "bbox": [
+            793,
+            689,
+            900,
+            731
+          ],
+          "words": [
+            {
+              "text": "7,727",
+              "role": "value",
+              "quad": [
+                [
+                  794,
+                  690
+                ],
+                [
+                  900,
+                  689
+                ],
+                [
+                  896,
+                  728
+                ],
+                [
+                  793,
+                  731
+                ]
+              ]
+            }
+          ],
+          "value": "7727.00"
+        },
+        {
+          "id": "line-5",
+          "kind": "line_amount",
+          "source_category": "menu.price",
+          "row_id": null,
+          "group_id": 4,
+          "text": "33,636",
+          "bbox": [
+            775,
+            736,
+            903,
+            779
+          ],
+          "words": [
+            {
+              "text": "33,636",
+              "role": "value",
+              "quad": [
+                [
+                  775,
+                  737
+                ],
+                [
+                  902,
+                  736
+                ],
+                [
+                  903,
+                  779
+                ],
+                [
+                  775,
+                  779
+                ]
+              ]
+            }
+          ],
+          "value": "33636.00"
+        },
+        {
+          "id": "line-6",
+          "kind": "subtotal",
+          "source_category": "sub_total.subtotal_price",
+          "row_id": null,
+          "group_id": 5,
+          "text": "Subtotal 41,364",
+          "bbox": [
+            461,
+            831,
+            900,
+            878
+          ],
+          "words": [
+            {
+              "text": "Subtotal",
+              "role": "label",
+              "quad": [
+                [
+                  464,
+                  832
+                ],
+                [
+                  599,
+                  831
+                ],
+                [
+                  600,
+                  875
+                ],
+                [
+                  461,
+                  875
+                ]
+              ]
+            },
+            {
+              "text": "41,364",
+              "role": "value",
+              "quad": [
+                [
+                  777,
+                  834
+                ],
+                [
+                  899,
+                  833
+                ],
+                [
+                  900,
+                  878
+                ],
+                [
+                  778,
+                  878
+                ]
+              ]
+            }
+          ],
+          "value": "41364.00"
+        },
+        {
+          "id": "line-7",
+          "kind": "tax",
+          "source_category": "sub_total.tax_price",
+          "row_id": null,
+          "group_id": 5,
+          "text": "Tax 4,136",
+          "bbox": [
+            528,
+            879,
+            905,
+            929
+          ],
+          "words": [
+            {
+              "text": "Tax",
+              "role": "label",
+              "quad": [
+                [
+                  528,
+                  879
+                ],
+                [
+                  605,
+                  881
+                ],
+                [
+                  604,
+                  924
+                ],
+                [
+                  530,
+                  923
+                ]
+              ]
+            },
+            {
+              "text": "4,136",
+              "role": "value",
+              "quad": [
+                [
+                  799,
+                  879
+                ],
+                [
+                  905,
+                  881
+                ],
+                [
+                  904,
+                  929
+                ],
+                [
+                  795,
+                  925
+                ]
+              ]
+            }
+          ],
+          "value": "4136.00"
+        },
+        {
+          "id": "line-8",
+          "kind": "printed_total",
+          "source_category": "total.total_price",
+          "row_id": null,
+          "group_id": 6,
+          "text": "Total 45,500",
+          "bbox": [
+            485,
+            935,
+            901,
+            987
+          ],
+          "words": [
+            {
+              "text": "Total",
+              "role": "label",
+              "quad": [
+                [
+                  485,
+                  938
+                ],
+                [
+                  602,
+                  935
+                ],
+                [
+                  602,
+                  980
+                ],
+                [
+                  486,
+                  981
+                ]
+              ]
+            },
+            {
+              "text": "45,500",
+              "role": "value",
+              "quad": [
+                [
+                  745,
+                  937
+                ],
+                [
+                  901,
+                  938
+                ],
+                [
+                  900,
+                  987
+                ],
+                [
+                  744,
+                  982
+                ]
+              ]
+            }
+          ],
+          "value": "45500.00"
+        },
+        {
+          "id": "line-9",
+          "kind": "cash",
+          "source_category": "total.cashprice",
+          "row_id": null,
+          "group_id": 6,
+          "text": "CASH 50,000",
+          "bbox": [
+            481,
+            984,
+            902,
+            1034
+          ],
+          "words": [
+            {
+              "text": "CASH",
+              "role": "label",
+              "quad": [
+                [
+                  482,
+                  984
+                ],
+                [
+                  599,
+                  985
+                ],
+                [
+                  598,
+                  1027
+                ],
+                [
+                  481,
+                  1027
+                ]
+              ]
+            },
+            {
+              "text": "50,000",
+              "role": "value",
+              "quad": [
+                [
+                  747,
+                  986
+                ],
+                [
+                  900,
+                  987
+                ],
+                [
+                  902,
+                  1032
+                ],
+                [
+                  746,
+                  1034
+                ]
+              ]
+            }
+          ],
+          "value": "50000.00"
+        },
+        {
+          "id": "line-10",
+          "kind": "change",
+          "source_category": "total.changeprice",
+          "row_id": null,
+          "group_id": 6,
+          "text": "Cash CHANGE -4,500",
+          "bbox": [
+            304,
+            1033,
+            901,
+            1081
+          ],
+          "words": [
+            {
+              "text": "Cash",
+              "role": "label",
+              "quad": [
+                [
+                  304,
+                  1035
+                ],
+                [
+                  408,
+                  1033
+                ],
+                [
+                  409,
+                  1079
+                ],
+                [
+                  306,
+                  1080
+                ]
+              ]
+            },
+            {
+              "text": "CHANGE",
+              "role": "label",
+              "quad": [
+                [
+                  419,
+                  1033
+                ],
+                [
+                  599,
+                  1033
+                ],
+                [
+                  601,
+                  1075
+                ],
+                [
+                  418,
+                  1077
+                ]
+              ]
+            },
+            {
+              "text": "-4,500",
+              "role": "value",
+              "quad": [
+                [
+                  759,
+                  1038
+                ],
+                [
+                  901,
+                  1038
+                ],
+                [
+                  901,
+                  1081
+                ],
+                [
+                  759,
+                  1081
+                ]
+              ]
+            }
+          ],
+          "value": "-4500.00"
+        }
+      ],
+      "fields": {
+        "total_including_tax": {
+          "status": "ok",
+          "value": "45500.00"
+        }
+      },
+      "amount_reference": {
+        "id": "line-8",
+        "kind": "printed_total",
+        "source_category": "total.total_price",
+        "row_id": null,
+        "group_id": 6,
+        "text": "Total 45,500",
+        "bbox": [
+          485,
+          935,
+          901,
+          987
+        ],
+        "words": [
+          {
+            "text": "Total",
+            "role": "label",
+            "quad": [
+              [
+                485,
+                938
+              ],
+              [
+                602,
+                935
+              ],
+              [
+                602,
+                980
+              ],
+              [
+                486,
+                981
+              ]
+            ]
+          },
+          {
+            "text": "45,500",
+            "role": "value",
+            "quad": [
+              [
+                745,
+                937
+              ],
+              [
+                901,
+                938
+              ],
+              [
+                900,
+                987
+              ],
+              [
+                744,
+                982
+              ]
+            ]
+          }
+        ],
+        "value": "45500.00"
+      },
+      "tax_basis": [
+        {
+          "id": "line-6",
+          "kind": "subtotal",
+          "source_category": "sub_total.subtotal_price",
+          "row_id": null,
+          "group_id": 5,
+          "text": "Subtotal 41,364",
+          "bbox": [
+            461,
+            831,
+            900,
+            878
+          ],
+          "words": [
+            {
+              "text": "Subtotal",
+              "role": "label",
+              "quad": [
+                [
+                  464,
+                  832
+                ],
+                [
+                  599,
+                  831
+                ],
+                [
+                  600,
+                  875
+                ],
+                [
+                  461,
+                  875
+                ]
+              ]
+            },
+            {
+              "text": "41,364",
+              "role": "value",
+              "quad": [
+                [
+                  777,
+                  834
+                ],
+                [
+                  899,
+                  833
+                ],
+                [
+                  900,
+                  878
+                ],
+                [
+                  778,
+                  878
+                ]
+              ]
+            }
+          ],
+          "value": "41364.00"
+        },
+        {
+          "id": "line-7",
+          "kind": "tax",
+          "source_category": "sub_total.tax_price",
+          "row_id": null,
+          "group_id": 5,
+          "text": "Tax 4,136",
+          "bbox": [
+            528,
+            879,
+            905,
+            929
+          ],
+          "words": [
+            {
+              "text": "Tax",
+              "role": "label",
+              "quad": [
+                [
+                  528,
+                  879
+                ],
+                [
+                  605,
+                  881
+                ],
+                [
+                  604,
+                  924
+                ],
+                [
+                  530,
+                  923
+                ]
+              ]
+            },
+            {
+              "text": "4,136",
+              "role": "value",
+              "quad": [
+                [
+                  799,
+                  879
+                ],
+                [
+                  905,
+                  881
+                ],
+                [
+                  904,
+                  929
+                ],
+                [
+                  795,
+                  925
+                ]
+              ]
+            }
+          ],
+          "value": "4136.00"
+        }
+      ],
+      "split": "frozen",
+      "image": ".service-data/real-receipts/cord-v2/images/validation/cord-v2-validation-013.png",
+      "dhash": 5567965698647744865,
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "45500.00",
+          "evidence": [
+            {
+              "text": "Total 45,500",
+              "bbox": [
+                485,
+                935,
+                901,
+                987
+              ]
+            }
+          ]
+        },
+        {
+          "question": "商家的地址是什么？",
+          "status": "unsupported",
+          "answer": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "cord-v2-validation-021",
+      "image_ref": ".service-data/real-receipts/cord-v2/images/validation/cord-v2-validation-021.png",
+      "size": [
+        864,
+        1296
+      ],
+      "sha256": "07310d0365e5b86c720d2b2a37ea9ff1868366ca33ab7eb31bc54fe1a58ed09c",
+      "pixel_sha256": "63ab9e6085c9c09f75e40f87f3c28426e437a3988c3049414e62e97c09402042",
+      "dhash64": "7b6b734745454d9d",
+      "source_row": 21,
+      "original_group": "cord-v2-validation-021",
+      "template_group": "validation:net-total-service-rp-banner",
+      "variant": "original",
+      "difficulty": "reviewed",
+      "tags": [
+        "real",
+        "tax_basis_verified"
+      ],
+      "amount_candidates": [
+        {
+          "id": "line-2",
+          "kind": "line_amount",
+          "source_category": "menu.price",
+          "row_id": null,
+          "group_id": 3,
+          "text": "Rp 29,090",
+          "bbox": [
+            608,
+            693,
+            741,
+            728
+          ],
+          "words": [
+            {
+              "text": "Rp",
+              "role": "value",
+              "quad": [
+                [
+                  608,
+                  694
+                ],
+                [
+                  644,
+                  694
+                ],
+                [
+                  644,
+                  728
+                ],
+                [
+                  608,
+                  728
+                ]
+              ]
+            },
+            {
+              "text": "29,090",
+              "role": "value",
+              "quad": [
+                [
+                  641,
+                  693
+                ],
+                [
+                  741,
+                  693
+                ],
+                [
+                  741,
+                  727
+                ],
+                [
+                  641,
+                  727
+                ]
+              ]
+            }
+          ],
+          "value": "29090.00"
+        },
+        {
+          "id": "line-5",
+          "kind": "line_amount",
+          "source_category": "menu.price",
+          "row_id": null,
+          "group_id": 4,
+          "text": "Rp 113,636",
+          "bbox": [
+            592,
+            732,
+            744,
+            768
+          ],
+          "words": [
+            {
+              "text": "Rp",
+              "role": "value",
+              "quad": [
+                [
+                  592,
+                  734
+                ],
+                [
+                  630,
+                  734
+                ],
+                [
+                  630,
+                  768
+                ],
+                [
+                  592,
+                  768
+                ]
+              ]
+            },
+            {
+              "text": "113,636",
+              "role": "value",
+              "quad": [
+                [
+                  628,
+                  732
+                ],
+                [
+                  744,
+                  732
+                ],
+                [
+                  744,
+                  768
+                ],
+                [
+                  628,
+                  768
+                ]
+              ]
+            }
+          ],
+          "value": "113636.00"
+        },
+        {
+          "id": "line-8",
+          "kind": "line_amount",
+          "source_category": "menu.price",
+          "row_id": null,
+          "group_id": 5,
+          "text": "Rp 86,363",
+          "bbox": [
+            610,
+            772,
+            746,
+            808
+          ],
+          "words": [
+            {
+              "text": "Rp",
+              "role": "value",
+              "quad": [
+                [
+                  610,
+                  772
+                ],
+                [
+                  648,
+                  772
+                ],
+                [
+                  648,
+                  808
+                ],
+                [
+                  610,
+                  808
+                ]
+              ]
+            },
+            {
+              "text": "86,363",
+              "role": "value",
+              "quad": [
+                [
+                  644,
+                  772
+                ],
+                [
+                  746,
+                  772
+                ],
+                [
+                  746,
+                  808
+                ],
+                [
+                  644,
+                  808
+                ]
+              ]
+            }
+          ],
+          "value": "86363.00"
+        },
+        {
+          "id": "line-11",
+          "kind": "line_amount",
+          "source_category": "menu.price",
+          "row_id": null,
+          "group_id": 6,
+          "text": "-Rp 34,363",
+          "bbox": [
+            598,
+            812,
+            750,
+            850
+          ],
+          "words": [
+            {
+              "text": "-Rp 34,363",
+              "role": "value",
+              "quad": [
+                [
+                  598,
+                  812
+                ],
+                [
+                  750,
+                  812
+                ],
+                [
+                  750,
+                  850
+                ],
+                [
+                  598,
+                  850
+                ]
+              ]
+            }
+          ],
+          "value": null
+        },
+        {
+          "id": "line-12",
+          "kind": "subtotal",
+          "source_category": "sub_total.subtotal_price",
+          "row_id": null,
+          "group_id": 7,
+          "text": "Net Total: Rp 194,726",
+          "bbox": [
+            388,
+            892,
+            756,
+            934
+          ],
+          "words": [
+            {
+              "text": "Net",
+              "role": "label",
+              "quad": [
+                [
+                  388,
+                  892
+                ],
+                [
+                  440,
+                  892
+                ],
+                [
+                  440,
+                  928
+                ],
+                [
+                  388,
+                  928
+                ]
+              ]
+            },
+            {
+              "text": "Total:",
+              "role": "label",
+              "quad": [
+                [
+                  452,
+                  892
+                ],
+                [
+                  552,
+                  892
+                ],
+                [
+                  552,
+                  928
+                ],
+                [
+                  452,
+                  928
+                ]
+              ]
+            },
+            {
+              "text": "Rp",
+              "role": "value",
+              "quad": [
+                [
+                  598,
+                  894
+                ],
+                [
+                  636,
+                  894
+                ],
+                [
+                  636,
+                  930
+                ],
+                [
+                  598,
+                  930
+                ]
+              ]
+            },
+            {
+              "text": "194,726",
+              "role": "value",
+              "quad": [
+                [
+                  634,
+                  892
+                ],
+                [
+                  756,
+                  895
+                ],
+                [
+                  755,
+                  934
+                ],
+                [
+                  633,
+                  931
+                ]
+              ]
+            }
+          ],
+          "value": "194726.00"
+        },
+        {
+          "id": "line-13",
+          "kind": "service",
+          "source_category": "sub_total.service_price",
+          "row_id": null,
+          "group_id": 7,
+          "text": "Srv Ch Rp 9,736",
+          "bbox": [
+            436,
+            934,
+            758,
+            976
+          ],
+          "words": [
+            {
+              "text": "Srv",
+              "role": "label",
+              "quad": [
+                [
+                  436,
+                  934
+                ],
+                [
+                  490,
+                  934
+                ],
+                [
+                  490,
+                  970
+                ],
+                [
+                  436,
+                  970
+                ]
+              ]
+            },
+            {
+              "text": "Ch",
+              "role": "label",
+              "quad": [
+                [
+                  500,
+                  934
+                ],
+                [
+                  540,
+                  934
+                ],
+                [
+                  540,
+                  970
+                ],
+                [
+                  500,
+                  970
+                ]
+              ]
+            },
+            {
+              "text": "Rp 9,736",
+              "role": "value",
+              "quad": [
+                [
+                  632,
+                  938
+                ],
+                [
+                  758,
+                  938
+                ],
+                [
+                  758,
+                  976
+                ],
+                [
+                  632,
+                  976
+                ]
+              ]
+            }
+          ],
+          "value": "9736.00"
+        },
+        {
+          "id": "line-14",
+          "kind": "tax",
+          "source_category": "sub_total.tax_price",
+          "row_id": null,
+          "group_id": 7,
+          "text": "TAX Rp 20,446",
+          "bbox": [
+            468,
+            976,
+            759,
+            1020
+          ],
+          "words": [
+            {
+              "text": "TAX",
+              "role": "label",
+              "quad": [
+                [
+                  468,
+                  976
+                ],
+                [
+                  524,
+                  976
+                ],
+                [
+                  524,
+                  1014
+                ],
+                [
+                  468,
+                  1014
+                ]
+              ]
+            },
+            {
+              "text": "Rp 20,446",
+              "role": "value",
+              "quad": [
+                [
+                  617,
+                  980
+                ],
+                [
+                  759,
+                  980
+                ],
+                [
+                  759,
+                  1020
+                ],
+                [
+                  617,
+                  1020
+                ]
+              ]
+            }
+          ],
+          "value": "20446.00"
+        },
+        {
+          "id": "line-15",
+          "kind": "printed_total",
+          "source_category": "total.total_price",
+          "row_id": null,
+          "group_id": 8,
+          "text": "TOTAL: Rp 224,908",
+          "bbox": [
+            213,
+            1063,
+            762,
+            1111
+          ],
+          "words": [
+            {
+              "text": "TOTAL:",
+              "role": "label",
+              "quad": [
+                [
+                  213,
+                  1071
+                ],
+                [
+                  411,
+                  1066
+                ],
+                [
+                  412,
+                  1105
+                ],
+                [
+                  214,
+                  1110
+                ]
+              ]
+            },
+            {
+              "text": "Rp 224,908",
+              "role": "value",
+              "quad": [
+                [
+                  452,
+                  1063
+                ],
+                [
+                  762,
+                  1068
+                ],
+                [
+                  761,
+                  1111
+                ],
+                [
+                  451,
+                  1105
+                ]
+              ]
+            }
+          ],
+          "value": "224908.00"
+        },
+        {
+          "id": "line-16",
+          "kind": "card_payment",
+          "source_category": "total.creditcardprice",
+          "row_id": null,
+          "group_id": 8,
+          "text": "Rp 224,908",
+          "bbox": [
+            603,
+            1157,
+            770,
+            1202
+          ],
+          "words": [
+            {
+              "text": "Rp 224,908",
+              "role": "value",
+              "quad": [
+                [
+                  604,
+                  1157
+                ],
+                [
+                  770,
+                  1160
+                ],
+                [
+                  769,
+                  1202
+                ],
+                [
+                  603,
+                  1199
+                ]
+              ]
+            }
+          ],
+          "value": "224908.00"
+        }
+      ],
+      "fields": {
+        "total_including_tax": {
+          "status": "ok",
+          "value": "224908.00"
+        }
+      },
+      "amount_reference": {
+        "id": "line-15",
+        "kind": "printed_total",
+        "source_category": "total.total_price",
+        "row_id": null,
+        "group_id": 8,
+        "text": "TOTAL: Rp 224,908",
+        "bbox": [
+          213,
+          1063,
+          762,
+          1111
+        ],
+        "words": [
+          {
+            "text": "TOTAL:",
+            "role": "label",
+            "quad": [
+              [
+                213,
+                1071
+              ],
+              [
+                411,
+                1066
+              ],
+              [
+                412,
+                1105
+              ],
+              [
+                214,
+                1110
+              ]
+            ]
+          },
+          {
+            "text": "Rp 224,908",
+            "role": "value",
+            "quad": [
+              [
+                452,
+                1063
+              ],
+              [
+                762,
+                1068
+              ],
+              [
+                761,
+                1111
+              ],
+              [
+                451,
+                1105
+              ]
+            ]
+          }
+        ],
+        "value": "224908.00"
+      },
+      "tax_basis": [
+        {
+          "id": "line-12",
+          "kind": "subtotal",
+          "source_category": "sub_total.subtotal_price",
+          "row_id": null,
+          "group_id": 7,
+          "text": "Net Total: Rp 194,726",
+          "bbox": [
+            388,
+            892,
+            756,
+            934
+          ],
+          "words": [
+            {
+              "text": "Net",
+              "role": "label",
+              "quad": [
+                [
+                  388,
+                  892
+                ],
+                [
+                  440,
+                  892
+                ],
+                [
+                  440,
+                  928
+                ],
+                [
+                  388,
+                  928
+                ]
+              ]
+            },
+            {
+              "text": "Total:",
+              "role": "label",
+              "quad": [
+                [
+                  452,
+                  892
+                ],
+                [
+                  552,
+                  892
+                ],
+                [
+                  552,
+                  928
+                ],
+                [
+                  452,
+                  928
+                ]
+              ]
+            },
+            {
+              "text": "Rp",
+              "role": "value",
+              "quad": [
+                [
+                  598,
+                  894
+                ],
+                [
+                  636,
+                  894
+                ],
+                [
+                  636,
+                  930
+                ],
+                [
+                  598,
+                  930
+                ]
+              ]
+            },
+            {
+              "text": "194,726",
+              "role": "value",
+              "quad": [
+                [
+                  634,
+                  892
+                ],
+                [
+                  756,
+                  895
+                ],
+                [
+                  755,
+                  934
+                ],
+                [
+                  633,
+                  931
+                ]
+              ]
+            }
+          ],
+          "value": "194726.00"
+        },
+        {
+          "id": "line-14",
+          "kind": "tax",
+          "source_category": "sub_total.tax_price",
+          "row_id": null,
+          "group_id": 7,
+          "text": "TAX Rp 20,446",
+          "bbox": [
+            468,
+            976,
+            759,
+            1020
+          ],
+          "words": [
+            {
+              "text": "TAX",
+              "role": "label",
+              "quad": [
+                [
+                  468,
+                  976
+                ],
+                [
+                  524,
+                  976
+                ],
+                [
+                  524,
+                  1014
+                ],
+                [
+                  468,
+                  1014
+                ]
+              ]
+            },
+            {
+              "text": "Rp 20,446",
+              "role": "value",
+              "quad": [
+                [
+                  617,
+                  980
+                ],
+                [
+                  759,
+                  980
+                ],
+                [
+                  759,
+                  1020
+                ],
+                [
+                  617,
+                  1020
+                ]
+              ]
+            }
+          ],
+          "value": "20446.00"
+        },
+        {
+          "id": "line-13",
+          "kind": "service",
+          "source_category": "sub_total.service_price",
+          "row_id": null,
+          "group_id": 7,
+          "text": "Srv Ch Rp 9,736",
+          "bbox": [
+            436,
+            934,
+            758,
+            976
+          ],
+          "words": [
+            {
+              "text": "Srv",
+              "role": "label",
+              "quad": [
+                [
+                  436,
+                  934
+                ],
+                [
+                  490,
+                  934
+                ],
+                [
+                  490,
+                  970
+                ],
+                [
+                  436,
+                  970
+                ]
+              ]
+            },
+            {
+              "text": "Ch",
+              "role": "label",
+              "quad": [
+                [
+                  500,
+                  934
+                ],
+                [
+                  540,
+                  934
+                ],
+                [
+                  540,
+                  970
+                ],
+                [
+                  500,
+                  970
+                ]
+              ]
+            },
+            {
+              "text": "Rp 9,736",
+              "role": "value",
+              "quad": [
+                [
+                  632,
+                  938
+                ],
+                [
+                  758,
+                  938
+                ],
+                [
+                  758,
+                  976
+                ],
+                [
+                  632,
+                  976
+                ]
+              ]
+            }
+          ],
+          "value": "9736.00"
+        }
+      ],
+      "split": "frozen",
+      "image": ".service-data/real-receipts/cord-v2/images/validation/cord-v2-validation-021.png",
+      "dhash": 8893328639115218333,
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "224908.00",
+          "evidence": [
+            {
+              "text": "TOTAL: Rp 224,908",
+              "bbox": [
+                213,
+                1063,
+                762,
+                1111
+              ]
+            }
+          ]
+        },
+        {
+          "question": "商家的地址是什么？",
+          "status": "unsupported",
+          "answer": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "cord-v2-validation-022",
+      "image_ref": ".service-data/real-receipts/cord-v2/images/validation/cord-v2-validation-022.png",
+      "size": [
+        576,
+        864
+      ],
+      "sha256": "d27f10eeadc2f3a4f1b7e277f07fd2a2c4c06ed24378b5ec949786ec39949c7b",
+      "pixel_sha256": "1634efd3f7931c5b32c7ab5b93c1a157e7161b6d944ed6fb5408e8f550544de6",
+      "dhash64": "0341414505454161",
+      "source_row": 22,
+      "original_group": "cord-v2-validation-022",
+      "template_group": "validation:wide-faded-pb1-card",
+      "variant": "original",
+      "difficulty": "reviewed",
+      "tags": [
+        "real",
+        "tax_basis_verified"
+      ],
+      "amount_candidates": [
+        {
+          "id": "line-2",
+          "kind": "line_amount",
+          "source_category": "menu.price",
+          "row_id": null,
+          "group_id": 3,
+          "text": "280,000",
+          "bbox": [
+            406,
+            442,
+            488,
+            468
+          ],
+          "words": [
+            {
+              "text": "280,000",
+              "role": "value",
+              "quad": [
+                [
+                  406,
+                  442
+                ],
+                [
+                  488,
+                  442
+                ],
+                [
+                  488,
+                  468
+                ],
+                [
+                  406,
+                  468
+                ]
+              ]
+            }
+          ],
+          "value": "280000.00"
+        },
+        {
+          "id": "line-7",
+          "kind": "subtotal",
+          "source_category": "sub_total.subtotal_price",
+          "row_id": null,
+          "group_id": 4,
+          "text": "SUBTOTAL 280,000",
+          "bbox": [
+            104,
+            524,
+            492,
+            552
+          ],
+          "words": [
+            {
+              "text": "SUBTOTAL",
+              "role": "label",
+              "quad": [
+                [
+                  104,
+                  524
+                ],
+                [
+                  196,
+                  524
+                ],
+                [
+                  196,
+                  548
+                ],
+                [
+                  104,
+                  548
+                ]
+              ]
+            },
+            {
+              "text": "280,000",
+              "role": "value",
+              "quad": [
+                [
+                  410,
+                  528
+                ],
+                [
+                  492,
+                  528
+                ],
+                [
+                  492,
+                  552
+                ],
+                [
+                  410,
+                  552
+                ]
+              ]
+            }
+          ],
+          "value": "280000.00"
+        },
+        {
+          "id": "line-8",
+          "kind": "tax",
+          "source_category": "sub_total.tax_price",
+          "row_id": null,
+          "group_id": 4,
+          "text": "PB1 28,000",
+          "bbox": [
+            102,
+            548,
+            490,
+            576
+          ],
+          "words": [
+            {
+              "text": "PB1",
+              "role": "label",
+              "quad": [
+                [
+                  102,
+                  548
+                ],
+                [
+                  140,
+                  548
+                ],
+                [
+                  140,
+                  570
+                ],
+                [
+                  102,
+                  570
+                ]
+              ]
+            },
+            {
+              "text": "28,000",
+              "role": "value",
+              "quad": [
+                [
+                  418,
+                  550
+                ],
+                [
+                  490,
+                  550
+                ],
+                [
+                  490,
+                  576
+                ],
+                [
+                  418,
+                  576
+                ]
+              ]
+            }
+          ],
+          "value": "28000.00"
+        },
+        {
+          "id": "line-9",
+          "kind": "printed_total",
+          "source_category": "total.total_price",
+          "row_id": null,
+          "group_id": 5,
+          "text": "TOTAL 308,000",
+          "bbox": [
+            104,
+            590,
+            490,
+            620
+          ],
+          "words": [
+            {
+              "text": "TOTAL",
+              "role": "label",
+              "quad": [
+                [
+                  104,
+                  590
+                ],
+                [
+                  212,
+                  590
+                ],
+                [
+                  212,
+                  614
+                ],
+                [
+                  104,
+                  614
+                ]
+              ]
+            },
+            {
+              "text": "308,000",
+              "role": "value",
+              "quad": [
+                [
+                  334,
+                  592
+                ],
+                [
+                  490,
+                  592
+                ],
+                [
+                  490,
+                  620
+                ],
+                [
+                  334,
+                  620
+                ]
+              ]
+            }
+          ],
+          "value": "308000.00"
+        },
+        {
+          "id": "line-10",
+          "kind": "card_payment",
+          "source_category": "total.creditcardprice",
+          "row_id": null,
+          "group_id": 5,
+          "text": "308,000",
+          "bbox": [
+            411,
+            635,
+            494,
+            665
+          ],
+          "words": [
+            {
+              "text": "308,000",
+              "role": "value",
+              "quad": [
+                [
+                  412,
+                  635
+                ],
+                [
+                  494,
+                  638
+                ],
+                [
+                  493,
+                  665
+                ],
+                [
+                  411,
+                  663
+                ]
+              ]
+            }
+          ],
+          "value": "308000.00"
+        }
+      ],
+      "fields": {
+        "total_including_tax": {
+          "status": "ok",
+          "value": "308000.00"
+        }
+      },
+      "amount_reference": {
+        "id": "line-9",
+        "kind": "printed_total",
+        "source_category": "total.total_price",
+        "row_id": null,
+        "group_id": 5,
+        "text": "TOTAL 308,000",
+        "bbox": [
+          104,
+          590,
+          490,
+          620
+        ],
+        "words": [
+          {
+            "text": "TOTAL",
+            "role": "label",
+            "quad": [
+              [
+                104,
+                590
+              ],
+              [
+                212,
+                590
+              ],
+              [
+                212,
+                614
+              ],
+              [
+                104,
+                614
+              ]
+            ]
+          },
+          {
+            "text": "308,000",
+            "role": "value",
+            "quad": [
+              [
+                334,
+                592
+              ],
+              [
+                490,
+                592
+              ],
+              [
+                490,
+                620
+              ],
+              [
+                334,
+                620
+              ]
+            ]
+          }
+        ],
+        "value": "308000.00"
+      },
+      "tax_basis": [
+        {
+          "id": "line-7",
+          "kind": "subtotal",
+          "source_category": "sub_total.subtotal_price",
+          "row_id": null,
+          "group_id": 4,
+          "text": "SUBTOTAL 280,000",
+          "bbox": [
+            104,
+            524,
+            492,
+            552
+          ],
+          "words": [
+            {
+              "text": "SUBTOTAL",
+              "role": "label",
+              "quad": [
+                [
+                  104,
+                  524
+                ],
+                [
+                  196,
+                  524
+                ],
+                [
+                  196,
+                  548
+                ],
+                [
+                  104,
+                  548
+                ]
+              ]
+            },
+            {
+              "text": "280,000",
+              "role": "value",
+              "quad": [
+                [
+                  410,
+                  528
+                ],
+                [
+                  492,
+                  528
+                ],
+                [
+                  492,
+                  552
+                ],
+                [
+                  410,
+                  552
+                ]
+              ]
+            }
+          ],
+          "value": "280000.00"
+        },
+        {
+          "id": "line-8",
+          "kind": "tax",
+          "source_category": "sub_total.tax_price",
+          "row_id": null,
+          "group_id": 4,
+          "text": "PB1 28,000",
+          "bbox": [
+            102,
+            548,
+            490,
+            576
+          ],
+          "words": [
+            {
+              "text": "PB1",
+              "role": "label",
+              "quad": [
+                [
+                  102,
+                  548
+                ],
+                [
+                  140,
+                  548
+                ],
+                [
+                  140,
+                  570
+                ],
+                [
+                  102,
+                  570
+                ]
+              ]
+            },
+            {
+              "text": "28,000",
+              "role": "value",
+              "quad": [
+                [
+                  418,
+                  550
+                ],
+                [
+                  490,
+                  550
+                ],
+                [
+                  490,
+                  576
+                ],
+                [
+                  418,
+                  576
+                ]
+              ]
+            }
+          ],
+          "value": "28000.00"
+        }
+      ],
+      "split": "frozen",
+      "image": ".service-data/real-receipts/cord-v2/images/validation/cord-v2-validation-022.png",
+      "dhash": 234540420296950113,
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "308000.00",
+          "evidence": [
+            {
+              "text": "TOTAL 308,000",
+              "bbox": [
+                104,
+                590,
+                490,
+                620
+              ]
+            }
+          ]
+        },
+        {
+          "question": "商家的地址是什么？",
+          "status": "unsupported",
+          "answer": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "cord-v2-validation-023",
+      "image_ref": ".service-data/real-receipts/cord-v2/images/validation/cord-v2-validation-023.png",
+      "size": [
+        576,
+        864
+      ],
+      "sha256": "e36fc1ae44633f01ddaa6632074333c8dfeb2e1463ceebd91c0ecb9ee7247385",
+      "pixel_sha256": "25f275d8182a01bbaa3ff27a8a6525ec6052add4a6d613594ae3e4f072c97c5e",
+      "dhash64": "ff7f735b7f6e5ffd",
+      "source_row": 23,
+      "original_group": "cord-v2-validation-023",
+      "template_group": "validation:pajak-star-border-narrow",
+      "variant": "original",
+      "difficulty": "reviewed",
+      "tags": [
+        "real",
+        "tax_basis_verified"
+      ],
+      "amount_candidates": [
+        {
+          "id": "line-2",
+          "kind": "line_amount",
+          "source_category": "menu.price",
+          "row_id": null,
+          "group_id": 3,
+          "text": "18,182",
+          "bbox": [
+            374,
+            342,
+            438,
+            370
+          ],
+          "words": [
+            {
+              "text": "18,182",
+              "role": "value",
+              "quad": [
+                [
+                  374,
+                  342
+                ],
+                [
+                  438,
+                  342
+                ],
+                [
+                  438,
+                  370
+                ],
+                [
+                  374,
+                  370
+                ]
+              ]
+            }
+          ],
+          "value": "18182.00"
+        },
+        {
+          "id": "line-3",
+          "kind": "subtotal",
+          "source_category": "sub_total.subtotal_price",
+          "row_id": null,
+          "group_id": 4,
+          "text": "Subtotal 18,182",
+          "bbox": [
+            84,
+            371,
+            437,
+            423
+          ],
+          "words": [
+            {
+              "text": "Subtotal",
+              "role": "label",
+              "quad": [
+                [
+                  86,
+                  371
+                ],
+                [
+                  169,
+                  376
+                ],
+                [
+                  167,
+                  402
+                ],
+                [
+                  84,
+                  397
+                ]
+              ]
+            },
+            {
+              "text": "18,182",
+              "role": "value",
+              "quad": [
+                [
+                  370,
+                  391
+                ],
+                [
+                  437,
+                  395
+                ],
+                [
+                  435,
+                  423
+                ],
+                [
+                  368,
+                  419
+                ]
+              ]
+            }
+          ],
+          "value": "18182.00"
+        },
+        {
+          "id": "line-4",
+          "kind": "tax",
+          "source_category": "sub_total.tax_price",
+          "row_id": null,
+          "group_id": 4,
+          "text": "PAJAK 10% 1,818",
+          "bbox": [
+            82,
+            395,
+            435,
+            449
+          ],
+          "words": [
+            {
+              "text": "PAJAK",
+              "role": "label",
+              "quad": [
+                [
+                  84,
+                  395
+                ],
+                [
+                  139,
+                  399
+                ],
+                [
+                  137,
+                  425
+                ],
+                [
+                  82,
+                  421
+                ]
+              ]
+            },
+            {
+              "text": "10%",
+              "role": "label",
+              "quad": [
+                [
+                  142,
+                  402
+                ],
+                [
+                  176,
+                  402
+                ],
+                [
+                  176,
+                  426
+                ],
+                [
+                  142,
+                  426
+                ]
+              ]
+            },
+            {
+              "text": "1,818",
+              "role": "value",
+              "quad": [
+                [
+                  378,
+                  418
+                ],
+                [
+                  435,
+                  422
+                ],
+                [
+                  433,
+                  449
+                ],
+                [
+                  376,
+                  445
+                ]
+              ]
+            }
+          ],
+          "value": "1818.00"
+        },
+        {
+          "id": "line-5",
+          "kind": "printed_total",
+          "source_category": "total.total_price",
+          "row_id": null,
+          "group_id": 5,
+          "text": "Total 20.000",
+          "bbox": [
+            82,
+            421,
+            433,
+            474
+          ],
+          "words": [
+            {
+              "text": "Total",
+              "role": "label",
+              "quad": [
+                [
+                  84,
+                  421
+                ],
+                [
+                  137,
+                  424
+                ],
+                [
+                  135,
+                  450
+                ],
+                [
+                  82,
+                  447
+                ]
+              ]
+            },
+            {
+              "text": "20.000",
+              "role": "value",
+              "quad": [
+                [
+                  366,
+                  443
+                ],
+                [
+                  433,
+                  447
+                ],
+                [
+                  431,
+                  474
+                ],
+                [
+                  364,
+                  470
+                ]
+              ]
+            }
+          ],
+          "value": "20000.00"
+        },
+        {
+          "id": "line-7",
+          "kind": "cash",
+          "source_category": "total.cashprice",
+          "row_id": null,
+          "group_id": 5,
+          "text": "CASH 20.000",
+          "bbox": [
+            82,
+            472,
+            426,
+            516
+          ],
+          "words": [
+            {
+              "text": "CASH",
+              "role": "label",
+              "quad": [
+                [
+                  82,
+                  472
+                ],
+                [
+                  126,
+                  472
+                ],
+                [
+                  126,
+                  496
+                ],
+                [
+                  82,
+                  496
+                ]
+              ]
+            },
+            {
+              "text": "20.000",
+              "role": "value",
+              "quad": [
+                [
+                  362,
+                  492
+                ],
+                [
+                  426,
+                  492
+                ],
+                [
+                  426,
+                  516
+                ],
+                [
+                  362,
+                  516
+                ]
+              ]
+            }
+          ],
+          "value": "20000.00"
+        }
+      ],
+      "fields": {
+        "total_including_tax": {
+          "status": "ok",
+          "value": "20000.00"
+        }
+      },
+      "amount_reference": {
+        "id": "line-5",
+        "kind": "printed_total",
+        "source_category": "total.total_price",
+        "row_id": null,
+        "group_id": 5,
+        "text": "Total 20.000",
+        "bbox": [
+          82,
+          421,
+          433,
+          474
+        ],
+        "words": [
+          {
+            "text": "Total",
+            "role": "label",
+            "quad": [
+              [
+                84,
+                421
+              ],
+              [
+                137,
+                424
+              ],
+              [
+                135,
+                450
+              ],
+              [
+                82,
+                447
+              ]
+            ]
+          },
+          {
+            "text": "20.000",
+            "role": "value",
+            "quad": [
+              [
+                366,
+                443
+              ],
+              [
+                433,
+                447
+              ],
+              [
+                431,
+                474
+              ],
+              [
+                364,
+                470
+              ]
+            ]
+          }
+        ],
+        "value": "20000.00"
+      },
+      "tax_basis": [
+        {
+          "id": "line-3",
+          "kind": "subtotal",
+          "source_category": "sub_total.subtotal_price",
+          "row_id": null,
+          "group_id": 4,
+          "text": "Subtotal 18,182",
+          "bbox": [
+            84,
+            371,
+            437,
+            423
+          ],
+          "words": [
+            {
+              "text": "Subtotal",
+              "role": "label",
+              "quad": [
+                [
+                  86,
+                  371
+                ],
+                [
+                  169,
+                  376
+                ],
+                [
+                  167,
+                  402
+                ],
+                [
+                  84,
+                  397
+                ]
+              ]
+            },
+            {
+              "text": "18,182",
+              "role": "value",
+              "quad": [
+                [
+                  370,
+                  391
+                ],
+                [
+                  437,
+                  395
+                ],
+                [
+                  435,
+                  423
+                ],
+                [
+                  368,
+                  419
+                ]
+              ]
+            }
+          ],
+          "value": "18182.00"
+        },
+        {
+          "id": "line-4",
+          "kind": "tax",
+          "source_category": "sub_total.tax_price",
+          "row_id": null,
+          "group_id": 4,
+          "text": "PAJAK 10% 1,818",
+          "bbox": [
+            82,
+            395,
+            435,
+            449
+          ],
+          "words": [
+            {
+              "text": "PAJAK",
+              "role": "label",
+              "quad": [
+                [
+                  84,
+                  395
+                ],
+                [
+                  139,
+                  399
+                ],
+                [
+                  137,
+                  425
+                ],
+                [
+                  82,
+                  421
+                ]
+              ]
+            },
+            {
+              "text": "10%",
+              "role": "label",
+              "quad": [
+                [
+                  142,
+                  402
+                ],
+                [
+                  176,
+                  402
+                ],
+                [
+                  176,
+                  426
+                ],
+                [
+                  142,
+                  426
+                ]
+              ]
+            },
+            {
+              "text": "1,818",
+              "role": "value",
+              "quad": [
+                [
+                  378,
+                  418
+                ],
+                [
+                  435,
+                  422
+                ],
+                [
+                  433,
+                  449
+                ],
+                [
+                  376,
+                  445
+                ]
+              ]
+            }
+          ],
+          "value": "1818.00"
+        }
+      ],
+      "split": "frozen",
+      "image": ".service-data/real-receipts/cord-v2/images/validation/cord-v2-validation-023.png",
+      "dhash": 18410560638531035133,
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "20000.00",
+          "evidence": [
+            {
+              "text": "Total 20.000",
+              "bbox": [
+                82,
+                421,
+                433,
+                474
+              ]
+            }
+          ]
+        },
+        {
+          "question": "商家的地址是什么？",
+          "status": "unsupported",
+          "answer": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "cord-v2-validation-061",
+      "image_ref": ".service-data/real-receipts/cord-v2/images/validation/cord-v2-validation-061.png",
+      "size": [
+        1356,
+        2315
+      ],
+      "sha256": "aa2de89a0a51024f43ed5a0579453354447fba47b7714f4a19605fd96a0a67c4",
+      "pixel_sha256": "8ae02af0eeb956c9ea4d26301b92ed90aeaeae32bcef926855373f618abda5b7",
+      "dhash64": "98ccc8c8c2c2c6d4",
+      "source_row": 61,
+      "original_group": "cord-v2-validation-061",
+      "template_group": "validation:compact-total-bayar",
+      "variant": "original",
+      "difficulty": "reviewed",
+      "tags": [
+        "real",
+        "tax_basis_verified"
+      ],
+      "amount_candidates": [
+        {
+          "id": "line-2",
+          "kind": "unit_price",
+          "source_category": "menu.unitprice",
+          "row_id": null,
+          "group_id": 3,
+          "text": "4,500",
+          "bbox": [
+            328,
+            1162,
+            488,
+            1231
+          ],
+          "words": [
+            {
+              "text": "4,500",
+              "role": "value",
+              "quad": [
+                [
+                  328,
+                  1162
+                ],
+                [
+                  488,
+                  1162
+                ],
+                [
+                  488,
+                  1231
+                ],
+                [
+                  328,
+                  1231
+                ]
+              ]
+            }
+          ],
+          "value": "4500.00"
+        },
+        {
+          "id": "line-3",
+          "kind": "line_amount",
+          "source_category": "menu.price",
+          "row_id": null,
+          "group_id": 3,
+          "text": "4,500",
+          "bbox": [
+            1007,
+            1154,
+            1178,
+            1226
+          ],
+          "words": [
+            {
+              "text": "4,500",
+              "role": "value",
+              "quad": [
+                [
+                  1007,
+                  1158
+                ],
+                [
+                  1177,
+                  1154
+                ],
+                [
+                  1178,
+                  1222
+                ],
+                [
+                  1011,
+                  1226
+                ]
+              ]
+            }
+          ],
+          "value": "4500.00"
+        },
+        {
+          "id": "line-6",
+          "kind": "unit_price",
+          "source_category": "menu.unitprice",
+          "row_id": null,
+          "group_id": 4,
+          "text": "3,000",
+          "bbox": [
+            314,
+            1299,
+            490,
+            1372
+          ],
+          "words": [
+            {
+              "text": "3,000",
+              "role": "value",
+              "quad": [
+                [
+                  317,
+                  1299
+                ],
+                [
+                  490,
+                  1299
+                ],
+                [
+                  489,
+                  1366
+                ],
+                [
+                  314,
+                  1372
+                ]
+              ]
+            }
+          ],
+          "value": "3000.00"
+        },
+        {
+          "id": "line-7",
+          "kind": "line_amount",
+          "source_category": "menu.price",
+          "row_id": null,
+          "group_id": 4,
+          "text": "3,000",
+          "bbox": [
+            1024,
+            1296,
+            1197,
+            1368
+          ],
+          "words": [
+            {
+              "text": "3,000",
+              "role": "value",
+              "quad": [
+                [
+                  1024,
+                  1296
+                ],
+                [
+                  1197,
+                  1296
+                ],
+                [
+                  1197,
+                  1368
+                ],
+                [
+                  1024,
+                  1368
+                ]
+              ]
+            }
+          ],
+          "value": "3000.00"
+        },
+        {
+          "id": "line-8",
+          "kind": "subtotal",
+          "source_category": "sub_total.subtotal_price",
+          "row_id": null,
+          "group_id": 5,
+          "text": "Sub Total 7,500",
+          "bbox": [
+            171,
+            1442,
+            1226,
+            1522
+          ],
+          "words": [
+            {
+              "text": "Sub",
+              "role": "label",
+              "quad": [
+                [
+                  175,
+                  1442
+                ],
+                [
+                  285,
+                  1443
+                ],
+                [
+                  282,
+                  1517
+                ],
+                [
+                  171,
+                  1518
+                ]
+              ]
+            },
+            {
+              "text": "Total",
+              "role": "label",
+              "quad": [
+                [
+                  313,
+                  1442
+                ],
+                [
+                  486,
+                  1443
+                ],
+                [
+                  486,
+                  1518
+                ],
+                [
+                  312,
+                  1516
+                ]
+              ]
+            },
+            {
+              "text": "7,500",
+              "role": "value",
+              "quad": [
+                [
+                  1040,
+                  1448
+                ],
+                [
+                  1224,
+                  1449
+                ],
+                [
+                  1226,
+                  1519
+                ],
+                [
+                  1040,
+                  1522
+                ]
+              ]
+            }
+          ],
+          "value": "7500.00"
+        },
+        {
+          "id": "line-9",
+          "kind": "tax",
+          "source_category": "sub_total.tax_price",
+          "row_id": null,
+          "group_id": 5,
+          "text": "Pajak Resto (10%) 750",
+          "bbox": [
+            168,
+            1522,
+            1233,
+            1600
+          ],
+          "words": [
+            {
+              "text": "Pajak",
+              "role": "label",
+              "quad": [
+                [
+                  168,
+                  1522
+                ],
+                [
+                  348,
+                  1522
+                ],
+                [
+                  348,
+                  1598
+                ],
+                [
+                  168,
+                  1598
+                ]
+              ]
+            },
+            {
+              "text": "Resto",
+              "role": "label",
+              "quad": [
+                [
+                  382,
+                  1523
+                ],
+                [
+                  560,
+                  1523
+                ],
+                [
+                  560,
+                  1595
+                ],
+                [
+                  382,
+                  1595
+                ]
+              ]
+            },
+            {
+              "text": "(10%)",
+              "role": "label",
+              "quad": [
+                [
+                  600,
+                  1525
+                ],
+                [
+                  768,
+                  1525
+                ],
+                [
+                  768,
+                  1600
+                ],
+                [
+                  600,
+                  1600
+                ]
+              ]
+            },
+            {
+              "text": "750",
+              "role": "value",
+              "quad": [
+                [
+                  1117,
+                  1524
+                ],
+                [
+                  1233,
+                  1527
+                ],
+                [
+                  1232,
+                  1600
+                ],
+                [
+                  1114,
+                  1598
+                ]
+              ]
+            }
+          ],
+          "value": "750.00"
+        },
+        {
+          "id": "line-10",
+          "kind": "printed_total",
+          "source_category": "total.total_price",
+          "row_id": null,
+          "group_id": 6,
+          "text": "Total Bayar 8,250",
+          "bbox": [
+            163,
+            1597,
+            1238,
+            1690
+          ],
+          "words": [
+            {
+              "text": "Total",
+              "role": "label",
+              "quad": [
+                [
+                  165,
+                  1597
+                ],
+                [
+                  345,
+                  1600
+                ],
+                [
+                  342,
+                  1679
+                ],
+                [
+                  163,
+                  1679
+                ]
+              ]
+            },
+            {
+              "text": "Bayar",
+              "role": "label",
+              "quad": [
+                [
+                  375,
+                  1603
+                ],
+                [
+                  563,
+                  1600
+                ],
+                [
+                  560,
+                  1690
+                ],
+                [
+                  372,
+                  1688
+                ]
+              ]
+            },
+            {
+              "text": "8,250",
+              "role": "value",
+              "quad": [
+                [
+                  1052,
+                  1607
+                ],
+                [
+                  1236,
+                  1602
+                ],
+                [
+                  1238,
+                  1685
+                ],
+                [
+                  1047,
+                  1688
+                ]
+              ]
+            }
+          ],
+          "value": "8250.00"
+        },
+        {
+          "id": "line-11",
+          "kind": "cash",
+          "source_category": "total.cashprice",
+          "row_id": null,
+          "group_id": 6,
+          "text": "Uang Bayar 10,000",
+          "bbox": [
+            157,
+            1682,
+            1250,
+            1777
+          ],
+          "words": [
+            {
+              "text": "Uang",
+              "role": "label",
+              "quad": [
+                [
+                  159,
+                  1683
+                ],
+                [
+                  313,
+                  1687
+                ],
+                [
+                  312,
+                  1771
+                ],
+                [
+                  157,
+                  1766
+                ]
+              ]
+            },
+            {
+              "text": "Bayar",
+              "role": "label",
+              "quad": [
+                [
+                  339,
+                  1682
+                ],
+                [
+                  527,
+                  1687
+                ],
+                [
+                  523,
+                  1775
+                ],
+                [
+                  335,
+                  1770
+                ]
+              ]
+            },
+            {
+              "text": "10,000",
+              "role": "value",
+              "quad": [
+                [
+                  1031,
+                  1687
+                ],
+                [
+                  1250,
+                  1687
+                ],
+                [
+                  1250,
+                  1776
+                ],
+                [
+                  1031,
+                  1777
+                ]
+              ]
+            }
+          ],
+          "value": "10000.00"
+        },
+        {
+          "id": "line-12",
+          "kind": "change",
+          "source_category": "total.changeprice",
+          "row_id": null,
+          "group_id": 6,
+          "text": "Total Kembalian 1,800",
+          "bbox": [
+            152,
+            1935,
+            1240,
+            2033
+          ],
+          "words": [
+            {
+              "text": "Total",
+              "role": "label",
+              "quad": [
+                [
+                  153,
+                  1942
+                ],
+                [
+                  338,
+                  1941
+                ],
+                [
+                  339,
+                  2030
+                ],
+                [
+                  152,
+                  2028
+                ]
+              ]
+            },
+            {
+              "text": "Kembalian",
+              "role": "label",
+              "quad": [
+                [
+                  372,
+                  1946
+                ],
+                [
+                  716,
+                  1949
+                ],
+                [
+                  717,
+                  2033
+                ],
+                [
+                  371,
+                  2031
+                ]
+              ]
+            },
+            {
+              "text": "1,800",
+              "role": "value",
+              "quad": [
+                [
+                  1067,
+                  1935
+                ],
+                [
+                  1240,
+                  1936
+                ],
+                [
+                  1239,
+                  2019
+                ],
+                [
+                  1067,
+                  2016
+                ]
+              ]
+            }
+          ],
+          "value": "1800.00"
+        },
+        {
+          "id": "line-13",
+          "kind": "other_total_section",
+          "source_category": "total.total_etc",
+          "row_id": null,
+          "group_id": 6,
+          "text": "Free Kembalian 50",
+          "bbox": [
+            151,
+            1854,
+            1247,
+            1947
+          ],
+          "words": [
+            {
+              "text": "Free",
+              "role": "label",
+              "quad": [
+                [
+                  158,
+                  1854
+                ],
+                [
+                  309,
+                  1859
+                ],
+                [
+                  314,
+                  1942
+                ],
+                [
+                  151,
+                  1938
+                ]
+              ]
+            },
+            {
+              "text": "Kembalian",
+              "role": "label",
+              "quad": [
+                [
+                  334,
+                  1854
+                ],
+                [
+                  675,
+                  1854
+                ],
+                [
+                  684,
+                  1947
+                ],
+                [
+                  334,
+                  1945
+                ]
+              ]
+            },
+            {
+              "text": "50",
+              "role": "value",
+              "quad": [
+                [
+                  1171,
+                  1857
+                ],
+                [
+                  1247,
+                  1859
+                ],
+                [
+                  1247,
+                  1933
+                ],
+                [
+                  1165,
+                  1931
+                ]
+              ]
+            }
+          ],
+          "value": "50.00"
+        }
+      ],
+      "fields": {
+        "total_including_tax": {
+          "status": "ok",
+          "value": "8250.00"
+        }
+      },
+      "amount_reference": {
+        "id": "line-10",
+        "kind": "printed_total",
+        "source_category": "total.total_price",
+        "row_id": null,
+        "group_id": 6,
+        "text": "Total Bayar 8,250",
+        "bbox": [
+          163,
+          1597,
+          1238,
+          1690
+        ],
+        "words": [
+          {
+            "text": "Total",
+            "role": "label",
+            "quad": [
+              [
+                165,
+                1597
+              ],
+              [
+                345,
+                1600
+              ],
+              [
+                342,
+                1679
+              ],
+              [
+                163,
+                1679
+              ]
+            ]
+          },
+          {
+            "text": "Bayar",
+            "role": "label",
+            "quad": [
+              [
+                375,
+                1603
+              ],
+              [
+                563,
+                1600
+              ],
+              [
+                560,
+                1690
+              ],
+              [
+                372,
+                1688
+              ]
+            ]
+          },
+          {
+            "text": "8,250",
+            "role": "value",
+            "quad": [
+              [
+                1052,
+                1607
+              ],
+              [
+                1236,
+                1602
+              ],
+              [
+                1238,
+                1685
+              ],
+              [
+                1047,
+                1688
+              ]
+            ]
+          }
+        ],
+        "value": "8250.00"
+      },
+      "tax_basis": [
+        {
+          "id": "line-8",
+          "kind": "subtotal",
+          "source_category": "sub_total.subtotal_price",
+          "row_id": null,
+          "group_id": 5,
+          "text": "Sub Total 7,500",
+          "bbox": [
+            171,
+            1442,
+            1226,
+            1522
+          ],
+          "words": [
+            {
+              "text": "Sub",
+              "role": "label",
+              "quad": [
+                [
+                  175,
+                  1442
+                ],
+                [
+                  285,
+                  1443
+                ],
+                [
+                  282,
+                  1517
+                ],
+                [
+                  171,
+                  1518
+                ]
+              ]
+            },
+            {
+              "text": "Total",
+              "role": "label",
+              "quad": [
+                [
+                  313,
+                  1442
+                ],
+                [
+                  486,
+                  1443
+                ],
+                [
+                  486,
+                  1518
+                ],
+                [
+                  312,
+                  1516
+                ]
+              ]
+            },
+            {
+              "text": "7,500",
+              "role": "value",
+              "quad": [
+                [
+                  1040,
+                  1448
+                ],
+                [
+                  1224,
+                  1449
+                ],
+                [
+                  1226,
+                  1519
+                ],
+                [
+                  1040,
+                  1522
+                ]
+              ]
+            }
+          ],
+          "value": "7500.00"
+        },
+        {
+          "id": "line-9",
+          "kind": "tax",
+          "source_category": "sub_total.tax_price",
+          "row_id": null,
+          "group_id": 5,
+          "text": "Pajak Resto (10%) 750",
+          "bbox": [
+            168,
+            1522,
+            1233,
+            1600
+          ],
+          "words": [
+            {
+              "text": "Pajak",
+              "role": "label",
+              "quad": [
+                [
+                  168,
+                  1522
+                ],
+                [
+                  348,
+                  1522
+                ],
+                [
+                  348,
+                  1598
+                ],
+                [
+                  168,
+                  1598
+                ]
+              ]
+            },
+            {
+              "text": "Resto",
+              "role": "label",
+              "quad": [
+                [
+                  382,
+                  1523
+                ],
+                [
+                  560,
+                  1523
+                ],
+                [
+                  560,
+                  1595
+                ],
+                [
+                  382,
+                  1595
+                ]
+              ]
+            },
+            {
+              "text": "(10%)",
+              "role": "label",
+              "quad": [
+                [
+                  600,
+                  1525
+                ],
+                [
+                  768,
+                  1525
+                ],
+                [
+                  768,
+                  1600
+                ],
+                [
+                  600,
+                  1600
+                ]
+              ]
+            },
+            {
+              "text": "750",
+              "role": "value",
+              "quad": [
+                [
+                  1117,
+                  1524
+                ],
+                [
+                  1233,
+                  1527
+                ],
+                [
+                  1232,
+                  1600
+                ],
+                [
+                  1114,
+                  1598
+                ]
+              ]
+            }
+          ],
+          "value": "750.00"
+        }
+      ],
+      "split": "frozen",
+      "image": ".service-data/real-receipts/cord-v2/images/validation/cord-v2-validation-061.png",
+      "dhash": 11010395953600579284,
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "8250.00",
+          "evidence": [
+            {
+              "text": "Total Bayar 8,250",
+              "bbox": [
+                163,
+                1597,
+                1238,
+                1690
+              ]
+            }
+          ]
+        },
+        {
+          "question": "商家的地址是什么？",
+          "status": "unsupported",
+          "answer": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "cord-v2-validation-062",
+      "image_ref": ".service-data/real-receipts/cord-v2/images/validation/cord-v2-validation-062.png",
+      "size": [
+        1108,
+        1478
+      ],
+      "sha256": "225878d8720ee666d97c9cefd624d98fcd7647b8fb9aa79aafe0c06c0754110a",
+      "pixel_sha256": "c9db6378482e1de8137a6f74d2c01edf128612b6f26b1a5789c6d9c4f465e4f6",
+      "dhash64": "4232674b1f66560f",
+      "source_row": 62,
+      "original_group": "cord-v2-validation-062",
+      "template_group": "validation:folded-pb1-bold-total",
+      "variant": "original",
+      "difficulty": "reviewed",
+      "tags": [
+        "real",
+        "tax_basis_verified"
+      ],
+      "amount_candidates": [
+        {
+          "id": "line-2",
+          "kind": "line_amount",
+          "source_category": "menu.price",
+          "row_id": null,
+          "group_id": 15,
+          "text": "10,909",
+          "bbox": [
+            685,
+            653,
+            796,
+            696
+          ],
+          "words": [
+            {
+              "text": "10,909",
+              "role": "value",
+              "quad": [
+                [
+                  687,
+                  654
+                ],
+                [
+                  794,
+                  653
+                ],
+                [
+                  796,
+                  694
+                ],
+                [
+                  685,
+                  696
+                ]
+              ]
+            }
+          ],
+          "value": "10909.00"
+        },
+        {
+          "id": "line-5",
+          "kind": "line_amount",
+          "source_category": "menu.price",
+          "row_id": null,
+          "group_id": 17,
+          "text": "36,364",
+          "bbox": [
+            683,
+            689,
+            794,
+            730
+          ],
+          "words": [
+            {
+              "text": "36,364",
+              "role": "value",
+              "quad": [
+                [
+                  684,
+                  689
+                ],
+                [
+                  793,
+                  689
+                ],
+                [
+                  794,
+                  730
+                ],
+                [
+                  683,
+                  729
+                ]
+              ]
+            }
+          ],
+          "value": "36364.00"
+        },
+        {
+          "id": "line-8",
+          "kind": "line_amount",
+          "source_category": "menu.price",
+          "row_id": null,
+          "group_id": 18,
+          "text": "9.091",
+          "bbox": [
+            697,
+            721,
+            794,
+            764
+          ],
+          "words": [
+            {
+              "text": "9.091",
+              "role": "value",
+              "quad": [
+                [
+                  701,
+                  721
+                ],
+                [
+                  794,
+                  723
+                ],
+                [
+                  793,
+                  764
+                ],
+                [
+                  697,
+                  763
+                ]
+              ]
+            }
+          ],
+          "value": "9091.00"
+        },
+        {
+          "id": "line-9",
+          "kind": "subtotal",
+          "source_category": "sub_total.subtotal_price",
+          "row_id": null,
+          "group_id": 16,
+          "text": "SUBTOTAL 56,364",
+          "bbox": [
+            172,
+            785,
+            797,
+            827
+          ],
+          "words": [
+            {
+              "text": "SUBTOTAL",
+              "role": "label",
+              "quad": [
+                [
+                  175,
+                  786
+                ],
+                [
+                  316,
+                  788
+                ],
+                [
+                  320,
+                  825
+                ],
+                [
+                  172,
+                  823
+                ]
+              ]
+            },
+            {
+              "text": "56,364",
+              "role": "value",
+              "quad": [
+                [
+                  685,
+                  785
+                ],
+                [
+                  796,
+                  787
+                ],
+                [
+                  797,
+                  827
+                ],
+                [
+                  686,
+                  827
+                ]
+              ]
+            }
+          ],
+          "value": "56364.00"
+        },
+        {
+          "id": "line-10",
+          "kind": "tax",
+          "source_category": "sub_total.tax_price",
+          "row_id": null,
+          "group_id": 16,
+          "text": "PB1 5,636",
+          "bbox": [
+            171,
+            818,
+            799,
+            863
+          ],
+          "words": [
+            {
+              "text": "PB1",
+              "role": "label",
+              "quad": [
+                [
+                  174,
+                  818
+                ],
+                [
+                  233,
+                  820
+                ],
+                [
+                  233,
+                  862
+                ],
+                [
+                  171,
+                  863
+                ]
+              ]
+            },
+            {
+              "text": "5,636",
+              "role": "value",
+              "quad": [
+                [
+                  704,
+                  819
+                ],
+                [
+                  799,
+                  819
+                ],
+                [
+                  798,
+                  863
+                ],
+                [
+                  704,
+                  860
+                ]
+              ]
+            }
+          ],
+          "value": "5636.00"
+        },
+        {
+          "id": "line-11",
+          "kind": "printed_total",
+          "source_category": "total.total_price",
+          "row_id": null,
+          "group_id": 14,
+          "text": "TOTAL 62,000",
+          "bbox": [
+            173,
+            879,
+            799,
+            931
+          ],
+          "words": [
+            {
+              "text": "TOTAL",
+              "role": "label",
+              "quad": [
+                [
+                  173,
+                  881
+                ],
+                [
+                  348,
+                  885
+                ],
+                [
+                  351,
+                  925
+                ],
+                [
+                  173,
+                  927
+                ]
+              ]
+            },
+            {
+              "text": "62,000",
+              "role": "value",
+              "quad": [
+                [
+                  585,
+                  880
+                ],
+                [
+                  799,
+                  879
+                ],
+                [
+                  799,
+                  931
+                ],
+                [
+                  584,
+                  931
+                ]
+              ]
+            }
+          ],
+          "value": "62000.00"
+        },
+        {
+          "id": "line-12",
+          "kind": "cash",
+          "source_category": "total.cashprice",
+          "row_id": null,
+          "group_id": 14,
+          "text": "CASH 100,000",
+          "bbox": [
+            169,
+            920,
+            801,
+            964
+          ],
+          "words": [
+            {
+              "text": "CASH",
+              "role": "label",
+              "quad": [
+                [
+                  170,
+                  920
+                ],
+                [
+                  249,
+                  921
+                ],
+                [
+                  248,
+                  961
+                ],
+                [
+                  169,
+                  963
+                ]
+              ]
+            },
+            {
+              "text": "100,000",
+              "role": "value",
+              "quad": [
+                [
+                  670,
+                  922
+                ],
+                [
+                  801,
+                  922
+                ],
+                [
+                  801,
+                  963
+                ],
+                [
+                  671,
+                  964
+                ]
+              ]
+            }
+          ],
+          "value": "100000.00"
+        },
+        {
+          "id": "line-13",
+          "kind": "change",
+          "source_category": "total.changeprice",
+          "row_id": null,
+          "group_id": 14,
+          "text": "Change 38,000",
+          "bbox": [
+            168,
+            954,
+            802,
+            1002
+          ],
+          "words": [
+            {
+              "text": "Change",
+              "role": "label",
+              "quad": [
+                [
+                  170,
+                  954
+                ],
+                [
+                  278,
+                  957
+                ],
+                [
+                  280,
+                  1001
+                ],
+                [
+                  168,
+                  998
+                ]
+              ]
+            },
+            {
+              "text": "38,000",
+              "role": "value",
+              "quad": [
+                [
+                  688,
+                  955
+                ],
+                [
+                  802,
+                  954
+                ],
+                [
+                  802,
+                  1001
+                ],
+                [
+                  687,
+                  1002
+                ]
+              ]
+            }
+          ],
+          "value": "38000.00"
+        }
+      ],
+      "fields": {
+        "total_including_tax": {
+          "status": "ok",
+          "value": "62000.00"
+        }
+      },
+      "amount_reference": {
+        "id": "line-11",
+        "kind": "printed_total",
+        "source_category": "total.total_price",
+        "row_id": null,
+        "group_id": 14,
+        "text": "TOTAL 62,000",
+        "bbox": [
+          173,
+          879,
+          799,
+          931
+        ],
+        "words": [
+          {
+            "text": "TOTAL",
+            "role": "label",
+            "quad": [
+              [
+                173,
+                881
+              ],
+              [
+                348,
+                885
+              ],
+              [
+                351,
+                925
+              ],
+              [
+                173,
+                927
+              ]
+            ]
+          },
+          {
+            "text": "62,000",
+            "role": "value",
+            "quad": [
+              [
+                585,
+                880
+              ],
+              [
+                799,
+                879
+              ],
+              [
+                799,
+                931
+              ],
+              [
+                584,
+                931
+              ]
+            ]
+          }
+        ],
+        "value": "62000.00"
+      },
+      "tax_basis": [
+        {
+          "id": "line-9",
+          "kind": "subtotal",
+          "source_category": "sub_total.subtotal_price",
+          "row_id": null,
+          "group_id": 16,
+          "text": "SUBTOTAL 56,364",
+          "bbox": [
+            172,
+            785,
+            797,
+            827
+          ],
+          "words": [
+            {
+              "text": "SUBTOTAL",
+              "role": "label",
+              "quad": [
+                [
+                  175,
+                  786
+                ],
+                [
+                  316,
+                  788
+                ],
+                [
+                  320,
+                  825
+                ],
+                [
+                  172,
+                  823
+                ]
+              ]
+            },
+            {
+              "text": "56,364",
+              "role": "value",
+              "quad": [
+                [
+                  685,
+                  785
+                ],
+                [
+                  796,
+                  787
+                ],
+                [
+                  797,
+                  827
+                ],
+                [
+                  686,
+                  827
+                ]
+              ]
+            }
+          ],
+          "value": "56364.00"
+        },
+        {
+          "id": "line-10",
+          "kind": "tax",
+          "source_category": "sub_total.tax_price",
+          "row_id": null,
+          "group_id": 16,
+          "text": "PB1 5,636",
+          "bbox": [
+            171,
+            818,
+            799,
+            863
+          ],
+          "words": [
+            {
+              "text": "PB1",
+              "role": "label",
+              "quad": [
+                [
+                  174,
+                  818
+                ],
+                [
+                  233,
+                  820
+                ],
+                [
+                  233,
+                  862
+                ],
+                [
+                  171,
+                  863
+                ]
+              ]
+            },
+            {
+              "text": "5,636",
+              "role": "value",
+              "quad": [
+                [
+                  704,
+                  819
+                ],
+                [
+                  799,
+                  819
+                ],
+                [
+                  798,
+                  863
+                ],
+                [
+                  704,
+                  860
+                ]
+              ]
+            }
+          ],
+          "value": "5636.00"
+        }
+      ],
+      "split": "frozen",
+      "image": ".service-data/real-receipts/cord-v2/images/validation/cord-v2-validation-062.png",
+      "dhash": 4769988527685785103,
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "62000.00",
+          "evidence": [
+            {
+              "text": "TOTAL 62,000",
+              "bbox": [
+                173,
+                879,
+                799,
+                931
+              ]
+            }
+          ]
+        },
+        {
+          "question": "商家的地址是什么？",
+          "status": "unsupported",
+          "answer": null,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "cord-v2-validation-070",
+      "image_ref": ".service-data/real-receipts/cord-v2/images/validation/cord-v2-validation-070.png",
+      "size": [
+        864,
+        1296
+      ],
+      "sha256": "5114a62427b15bab6b9e37ab604f77224f69300b52ac24e9e9b2428733475c22",
+      "pixel_sha256": "b2937c6c6f286aa61fad35817a6d466d8622ba6067ab9d61bd22b3c78517fe3d",
+      "dhash64": "e46115c145c5860e",
+      "source_row": 70,
+      "original_group": "cord-v2-validation-070",
+      "template_group": "validation:blue-dotted-takeout-footer",
+      "variant": "original",
+      "difficulty": "reviewed",
+      "tags": [
+        "real",
+        "tax_basis_verified"
+      ],
+      "amount_candidates": [
+        {
+          "id": "line-2",
+          "kind": "line_amount",
+          "source_category": "menu.price",
+          "row_id": null,
+          "group_id": 3,
+          "text": "69,000",
+          "bbox": [
+            653,
+            938,
+            794,
+            983
+          ],
+          "words": [
+            {
+              "text": "69,000",
+              "role": "value",
+              "quad": [
+                [
+                  654,
+                  938
+                ],
+                [
+                  794,
+                  938
+                ],
+                [
+                  794,
+                  983
+                ],
+                [
+                  653,
+                  982
+                ]
+              ]
+            }
+          ],
+          "value": "69000.00"
+        },
+        {
+          "id": "line-5",
+          "kind": "line_amount",
+          "source_category": "menu.price",
+          "row_id": null,
+          "group_id": 4,
+          "text": "19,000",
+          "bbox": [
+            657,
+            978,
+            792,
+            1022
+          ],
+          "words": [
+            {
+              "text": "19,000",
+              "role": "value",
+              "quad": [
+                [
+                  657,
+                  978
+                ],
+                [
+                  791,
+                  978
+                ],
+                [
+                  792,
+                  1020
+                ],
+                [
+                  658,
+                  1022
+                ]
+              ]
+            }
+          ],
+          "value": "19000.00"
+        },
+        {
+          "id": "line-8",
+          "kind": "line_amount",
+          "source_category": "menu.price",
+          "row_id": null,
+          "group_id": 5,
+          "text": "15,000",
+          "bbox": [
+            659,
+            1013,
+            793,
+            1061
+          ],
+          "words": [
+            {
+              "text": "15,000",
+              "role": "value",
+              "quad": [
+                [
+                  659,
+                  1016
+                ],
+                [
+                  793,
+                  1013
+                ],
+                [
+                  793,
+                  1057
+                ],
+                [
+                  660,
+                  1061
+                ]
+              ]
+            }
+          ],
+          "value": "15000.00"
+        },
+        {
+          "id": "line-9",
+          "kind": "subtotal",
+          "source_category": "sub_total.subtotal_price",
+          "row_id": null,
+          "group_id": 6,
+          "text": "SUBTOTAL 103,000",
+          "bbox": [
+            80,
+            1068,
+            794,
+            1131
+          ],
+          "words": [
+            {
+              "text": "SUBTOTAL",
+              "role": "label",
+              "quad": [
+                [
+                  80,
+                  1068
+                ],
+                [
+                  231,
+                  1077
+                ],
+                [
+                  231,
+                  1112
+                ],
+                [
+                  80,
+                  1103
+                ]
+              ]
+            },
+            {
+              "text": "103,000",
+              "role": "value",
+              "quad": [
+                [
+                  638,
+                  1089
+                ],
+                [
+                  791,
+                  1080
+                ],
+                [
+                  794,
+                  1121
+                ],
+                [
+                  642,
+                  1131
+                ]
+              ]
+            }
+          ],
+          "value": "103000.00"
+        },
+        {
+          "id": "line-10",
+          "kind": "service",
+          "source_category": "sub_total.service_price",
+          "row_id": null,
+          "group_id": 6,
+          "text": "Service 7,725",
+          "bbox": [
+            82,
+            1105,
+            792,
+            1163
+          ],
+          "words": [
+            {
+              "text": "Service",
+              "role": "label",
+              "quad": [
+                [
+                  82,
+                  1105
+                ],
+                [
+                  215,
+                  1112
+                ],
+                [
+                  214,
+                  1144
+                ],
+                [
+                  84,
+                  1138
+                ]
+              ]
+            },
+            {
+              "text": "7,725",
+              "role": "value",
+              "quad": [
+                [
+                  678,
+                  1122
+                ],
+                [
+                  789,
+                  1116
+                ],
+                [
+                  792,
+                  1155
+                ],
+                [
+                  682,
+                  1163
+                ]
+              ]
+            }
+          ],
+          "value": "7725.00"
+        },
+        {
+          "id": "line-11",
+          "kind": "tax",
+          "source_category": "sub_total.tax_price",
+          "row_id": null,
+          "group_id": 6,
+          "text": "PB1 11,073",
+          "bbox": [
+            84,
+            1137,
+            793,
+            1198
+          ],
+          "words": [
+            {
+              "text": "PB1",
+              "role": "label",
+              "quad": [
+                [
+                  86,
+                  1137
+                ],
+                [
+                  145,
+                  1140
+                ],
+                [
+                  145,
+                  1175
+                ],
+                [
+                  84,
+                  1171
+                ]
+              ]
+            },
+            {
+              "text": "11,073",
+              "role": "value",
+              "quad": [
+                [
+                  660,
+                  1156
+                ],
+                [
+                  791,
+                  1150
+                ],
+                [
+                  793,
+                  1189
+                ],
+                [
+                  663,
+                  1198
+                ]
+              ]
+            }
+          ],
+          "value": "11073.00"
+        },
+        {
+          "id": "line-12",
+          "kind": "printed_total",
+          "source_category": "total.total_price",
+          "row_id": null,
+          "group_id": 7,
+          "text": "TOTAL 121,798",
+          "bbox": [
+            95,
+            1207,
+            788,
+            1267
+          ],
+          "words": [
+            {
+              "text": "TOTAL",
+              "role": "label",
+              "quad": [
+                [
+                  95,
+                  1207
+                ],
+                [
+                  280,
+                  1210
+                ],
+                [
+                  281,
+                  1246
+                ],
+                [
+                  97,
+                  1241
+                ]
+              ]
+            },
+            {
+              "text": "121,798",
+              "role": "value",
+              "quad": [
+                [
+                  505,
+                  1222
+                ],
+                [
+                  787,
+                  1219
+                ],
+                [
+                  788,
+                  1261
+                ],
+                [
+                  510,
+                  1267
+                ]
+              ]
+            }
+          ],
+          "value": "121798.00"
+        }
+      ],
+      "fields": {
+        "total_including_tax": {
+          "status": "ok",
+          "value": "121798.00"
+        }
+      },
+      "amount_reference": {
+        "id": "line-12",
+        "kind": "printed_total",
+        "source_category": "total.total_price",
+        "row_id": null,
+        "group_id": 7,
+        "text": "TOTAL 121,798",
+        "bbox": [
+          95,
+          1207,
+          788,
+          1267
+        ],
+        "words": [
+          {
+            "text": "TOTAL",
+            "role": "label",
+            "quad": [
+              [
+                95,
+                1207
+              ],
+              [
+                280,
+                1210
+              ],
+              [
+                281,
+                1246
+              ],
+              [
+                97,
+                1241
+              ]
+            ]
+          },
+          {
+            "text": "121,798",
+            "role": "value",
+            "quad": [
+              [
+                505,
+                1222
+              ],
+              [
+                787,
+                1219
+              ],
+              [
+                788,
+                1261
+              ],
+              [
+                510,
+                1267
+              ]
+            ]
+          }
+        ],
+        "value": "121798.00"
+      },
+      "tax_basis": [
+        {
+          "id": "line-9",
+          "kind": "subtotal",
+          "source_category": "sub_total.subtotal_price",
+          "row_id": null,
+          "group_id": 6,
+          "text": "SUBTOTAL 103,000",
+          "bbox": [
+            80,
+            1068,
+            794,
+            1131
+          ],
+          "words": [
+            {
+              "text": "SUBTOTAL",
+              "role": "label",
+              "quad": [
+                [
+                  80,
+                  1068
+                ],
+                [
+                  231,
+                  1077
+                ],
+                [
+                  231,
+                  1112
+                ],
+                [
+                  80,
+                  1103
+                ]
+              ]
+            },
+            {
+              "text": "103,000",
+              "role": "value",
+              "quad": [
+                [
+                  638,
+                  1089
+                ],
+                [
+                  791,
+                  1080
+                ],
+                [
+                  794,
+                  1121
+                ],
+                [
+                  642,
+                  1131
+                ]
+              ]
+            }
+          ],
+          "value": "103000.00"
+        },
+        {
+          "id": "line-11",
+          "kind": "tax",
+          "source_category": "sub_total.tax_price",
+          "row_id": null,
+          "group_id": 6,
+          "text": "PB1 11,073",
+          "bbox": [
+            84,
+            1137,
+            793,
+            1198
+          ],
+          "words": [
+            {
+              "text": "PB1",
+              "role": "label",
+              "quad": [
+                [
+                  86,
+                  1137
+                ],
+                [
+                  145,
+                  1140
+                ],
+                [
+                  145,
+                  1175
+                ],
+                [
+                  84,
+                  1171
+                ]
+              ]
+            },
+            {
+              "text": "11,073",
+              "role": "value",
+              "quad": [
+                [
+                  660,
+                  1156
+                ],
+                [
+                  791,
+                  1150
+                ],
+                [
+                  793,
+                  1189
+                ],
+                [
+                  663,
+                  1198
+                ]
+              ]
+            }
+          ],
+          "value": "11073.00"
+        },
+        {
+          "id": "line-10",
+          "kind": "service",
+          "source_category": "sub_total.service_price",
+          "row_id": null,
+          "group_id": 6,
+          "text": "Service 7,725",
+          "bbox": [
+            82,
+            1105,
+            792,
+            1163
+          ],
+          "words": [
+            {
+              "text": "Service",
+              "role": "label",
+              "quad": [
+                [
+                  82,
+                  1105
+                ],
+                [
+                  215,
+                  1112
+                ],
+                [
+                  214,
+                  1144
+                ],
+                [
+                  84,
+                  1138
+                ]
+              ]
+            },
+            {
+              "text": "7,725",
+              "role": "value",
+              "quad": [
+                [
+                  678,
+                  1122
+                ],
+                [
+                  789,
+                  1116
+                ],
+                [
+                  792,
+                  1155
+                ],
+                [
+                  682,
+                  1163
+                ]
+              ]
+            }
+          ],
+          "value": "7725.00"
+        }
+      ],
+      "split": "frozen",
+      "image": ".service-data/real-receipts/cord-v2/images/validation/cord-v2-validation-070.png",
+      "dhash": 16456458433231947278,
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "121798.00",
+          "evidence": [
+            {
+              "text": "TOTAL 121,798",
+              "bbox": [
+                95,
+                1207,
+                788,
+                1267
+              ]
+            }
+          ]
+        },
+        {
+          "question": "商家的地址是什么？",
+          "status": "unsupported",
+          "answer": null,
+          "evidence": []
+        }
+      ]
+    }
+  ],
+  "coverage": []
+}

@@ -1,0 +1,43 @@
+INFO:     Started server process [288856]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:49488 (Press CTRL+C to quit)
+INFO:     {"request_id": "73ab24ef-3769-4e68-895f-9c91d33fee06", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 1.544, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:49489 - "GET /health HTTP/1.1" 200 OK
+INFO:     {"request_id": "0004ac48-44a0-4eb7-9b66-9eca00da3bb3", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 0.323, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:49489 - "GET /health HTTP/1.1" 200 OK
+INFO: Could not find files for the given pattern(s).
+C:\Users\boss7\Desktop\MultiMoPaaS\.conda-ocr\Lib\site-packages\paddle\utils\cpp_extension\extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+Creating model: ('PP-OCRv5_mobile_det', 'C:\\Users\\boss7\\Desktop\\MultiMoPaaS\\.ocr-models\\PP-OCRv5_mobile_det_infer')
+Creating model: ('PP-OCRv5_mobile_rec', 'C:\\Users\\boss7\\Desktop\\MultiMoPaaS\\.ocr-models\\PP-OCRv5_mobile_rec_infer')
+INFO:     {"request_id": "57318650-27e5-457c-b8a1-bac48976530b", "scene": "upload", "document_id": "f497ef11-e39b-47d0-bc78-c42a4dd6918e", "backend": "paddle_cpu", "status": 201, "latency_ms": 15626.581, "ocr_ms": 15596.668, "ocr_predict_calls": 1, "failure": null}
+INFO:     127.0.0.1:49489 - "POST /v1/documents HTTP/1.1" 201 Created
+INFO:     {"request_id": "fabd7ed9-e62e-4877-b401-18ee9d2154e7", "scene": "fields", "document_id": "f497ef11-e39b-47d0-bc78-c42a4dd6918e", "backend": "sqlite", "status": 200, "latency_ms": 22.421, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:49489 - "GET /v1/documents/f497ef11-e39b-47d0-bc78-c42a4dd6918e/fields HTTP/1.1" 200 OK
+INFO:     {"request_id": "07646ec4-aae8-4dd9-95e7-326dd2123bf2", "scene": "questions", "document_id": "f497ef11-e39b-47d0-bc78-c42a4dd6918e", "backend": "sqlite", "status": 200, "latency_ms": 21.471, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:49489 - "POST /v1/documents/f497ef11-e39b-47d0-bc78-c42a4dd6918e/questions HTTP/1.1" 200 OK
+INFO:     {"request_id": "10e18a42-6146-4d43-aeb3-9d2695da6cb7", "scene": "feedback", "document_id": "f497ef11-e39b-47d0-bc78-c42a4dd6918e", "backend": "sqlite", "status": 201, "latency_ms": 16.177, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:49489 - "POST /v1/feedback HTTP/1.1" 201 Created
+INFO:     {"request_id": "9b79592f-1f68-44f9-b0c1-983b0803c990", "scene": "feedback", "document_id": "f497ef11-e39b-47d0-bc78-c42a4dd6918e", "backend": "sqlite", "status": 201, "latency_ms": 15.186, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:49489 - "POST /v1/feedback HTTP/1.1" 201 Created
+INFO:     {"request_id": "78865a69-9b56-4eab-8502-f548e67c738a", "scene": "upload", "document_id": null, "backend": null, "status": 415, "latency_ms": 138.623, "ocr_ms": null, "ocr_predict_calls": 0, "failure": "invalid_image"}
+INFO:     127.0.0.1:49489 - "POST /v1/documents HTTP/1.1" 415 Unsupported Media Type
+INFO:     {"request_id": "1fe989dc-e684-49c0-b39a-69893878da04", "scene": "upload", "document_id": null, "backend": null, "status": 413, "latency_ms": 231.862, "ocr_ms": null, "ocr_predict_calls": 0, "failure": "image_too_large"}
+INFO:     127.0.0.1:49489 - "POST /v1/documents HTTP/1.1" 413 Request Entity Too Large
+INFO:     {"request_id": "5799237e-b3b8-4aa7-a4f3-3f7fa3f0a86a", "scene": "upload", "document_id": null, "backend": null, "status": 413, "latency_ms": 131.663, "ocr_ms": null, "ocr_predict_calls": 0, "failure": "body_too_large"}
+INFO:     127.0.0.1:49489 - "POST /v1/documents HTTP/1.1" 413 Request Entity Too Large
+INFO:     {"request_id": "7671a802-fda8-4b36-9532-f61467e1cc6c", "scene": "upload", "document_id": null, "backend": null, "status": 413, "latency_ms": 133.157, "ocr_ms": null, "ocr_predict_calls": 0, "failure": "body_too_large"}
+INFO:     127.0.0.1:49489 - "POST /v1/documents HTTP/1.1" 413 Request Entity Too Large
+INFO:     {"request_id": "eb8b1b0a-2b73-483e-8416-f99cb02c62f0", "scene": "upload", "document_id": null, "backend": null, "status": 413, "latency_ms": 3.456, "ocr_ms": null, "ocr_predict_calls": 0, "failure": "image_too_large"}
+INFO:     127.0.0.1:49489 - "POST /v1/documents HTTP/1.1" 413 Request Entity Too Large
+INFO:     {"request_id": "15b7b633-d971-45d0-91a1-421444baab66", "scene": "fields", "document_id": "edd383f7-07ee-4560-8228-771fbe0865eb", "backend": null, "status": 404, "latency_ms": 5.576, "ocr_ms": null, "ocr_predict_calls": 0, "failure": "document_not_found"}
+INFO:     127.0.0.1:49489 - "GET /v1/documents/edd383f7-07ee-4560-8228-771fbe0865eb/fields HTTP/1.1" 404 Not Found
+INFO:     {"request_id": "d3d79cf4-8052-4e71-b93a-c4be09502a0c", "scene": "questions", "document_id": "edd383f7-07ee-4560-8228-771fbe0865eb", "backend": null, "status": 404, "latency_ms": 5.9, "ocr_ms": null, "ocr_predict_calls": 0, "failure": "document_not_found"}
+INFO:     127.0.0.1:49489 - "POST /v1/documents/edd383f7-07ee-4560-8228-771fbe0865eb/questions HTTP/1.1" 404 Not Found
+INFO:     {"request_id": "88e4d3a8-4cb2-43ff-9394-6cb8cbd9a128", "scene": "questions", "document_id": null, "backend": null, "status": 422, "latency_ms": 6.752, "ocr_ms": null, "ocr_predict_calls": 0, "failure": "invalid_request"}
+INFO:     127.0.0.1:49489 - "POST /v1/documents/f497ef11-e39b-47d0-bc78-c42a4dd6918e/questions HTTP/1.1" 422 Unprocessable Entity
+INFO:     {"request_id": "37edc32e-88b0-40df-b12f-16494c502446", "scene": "feedback", "document_id": "f497ef11-e39b-47d0-bc78-c42a4dd6918e", "backend": "sqlite", "status": 404, "latency_ms": 6.531, "ocr_ms": null, "ocr_predict_calls": 0, "failure": "feedback_target_not_found"}
+INFO:     127.0.0.1:49489 - "POST /v1/feedback HTTP/1.1" 404 Not Found
+INFO:     {"request_id": "74aa56d2-9739-40c2-a3f3-4138c9b8145b", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 1.632, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:49489 - "GET /health HTTP/1.1" 200 OK

@@ -1,0 +1,63 @@
+{
+  "legacy": {
+    "review_id": "638944be-1528-46b8-aa34-22bbc3c5476a",
+    "origin": "reconstructed",
+    "has_image": false
+  },
+  "confirmed": {
+    "request_id": "ee29b2eb-0a2e-4526-b98b-f1411133e101",
+    "review_id": "e4439746-60a0-4988-9e68-3c87deee31d4",
+    "target_request_id": "37bfc072-5573-40a6-8737-88adf71a396e",
+    "target_field": "total_including_tax",
+    "feedback_id": "e4439746-60a0-4988-9e68-3c87deee31d4",
+    "status": "reviewed",
+    "flags": [
+      "feedback"
+    ],
+    "priority": 4,
+    "decision": "confirmed",
+    "confirmed_value": "128.50",
+    "reason": "核对票面 TOTAL，确认 128.50。",
+    "reviewed_at": "2026-12-11 06:04:30",
+    "decided_request_id": "ee29b2eb-0a2e-4526-b98b-f1411133e101",
+    "created_at": "2026-12-11 06:04:30",
+    "document_id": "fd67259e-8374-42a2-9326-a186b00b1f56",
+    "scene": "questions",
+    "question": "含税合计是多少？",
+    "version": "receipt-rules-v1",
+    "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+    "proposed_correction": "128.50",
+    "has_image": true
+  },
+  "rejected": {
+    "request_id": "f384362b-0c34-4f6c-a9dd-b5ed3896e4d3",
+    "review_id": "804ab95d-b1db-4ffd-b4f6-62568a9aabeb",
+    "target_request_id": "d3de7a5a-ee0b-4683-9d3c-340d13117b10",
+    "target_field": "total_including_tax",
+    "feedback_id": null,
+    "status": "reviewed",
+    "flags": [
+      "amount_conflict"
+    ],
+    "priority": 0,
+    "decision": "rejected",
+    "confirmed_value": null,
+    "reason": "两处总额冲突，退回补充票面依据。",
+    "reviewed_at": "2026-12-11 06:04:36",
+    "decided_request_id": "f384362b-0c34-4f6c-a9dd-b5ed3896e4d3",
+    "created_at": "2026-12-11 06:04:36",
+    "document_id": "0c63e34c-5cbd-42a1-aa27-a3f8ae76f33d",
+    "scene": "fields",
+    "question": null,
+    "version": "receipt-rules-v1",
+    "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+    "proposed_correction": null,
+    "has_image": true
+  },
+  "exact_original_image_bytes": true,
+  "canvas_highlight": true,
+  "prev_ocr_calls": 2,
+  "restarted_ocr_calls": 0,
+  "restart_persisted_both_decisions": true,
+  "mobile_no_overflow": true
+}

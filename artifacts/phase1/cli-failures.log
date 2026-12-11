@@ -1,0 +1,6 @@
+Invalid image exit=2
+request_id=17b54fc3-6512-4d82-82f8-576599a4935a error=invalid_image: cannot identify image file 'samples\\ocr\\manifest.json'
+ERROR conda.cli.main_run:execute(148): `conda run python -m multimopaas.receipt_demo samples/ocr/manifest.json --question total` failed. (See above for error)
+Missing weights exit=1
+request_id=984415e8-1b34-4c7a-8605-769a69825c5b backend=paddle_cpu error=ocr_failed: [Errno 2] No such file or directory: '.ocr-models\\missing\\PP-OCRv5_mobile_det_infer\\inference.json'
+ERROR conda.cli.main_run:execute(148): `conda run python -m multimopaas.receipt_demo samples/ocr/receipt-001.png --question total --models .ocr-models/missing` failed. (See above for error)

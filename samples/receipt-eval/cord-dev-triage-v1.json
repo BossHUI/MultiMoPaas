@@ -1,0 +1,33 @@
+{
+  "dataset_version": "receipt-real-cord-splits-v2",
+  "development_manifest_sha256": "c952dfd9a71d65f5ab4a8a69a85c7095a3f5b19745956ad64c525125dd9b62e5",
+  "snapshot_archive_sha256": "a77a9253e9af9b7d203bc64af6360dec8dd3d007005845967d8521098063fb0d",
+  "reference_rule": "receipt-rules-v3",
+  "feedback_id": "52948675-6bab-4560-8fc8-9a8f8d2a3e49",
+  "feedback_sample": "cord-v2-test-005",
+  "cases": {
+    "cord-v2-test-005": {"cause": "scoring_mismatch", "snapshot_lines": [7, 8, 9, 10], "note": "规则已正确组合票面总额。两块证据间距超过现有碎片评分阈值，下一行还有同值现金。"},
+    "cord-v2-test-007": {"cause": "field_rule", "snapshot_lines": [6, 8, 9], "note": "Total 与同排金额可定位。现有 IDR 规则只接受点分千位，本行用逗号。"},
+    "cord-v2-test-008": {"cause": "field_rule", "snapshot_lines": [8, 12, 13], "note": "金额正是 50,000，标签和金额分开，当前 IDR 金额格式范围不含逗号。"},
+    "cord-v2-test-013": {"cause": "ocr_text", "snapshot_lines": [24, 25], "note": "正确票面行是 GRAND TOTAL 51.300，OCR 读为 GRAHD TOTAL: 和 51.300D。"},
+    "cord-v2-test-014": {"cause": "ocr_text", "snapshot_lines": [24, 25], "note": "票面金额是 281,435，OCR 返回 281-435。"},
+    "cord-v2-test-016": {"cause": "layout_association", "snapshot_lines": [13, 16, 17, 18], "note": "金额与同排标签相距 450 像素，超过标签高度的 12 倍。金额解析另有逗号格式限制。"},
+    "cord-v2-test-020": {"cause": "ocr_text", "snapshot_lines": [21, 22, 23, 24], "note": "原图总额 377,859。原快照在票面金额附近只产生 7、009 和空行，无法恢复原数字。"},
+    "cord-v2-test-027": {"cause": "field_rule", "snapshot_lines": [9, 10, 11, 12, 13], "note": "总额和下一结算行都为 61,600，行位可区分；当前规则对 TAX 上下文与逗号均无该类支持。"},
+    "cord-v2-test-030": {"cause": "field_rule", "snapshot_lines": [4, 6, 7], "note": "Dine In Total 与 31,500 均完整，当前规则无此标签别名。"},
+    "cord-v2-test-033": {"cause": "scoring_mismatch", "snapshot_lines": [14, 15], "note": "规则已输出正确金额 148127.00。OCR 的千位符为点，金标转录用逗号，且两段间距较大。"},
+    "cord-v2-test-042": {"cause": "layout_association", "snapshot_lines": [4, 6, 7, 8, 9], "note": "总额数字比 Total 标签高，当前同排重叠条件难通过；税务标记 P.Rest 也超出现有范围。"},
+    "cord-v2-test-050": {"cause": "ocr_text", "snapshot_lines": [5, 7, 8], "note": "总额数字完整，候选依赖的票面 PB1 被识别成 PD1:；同时存在逗号格式限制。"},
+    "cord-v2-test-070": {"cause": "layout_association", "snapshot_lines": [43, 44, 45, 46], "note": "总额数字分散在与 DU 同框的 1.565 和单独的 938 中，需要多片段关联。"},
+    "cord-v2-test-072": {"cause": "layout_association", "snapshot_lines": [5, 7, 8, 9, 10], "note": "相机视角使标签和目标金额垂直偏移，旁边还有现金行。"},
+    "cord-v2-test-085": {"cause": "ocr_text", "snapshot_lines": [28, 31, 32, 38, 39], "note": "标签框左侧多出 14 前缀，金标锚点只有 Total；附近税务标记也缺字，正确数字在快照中。"},
+    "cord-v2-test-095": {"cause": "layout_association", "snapshot_lines": [9, 10, 11, 12, 13], "note": "透视造成 GRAND TOTAL 左右错行，正上方金额才是总额，同排较低的 62,000 属于付款。"},
+    "cord-v2-test-098": {"cause": "layout_association", "snapshot_lines": [24, 26, 27], "note": "TOTAL 左右片段因倾斜错行，目标数字已在快照中；附近税务锚点为 TAX。"}
+  },
+  "experiments": {
+    "group_separator": {"baseline": "dot", "candidate": "dot-or-comma", "max_gap_heights": 12, "target": "cord-v2-test-007"},
+    "column_gap": {"group_separator": "dot-or-comma", "baseline": 12, "candidate": 20, "target": "cord-v2-test-016"},
+    "image_scale": {"baseline": 1, "candidate": 2, "kernel": "LANCZOS", "repetitions": 2,
+                    "samples": ["cord-v2-test-013", "cord-v2-test-020"]}
+  }
+}

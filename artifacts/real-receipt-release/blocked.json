@@ -1,0 +1,16 @@
+{
+  "passed": false,
+  "checks": {
+    "real_no_regression": true,
+    "real_no_new_wrong_total": true,
+    "historical_no_regression": true,
+    "historical_no_new_wrong_total": true,
+    "version_pair": false,
+    "development_target_fixed": false,
+    "peak_working_set": true,
+    "http_and_ocr": true,
+    "read_p95": true
+  },
+  "active_before": "receipt-rules-v1",
+  "active_after": "receipt-rules-v1"
+}

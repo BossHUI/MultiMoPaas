@@ -1,0 +1,29 @@
+INFO: Could not find files for the given pattern(s).
+C:\Users\boss7\Desktop\MultiMoPaaS\.conda-ocr\Lib\site-packages\paddle\utils\cpp_extension\extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+Traceback (most recent call last):
+  File "C:\Users\boss7\Desktop\MultiMoPaaS\scripts\ocr_smoke.py", line 109, in <module>
+    main()
+  File "C:\Users\boss7\Desktop\MultiMoPaaS\scripts\ocr_smoke.py", line 40, in main
+    import paddle
+  File "C:\Users\boss7\Desktop\MultiMoPaaS\.conda-ocr\Lib\site-packages\paddle\__init__.py", line 166, in <module>
+    import paddle.text
+  File "C:\Users\boss7\Desktop\MultiMoPaaS\.conda-ocr\Lib\site-packages\paddle\text\__init__.py", line 15, in <module>
+    from .datasets import (
+  File "C:\Users\boss7\Desktop\MultiMoPaaS\.conda-ocr\Lib\site-packages\paddle\text\datasets\__init__.py", line 15, in <module>
+    from .conll05 import Conll05st  # noqa: F401
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\boss7\Desktop\MultiMoPaaS\.conda-ocr\Lib\site-packages\paddle\text\datasets\conll05.py", line 27, in <module>
+    from paddle.dataset.common import _check_exists_and_download
+  File "C:\Users\boss7\Desktop\MultiMoPaaS\.conda-ocr\Lib\site-packages\paddle\dataset\__init__.py", line 18, in <module>
+    from . import (  # noqa: F401
+  File "C:\Users\boss7\Desktop\MultiMoPaaS\.conda-ocr\Lib\site-packages\paddle\dataset\cifar.py", line 35, in <module>
+    import paddle.dataset.common
+  File "C:\Users\boss7\Desktop\MultiMoPaaS\.conda-ocr\Lib\site-packages\paddle\dataset\common.py", line 62, in <module>
+    must_mkdirs(DATA_HOME)
+  File "C:\Users\boss7\Desktop\MultiMoPaaS\.conda-ocr\Lib\site-packages\paddle\dataset\common.py", line 56, in must_mkdirs
+    os.makedirs(DATA_HOME)
+  File "<frozen os>", line 216, in makedirs
+  File "<frozen os>", line 226, in makedirs
+PermissionError: [WinError 5] 拒绝访问。: 'C:\\Users\\boss7\\.cache\\paddle'
+ERROR conda.cli.main_run:execute(148): `conda run python scripts/ocr_smoke.py samples/ocr/receipt-001.png --output artifacts/phase0/receipt-001.json --expect SAMPLE RECEIPT --expect ID: DEMO-001 --expect DATE: 2026-12-10 --expect TOTAL: 128.50` failed. (See above for error)

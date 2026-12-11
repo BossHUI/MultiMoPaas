@@ -1,0 +1,29 @@
+{
+  "dataset_version": "receipt-real-cord-pool-v2",
+  "split": "unassigned",
+  "images_verified": 60,
+  "original_groups": 60,
+  "template_groups": 50,
+  "label_counts": {
+    "unlabeled": 31,
+    "ok": 29
+  },
+  "candidate_kind_counts": {
+    "line_amount": 151,
+    "discount": 6,
+    "tax": 35,
+    "subtotal": 45,
+    "printed_total": 61,
+    "card_payment": 11,
+    "cash": 39,
+    "change": 30,
+    "unit_price": 40,
+    "line_discount": 3,
+    "service": 8,
+    "other_total_section": 1,
+    "electronic_payment": 2
+  },
+  "near_duplicate_review_flags_within_pool": [],
+  "dhash_review_distance": 5,
+  "manifest_sha256": "b859ddd66604465a12855b08ec994237546bf5a0a18f2c6198d36904f173cbf7"
+}

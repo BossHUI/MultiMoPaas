@@ -1,0 +1,149 @@
+{
+  "source": "Synthetic receipt drawn with Pillow and Windows Arial. All values are fabricated.",
+  "samples": [
+    {
+      "file": "receipt-001.png",
+      "variant": "clear",
+      "expected_fields": {
+        "ID": "DEMO-001",
+        "DATE": "2026-12-10",
+        "TOTAL": "128.50"
+      },
+      "expected_lines": [
+        "SAMPLE RECEIPT",
+        "ID: DEMO-001",
+        "DATE: 2026-12-10",
+        "TOTAL: 128.50"
+      ]
+    },
+    {
+      "file": "receipt-002.png",
+      "variant": "clear",
+      "expected_fields": {
+        "ID": "DEMO-002",
+        "DATE": "2026-12-10",
+        "TOTAL": "128.50"
+      },
+      "expected_lines": [
+        "SAMPLE RECEIPT",
+        "ID: DEMO-002",
+        "DATE: 2026-12-10",
+        "TOTAL: 128.50"
+      ]
+    },
+    {
+      "file": "receipt-003.png",
+      "variant": "clear",
+      "expected_fields": {
+        "ID": "DEMO-003",
+        "DATE": "2026-12-10",
+        "TOTAL": "128.50"
+      },
+      "expected_lines": [
+        "SAMPLE RECEIPT",
+        "ID: DEMO-003",
+        "DATE: 2026-12-10",
+        "TOTAL: 128.50"
+      ]
+    },
+    {
+      "file": "receipt-004.png",
+      "variant": "rotated",
+      "expected_fields": {
+        "ID": "DEMO-004",
+        "DATE": "2026-12-10",
+        "TOTAL": "128.50"
+      },
+      "expected_lines": [
+        "SAMPLE RECEIPT",
+        "ID: DEMO-004",
+        "DATE: 2026-12-10",
+        "TOTAL: 128.50"
+      ]
+    },
+    {
+      "file": "receipt-005.png",
+      "variant": "rotated",
+      "expected_fields": {
+        "ID": "DEMO-005",
+        "DATE": "2026-12-10",
+        "TOTAL": "128.50"
+      },
+      "expected_lines": [
+        "SAMPLE RECEIPT",
+        "ID: DEMO-005",
+        "DATE: 2026-12-10",
+        "TOTAL: 128.50"
+      ]
+    },
+    {
+      "file": "receipt-006.png",
+      "variant": "low-resolution",
+      "expected_fields": {
+        "ID": "DEMO-006",
+        "DATE": "2026-12-10",
+        "TOTAL": "128.50"
+      },
+      "expected_lines": [
+        "SAMPLE RECEIPT",
+        "ID: DEMO-006",
+        "DATE: 2026-12-10",
+        "TOTAL: 128.50"
+      ]
+    },
+    {
+      "file": "receipt-007.png",
+      "variant": "low-resolution",
+      "expected_fields": {
+        "ID": "DEMO-007",
+        "DATE": "2026-12-10",
+        "TOTAL": "128.50"
+      },
+      "expected_lines": [
+        "SAMPLE RECEIPT",
+        "ID: DEMO-007",
+        "DATE: 2026-12-10",
+        "TOTAL: 128.50"
+      ]
+    },
+    {
+      "file": "receipt-008.png",
+      "variant": "missing-total",
+      "expected_fields": {
+        "ID": "DEMO-008",
+        "DATE": "2026-12-10"
+      },
+      "expected_lines": [
+        "SAMPLE RECEIPT",
+        "ID: DEMO-008",
+        "DATE: 2026-12-10"
+      ]
+    },
+    {
+      "file": "receipt-009.png",
+      "variant": "missing-total",
+      "expected_fields": {
+        "ID": "DEMO-009",
+        "DATE": "2026-12-10"
+      },
+      "expected_lines": [
+        "SAMPLE RECEIPT",
+        "ID: DEMO-009",
+        "DATE: 2026-12-10"
+      ]
+    },
+    {
+      "file": "receipt-010.png",
+      "variant": "missing-date",
+      "expected_fields": {
+        "ID": "DEMO-010",
+        "TOTAL": "128.50"
+      },
+      "expected_lines": [
+        "SAMPLE RECEIPT",
+        "ID: DEMO-010",
+        "TOTAL: 128.50"
+      ]
+    }
+  ]
+}

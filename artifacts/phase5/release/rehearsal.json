@@ -1,0 +1,384 @@
+{
+  "before": {
+    "server_pid": 287052,
+    "fields": {
+      "request_id": "8562b8c5-7d83-470a-8028-d23083ea8130",
+      "document_id": "772501fe-39fb-4104-b7e9-37910561a3f1",
+      "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+      "version": "receipt-rules-v1",
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-11-02",
+          "evidence": [
+            {
+              "line_index": 2,
+              "line": {
+                "text": "DATE:2026/11/02",
+                "confidence": 0.9899154901504517,
+                "polygon": [
+                  [
+                    37,
+                    143
+                  ],
+                  [
+                    347,
+                    143
+                  ],
+                  [
+                    347,
+                    181
+                  ],
+                  [
+                    37,
+                    181
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "000037",
+          "evidence": [
+            {
+              "line_index": 1,
+              "line": {
+                "text": "ID：000037",
+                "confidence": 0.9898241758346558,
+                "polygon": [
+                  [
+                    39,
+                    93
+                  ],
+                  [
+                    231,
+                    93
+                  ],
+                  [
+                    231,
+                    128
+                  ],
+                  [
+                    39,
+                    128
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        "total_including_tax": {
+          "status": "missing",
+          "value": null,
+          "evidence": []
+        }
+      }
+    },
+    "qa": {
+      "request_id": "58e53091-903a-4892-a012-60f0c682973e",
+      "document_id": "772501fe-39fb-4104-b7e9-37910561a3f1",
+      "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+      "version": "receipt-rules-v1",
+      "status": "missing",
+      "field": "total_including_tax",
+      "answer": null,
+      "evidence": []
+    },
+    "health": {
+      "status": "ok",
+      "request_id": "318579f3-686e-438b-9cd1-70313a5f7f22",
+      "ocr_predict_calls": 0
+    }
+  },
+  "promoted": true,
+  "candidate": {
+    "server_pid": 299000,
+    "fields": {
+      "request_id": "a5797246-0874-4037-9996-097e0203bee7",
+      "document_id": "772501fe-39fb-4104-b7e9-37910561a3f1",
+      "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+      "version": "receipt-rules-v2",
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-11-02",
+          "evidence": [
+            {
+              "line_index": 2,
+              "line": {
+                "text": "DATE:2026/11/02",
+                "confidence": 0.9899154901504517,
+                "polygon": [
+                  [
+                    37,
+                    143
+                  ],
+                  [
+                    347,
+                    143
+                  ],
+                  [
+                    347,
+                    181
+                  ],
+                  [
+                    37,
+                    181
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "000037",
+          "evidence": [
+            {
+              "line_index": 1,
+              "line": {
+                "text": "ID：000037",
+                "confidence": 0.9898241758346558,
+                "polygon": [
+                  [
+                    39,
+                    93
+                  ],
+                  [
+                    231,
+                    93
+                  ],
+                  [
+                    231,
+                    128
+                  ],
+                  [
+                    39,
+                    128
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "172.40",
+          "evidence": [
+            {
+              "line_index": 5,
+              "line": {
+                "text": "TOTAL",
+                "confidence": 0.9993160367012024,
+                "polygon": [
+                  [
+                    39,
+                    256
+                  ],
+                  [
+                    141,
+                    258
+                  ],
+                  [
+                    141,
+                    291
+                  ],
+                  [
+                    39,
+                    288
+                  ]
+                ]
+              }
+            },
+            {
+              "line_index": 6,
+              "line": {
+                "text": "AMOUNT:172.40",
+                "confidence": 0.9765485525131226,
+                "polygon": [
+                  [
+                    146,
+                    257
+                  ],
+                  [
+                    420,
+                    257
+                  ],
+                  [
+                    420,
+                    291
+                  ],
+                  [
+                    146,
+                    291
+                  ]
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "qa": {
+      "request_id": "d9a96f91-51b2-41f3-b5d2-3ace55f1c58a",
+      "document_id": "772501fe-39fb-4104-b7e9-37910561a3f1",
+      "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+      "version": "receipt-rules-v2",
+      "status": "ok",
+      "field": "total_including_tax",
+      "answer": "172.40",
+      "evidence": [
+        {
+          "line_index": 5,
+          "line": {
+            "text": "TOTAL",
+            "confidence": 0.9993160367012024,
+            "polygon": [
+              [
+                39,
+                256
+              ],
+              [
+                141,
+                258
+              ],
+              [
+                141,
+                291
+              ],
+              [
+                39,
+                288
+              ]
+            ]
+          }
+        },
+        {
+          "line_index": 6,
+          "line": {
+            "text": "AMOUNT:172.40",
+            "confidence": 0.9765485525131226,
+            "polygon": [
+              [
+                146,
+                257
+              ],
+              [
+                420,
+                257
+              ],
+              [
+                420,
+                291
+              ],
+              [
+                146,
+                291
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "health": {
+      "status": "ok",
+      "request_id": "b23b8ca0-d473-423a-a29f-71faeef92608",
+      "ocr_predict_calls": 0
+    }
+  },
+  "after_rollback": {
+    "server_pid": 273020,
+    "fields": {
+      "request_id": "8356636c-de56-46ea-a766-221bdcf1045f",
+      "document_id": "772501fe-39fb-4104-b7e9-37910561a3f1",
+      "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+      "version": "receipt-rules-v1",
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-11-02",
+          "evidence": [
+            {
+              "line_index": 2,
+              "line": {
+                "text": "DATE:2026/11/02",
+                "confidence": 0.9899154901504517,
+                "polygon": [
+                  [
+                    37,
+                    143
+                  ],
+                  [
+                    347,
+                    143
+                  ],
+                  [
+                    347,
+                    181
+                  ],
+                  [
+                    37,
+                    181
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "000037",
+          "evidence": [
+            {
+              "line_index": 1,
+              "line": {
+                "text": "ID：000037",
+                "confidence": 0.9898241758346558,
+                "polygon": [
+                  [
+                    39,
+                    93
+                  ],
+                  [
+                    231,
+                    93
+                  ],
+                  [
+                    231,
+                    128
+                  ],
+                  [
+                    39,
+                    128
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        "total_including_tax": {
+          "status": "missing",
+          "value": null,
+          "evidence": []
+        }
+      }
+    },
+    "qa": {
+      "request_id": "036a34e5-1cfb-4837-82ca-59d2c6061007",
+      "document_id": "772501fe-39fb-4104-b7e9-37910561a3f1",
+      "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+      "version": "receipt-rules-v1",
+      "status": "missing",
+      "field": "total_including_tax",
+      "answer": null,
+      "evidence": []
+    },
+    "health": {
+      "status": "ok",
+      "request_id": "860f3102-bc5c-47ca-8c7a-3c1ad539e0d1",
+      "ocr_predict_calls": 0
+    }
+  }
+}

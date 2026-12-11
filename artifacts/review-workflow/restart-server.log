@@ -1,0 +1,70 @@
+INFO:     Started server process [67936]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18831 (Press CTRL+C to quit)
+INFO:     {"request_id": "d3231fe2-7ee2-4311-861d-ac33eea66eb2", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 2.051, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:56035 - "GET /health HTTP/1.1" 200 OK
+INFO:     {"request_id": "cded9686-e200-4eff-84b6-73b5d49d70a0", "scene": "http", "document_id": null, "backend": null, "status": 304, "latency_ms": 21.022, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:55685 - "GET /demo/ HTTP/1.1" 304 Not Modified
+INFO:     {"request_id": "c5fc7884-747a-42a3-820c-4c221604057e", "scene": "review_detail", "document_id": "0c63e34c-5cbd-42a1-aa27-a3f8ae76f33d", "backend": "sqlite", "status": 200, "latency_ms": 3.242, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:55685 - "GET /v1/reviews/804ab95d-b1db-4ffd-b4f6-62568a9aabeb HTTP/1.1" 200 OK
+INFO:     {"request_id": "5723c10d-5175-4ff7-962a-aec146707b07", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 0.326, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:55685 - "GET /health HTTP/1.1" 200 OK
+Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\boss7\Desktop\MultiMoPaaS\.conda-stage5\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\boss7\Desktop\MultiMoPaaS\.conda-stage5\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+INFO:     {"request_id": "ade5ebd4-7d69-442b-9b12-14e12652acb3", "scene": "http", "document_id": null, "backend": null, "status": 304, "latency_ms": 0.942, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:53047 - "GET /demo/app.js HTTP/1.1" 304 Not Modified
+INFO:     {"request_id": "0b06bf49-726b-4ee4-9ebd-b73a9fec5f43", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 0.343, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:53047 - "GET /health HTTP/1.1" 200 OK
+INFO:     {"request_id": "e3752b04-4933-4d45-8f0d-2a9f4cd5e490", "scene": "archived_evaluation", "document_id": null, "backend": null, "status": 200, "latency_ms": 5.328, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:52159 - "GET /demo-assets/evaluation HTTP/1.1" 200 OK
+INFO:     {"request_id": "d7361be1-b12d-4edc-9249-04cb14599c18", "scene": "list_reviews", "document_id": null, "backend": "sqlite", "status": 200, "latency_ms": 5.397, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:53047 - "GET /v1/reviews?status=pending&offset=0 HTTP/1.1" 200 OK
+INFO:     {"request_id": "1277a8f7-5f7e-4ba7-8d97-7d278c00e22f", "scene": "list_reviews", "document_id": null, "backend": "sqlite", "status": 200, "latency_ms": 1.583, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:53047 - "GET /v1/reviews?status=reviewed&offset=0 HTTP/1.1" 200 OK
+INFO:     {"request_id": "de952345-d413-4151-8508-b37cd38bb406", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 0.453, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:53047 - "GET /health HTTP/1.1" 200 OK
+INFO:     {"request_id": "0223ec86-e433-40ed-aa6f-2dafb637139b", "scene": "review_detail", "document_id": "fd67259e-8374-42a2-9326-a186b00b1f56", "backend": "sqlite", "status": 200, "latency_ms": 3.022, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:53047 - "GET /v1/reviews/e4439746-60a0-4988-9e68-3c87deee31d4 HTTP/1.1" 200 OK
+INFO:     {"request_id": "fafb840f-7b50-48c3-9dbe-efadc741586f", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 0.496, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:52159 - "GET /health HTTP/1.1" 200 OK
+INFO:     {"request_id": "6c84256b-33eb-4452-92df-1f408d7ce0d7", "scene": "review_image", "document_id": "fd67259e-8374-42a2-9326-a186b00b1f56", "backend": "sqlite", "status": 200, "latency_ms": 2.886, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:53047 - "GET /v1/reviews/e4439746-60a0-4988-9e68-3c87deee31d4/image HTTP/1.1" 200 OK
+INFO:     {"request_id": "d32d7e3e-fa72-43ba-8ef7-fc9b3c43b67e", "scene": "review_detail", "document_id": "0c63e34c-5cbd-42a1-aa27-a3f8ae76f33d", "backend": "sqlite", "status": 200, "latency_ms": 3.281, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:53047 - "GET /v1/reviews/804ab95d-b1db-4ffd-b4f6-62568a9aabeb HTTP/1.1" 200 OK
+INFO:     {"request_id": "0484632b-791b-4b12-ad9c-365f52483629", "scene": "review_image", "document_id": "0c63e34c-5cbd-42a1-aa27-a3f8ae76f33d", "backend": "sqlite", "status": 200, "latency_ms": 1.798, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:53047 - "GET /v1/reviews/804ab95d-b1db-4ffd-b4f6-62568a9aabeb/image HTTP/1.1" 200 OK
+INFO:     {"request_id": "8d4c1aaa-82c5-4667-8f0d-cdbb962d1db8", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 0.335, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:53047 - "GET /health HTTP/1.1" 200 OK
+INFO:     {"request_id": "35f8a96c-0b06-4e96-a13e-df7206c2008a", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 0.288, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:56035 - "GET /health HTTP/1.1" 200 OK
+INFO:     {"request_id": "217e3244-b0e2-4376-b8d4-d163ad3eb3d1", "scene": "http", "document_id": null, "backend": null, "status": 200, "latency_ms": 3.623, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:55284 - "GET /demo/ HTTP/1.1" 200 OK
+INFO:     {"request_id": "96b4edd3-adc9-4cbb-839e-77d549a28d97", "scene": "http", "document_id": null, "backend": null, "status": 200, "latency_ms": 1.276, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:55284 - "GET /demo/styles.css HTTP/1.1" 200 OK
+INFO:     {"request_id": "7464444e-5f5d-4990-88e4-3bf0f7c73db8", "scene": "demo_sample", "document_id": null, "backend": null, "status": 200, "latency_ms": 1.298, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:63103 - "GET /demo-assets/receipt.png HTTP/1.1" 200 OK
+INFO:     {"request_id": "ee103c5f-12b6-46a0-aad4-d1847ef90bfa", "scene": "http", "document_id": null, "backend": null, "status": 200, "latency_ms": 1.821, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:55284 - "GET /demo/app.js HTTP/1.1" 200 OK
+INFO:     {"request_id": "a0a47b71-51c7-4b2d-8ae9-83a7c771d73c", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 0.468, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:55284 - "GET /health HTTP/1.1" 200 OK
+INFO:     {"request_id": "fbf731fe-a312-4534-b1a0-f622f7781268", "scene": "archived_evaluation", "document_id": null, "backend": null, "status": 200, "latency_ms": 3.544, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:63103 - "GET /demo-assets/evaluation HTTP/1.1" 200 OK
+INFO:     {"request_id": "53488a76-fa61-48d2-bd19-7c594355b38a", "scene": "list_reviews", "document_id": null, "backend": "sqlite", "status": 200, "latency_ms": 4.002, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:49843 - "GET /v1/reviews?status=pending&offset=0 HTTP/1.1" 200 OK
+INFO:     {"request_id": "75d5a95e-2c43-4485-89e5-849b34cc1b7b", "scene": "list_reviews", "document_id": null, "backend": "sqlite", "status": 200, "latency_ms": 1.618, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:63103 - "GET /v1/reviews?status=reviewed&offset=0 HTTP/1.1" 200 OK
+INFO:     {"request_id": "962e6265-affb-4e3b-9b2d-fbce89697d0c", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 0.369, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:63103 - "GET /health HTTP/1.1" 200 OK
+INFO:     {"request_id": "2754e75f-365a-43e1-9f5d-2abb4cdebf36", "scene": "review_detail", "document_id": "fd67259e-8374-42a2-9326-a186b00b1f56", "backend": "sqlite", "status": 200, "latency_ms": 2.475, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:63103 - "GET /v1/reviews/e4439746-60a0-4988-9e68-3c87deee31d4 HTTP/1.1" 200 OK
+INFO:     {"request_id": "f95120c8-7e05-4a00-bfd2-8ce81197ffc6", "scene": "health", "document_id": null, "backend": null, "status": 200, "latency_ms": 0.677, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:49843 - "GET /health HTTP/1.1" 200 OK
+INFO:     {"request_id": "ef32b61d-7330-4c71-9118-d67f5be40ea8", "scene": "review_image", "document_id": "fd67259e-8374-42a2-9326-a186b00b1f56", "backend": "sqlite", "status": 200, "latency_ms": 2.241, "ocr_ms": null, "ocr_predict_calls": 0, "failure": null}
+INFO:     127.0.0.1:63103 - "GET /v1/reviews/e4439746-60a0-4988-9e68-3c87deee31d4/image HTTP/1.1" 200 OK

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "dataset_version": "receipt-real-cord-splits-v2",
+  "split": "frozen",
+  "sample_ids": [
+    "cord-v2-test-019",
+    "cord-v2-test-021",
+    "cord-v2-test-024",
+    "cord-v2-test-028",
+    "cord-v2-test-029",
+    "cord-v2-test-041",
+    "cord-v2-test-048",
+    "cord-v2-test-049",
+    "cord-v2-test-053",
+    "cord-v2-test-056",
+    "cord-v2-test-060",
+    "cord-v2-test-063",
+    "cord-v2-test-066",
+    "cord-v2-test-067",
+    "cord-v2-test-075",
+    "cord-v2-test-082",
+    "cord-v2-test-083",
+    "cord-v2-test-084",
+    "cord-v2-test-087",
+    "cord-v2-test-093"
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "server_pid": 287052,
+  "fields": {
+    "request_id": "8562b8c5-7d83-470a-8028-d23083ea8130",
+    "document_id": "772501fe-39fb-4104-b7e9-37910561a3f1",
+    "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+    "version": "receipt-rules-v1",
+    "fields": {
+      "date": {
+        "status": "ok",
+        "value": "2026-11-02",
+        "evidence": [
+          {
+            "line_index": 2,
+            "line": {
+              "text": "DATE:2026/11/02",
+              "confidence": 0.9899154901504517,
+              "polygon": [
+                [
+                  37,
+                  143
+                ],
+                [
+                  347,
+                  143
+                ],
+                [
+                  347,
+                  181
+                ],
+                [
+                  37,
+                  181
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "document_id": {
+        "status": "ok",
+        "value": "000037",
+        "evidence": [
+          {
+            "line_index": 1,
+            "line": {
+              "text": "ID：000037",
+              "confidence": 0.9898241758346558,
+              "polygon": [
+                [
+                  39,
+                  93
+                ],
+                [
+                  231,
+                  93
+                ],
+                [
+                  231,
+                  128
+                ],
+                [
+                  39,
+                  128
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "total_including_tax": {
+        "status": "missing",
+        "value": null,
+        "evidence": []
+      }
+    }
+  },
+  "qa": {
+    "request_id": "58e53091-903a-4892-a012-60f0c682973e",
+    "document_id": "772501fe-39fb-4104-b7e9-37910561a3f1",
+    "ocr_version": "pp-ocrv5-mobile:f9f3ef7eb12d597c9ed5ba9d9a7b9ce1c3a1b71937fdf3edd0f51634f704a1d2",
+    "version": "receipt-rules-v1",
+    "status": "missing",
+    "field": "total_including_tax",
+    "answer": null,
+    "evidence": []
+  },
+  "health": {
+    "status": "ok",
+    "request_id": "318579f3-686e-438b-9cd1-70313a5f7f22",
+    "ocr_predict_calls": 0
+  }
+}

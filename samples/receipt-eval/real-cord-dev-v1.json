@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "dataset_version": "receipt-real-cord-splits-v1",
+  "split": "dev",
+  "sample_ids": [
+    "cord-v2-test-000",
+    "cord-v2-test-005",
+    "cord-v2-test-008",
+    "cord-v2-test-011",
+    "cord-v2-test-016",
+    "cord-v2-test-017"
+  ]
+}

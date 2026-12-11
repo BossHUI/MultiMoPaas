@@ -1,0 +1,5 @@
+before: HTTP 200, receipt-rules-v1, ('missing', None), ocr_predict_calls=0
+promote: blocked, active=receipt-rules-v1, failed=['rule_versions', 'candidate_source_matches_workspace', 'development_feedback_case_fixed']
+promote: passed, active=receipt-rules-v2, failed=[]
+active-candidate: HTTP 200, receipt-rules-v2, ('ok', '172.40'), ocr_predict_calls=0
+after-rollback: HTTP 200, receipt-rules-v1, ('missing', None), ocr_predict_calls=0

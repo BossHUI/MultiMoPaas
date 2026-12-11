@@ -1,0 +1,662 @@
+{
+  "schema_version": 1,
+  "dataset_version": "receipt-amount-holdout-v1",
+  "split": "amount",
+  "samples": [
+    {
+      "id": "amt-terminal-split",
+      "image": "samples/receipt-eval/amount-images/amt-terminal-split.png",
+      "sha256": "801c46d0cf675777648453b6d6e32aec71e54af2a603b23f417575263b064c7b",
+      "size": [
+        720,
+        428
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "gate-terminal",
+      "original_group": "amt-terminal-split",
+      "parent_id": null,
+      "variant": "original",
+      "difficulty": "challenging",
+      "tags": [
+        "split-label",
+        "nearby-tax"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-12-01"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "00631"
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "182.40"
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "182.40",
+          "evidence": [
+            {
+              "text": "TOTAL AMOUNT: 182.40",
+              "bbox": [
+                62,
+                293,
+                420,
+                316
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-12-01",
+          "evidence": [
+            {
+              "text": "DATE: 2026-12-01",
+              "bbox": [
+                58,
+                118,
+                312,
+                141
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amt-terminal-split-low-resolution",
+      "image": "samples/receipt-eval/amount-images/amt-terminal-split-low-resolution.png",
+      "sha256": "d69138182be0856f7b50f9e4fcaf5dda578f46affdd1722123668fb9f5aa1c66",
+      "size": [
+        360,
+        214
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "gate-terminal",
+      "original_group": "amt-terminal-split",
+      "parent_id": "amt-terminal-split",
+      "variant": "low-resolution",
+      "difficulty": "challenging",
+      "tags": [
+        "split-label",
+        "nearby-tax",
+        "low-resolution"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-12-01"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "00631"
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "182.40"
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "182.40",
+          "evidence": [
+            {
+              "text": "TOTAL AMOUNT: 182.40",
+              "bbox": [
+                31.0,
+                146.5,
+                210.0,
+                158.0
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-12-01",
+          "evidence": [
+            {
+              "text": "DATE: 2026-12-01",
+              "bbox": [
+                29.0,
+                59.0,
+                156.0,
+                70.5
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amt-ledger-split",
+      "image": "samples/receipt-eval/amount-images/amt-ledger-split.png",
+      "sha256": "0f69c2b26c80c7616a1f9c65a3dd192bc2f0cccccf6780dfce57cc7f3eac3d2f",
+      "size": [
+        846,
+        462
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "gate-ledger",
+      "original_group": "amt-ledger-split",
+      "parent_id": null,
+      "variant": "original",
+      "difficulty": "challenging",
+      "tags": [
+        "split-label",
+        "nearby-tax"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-12-02"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "00632"
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "276.05"
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "276.05",
+          "evidence": [
+            {
+              "text": "TOTAL AMOUNT: 276.05",
+              "bbox": [
+                340,
+                330,
+                701,
+                349
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-12-02",
+          "evidence": [
+            {
+              "text": "DATE: 2026-12-02",
+              "bbox": [
+                56,
+                158,
+                344,
+                177
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amt-slip-split",
+      "image": "samples/receipt-eval/amount-images/amt-slip-split.png",
+      "sha256": "6b4958c2790cc3e903fee3806f7a9e282cb647f2b9db37766bd2a321ed8cdbd2",
+      "size": [
+        650,
+        503
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "gate-slip",
+      "original_group": "amt-slip-split",
+      "parent_id": null,
+      "variant": "original",
+      "difficulty": "challenging",
+      "tags": [
+        "split-label",
+        "nearby-tax"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-12-03"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "00633"
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "94.07"
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "94.07",
+          "evidence": [
+            {
+              "text": "TOTAL AMOUNT: 94.07",
+              "bbox": [
+                104,
+                330,
+                443,
+                351
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-12-03",
+          "evidence": [
+            {
+              "text": "DATE: 2026-12-03",
+              "bbox": [
+                76,
+                159,
+                345,
+                180
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amt-terminal-same-value",
+      "image": "samples/receipt-eval/amount-images/amt-terminal-same-value.png",
+      "sha256": "f882033e4b2060d30aec7e4280c49dcf949ef968f36c268be2fc7b6af1f555ec",
+      "size": [
+        720,
+        428
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "gate-terminal",
+      "original_group": "amt-terminal-same-value",
+      "parent_id": null,
+      "variant": "original",
+      "difficulty": "clear",
+      "tags": [
+        "same-value-subtotal"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-12-04"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "00634"
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "71.20"
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "71.20",
+          "evidence": [
+            {
+              "text": "TOTAL: 71.20",
+              "bbox": [
+                70,
+                333,
+                255,
+                356
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-12-04",
+          "evidence": [
+            {
+              "text": "DATE: 2026-12-04",
+              "bbox": [
+                58,
+                118,
+                312,
+                141
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amt-ledger-tax-only",
+      "image": "samples/receipt-eval/amount-images/amt-ledger-tax-only.png",
+      "sha256": "47a36623beb181cf4233963cf180b442263326762096b5ddafbf9d03b86f567d",
+      "size": [
+        846,
+        462
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "gate-ledger",
+      "original_group": "amt-ledger-tax-only",
+      "parent_id": null,
+      "variant": "original",
+      "difficulty": "clear",
+      "tags": [
+        "tax-only"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-12-05"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "00635"
+        },
+        "total_including_tax": {
+          "status": "missing",
+          "value": null
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "missing",
+          "answer": null,
+          "evidence": []
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-12-05",
+          "evidence": [
+            {
+              "text": "DATE: 2026-12-05",
+              "bbox": [
+                56,
+                158,
+                344,
+                177
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amt-ledger-cross-column",
+      "image": "samples/receipt-eval/amount-images/amt-ledger-cross-column.png",
+      "sha256": "9d5df19ae504c644b2bda9af100c91e2c461aae2ee888bd71979ac849cba89f4",
+      "size": [
+        846,
+        462
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "gate-ledger",
+      "original_group": "amt-ledger-cross-column",
+      "parent_id": null,
+      "variant": "original",
+      "difficulty": "clear",
+      "tags": [
+        "cross-column"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-12-06"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "00636"
+        },
+        "total_including_tax": {
+          "status": "missing",
+          "value": null
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "missing",
+          "answer": null,
+          "evidence": []
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-12-06",
+          "evidence": [
+            {
+              "text": "DATE: 2026-12-06",
+              "bbox": [
+                56,
+                158,
+                344,
+                177
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amt-counter-cross-row",
+      "image": "samples/receipt-eval/amount-images/amt-counter-cross-row.png",
+      "sha256": "0d1281247044af3e4a1e0766610cd4fc2372e2728ccd1d0da5b798d769c7a791",
+      "size": [
+        782,
+        482
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "gate-counter",
+      "original_group": "amt-counter-cross-row",
+      "parent_id": null,
+      "variant": "original",
+      "difficulty": "clear",
+      "tags": [
+        "cross-row"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-12-07"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "00637"
+        },
+        "total_including_tax": {
+          "status": "missing",
+          "value": null
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "missing",
+          "answer": null,
+          "evidence": []
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-12-07",
+          "evidence": [
+            {
+              "text": "DATE: 2026-12-07",
+              "bbox": [
+                70,
+                170,
+                324,
+                193
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amt-counter-conflict",
+      "image": "samples/receipt-eval/amount-images/amt-counter-conflict.png",
+      "sha256": "a6845e2c781e1323299f9adf93cdea170e20aab183a23981f28a87fc7ea83c59",
+      "size": [
+        782,
+        482
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "gate-counter",
+      "original_group": "amt-counter-conflict",
+      "parent_id": null,
+      "variant": "original",
+      "difficulty": "clear",
+      "tags": [
+        "conflicting-totals"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-12-08"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "00638"
+        },
+        "total_including_tax": {
+          "status": "conflict",
+          "value": null
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "conflict",
+          "answer": null,
+          "evidence": [
+            {
+              "text": "TOTAL: 83.30",
+              "bbox": [
+                71,
+                234,
+                262,
+                257
+              ]
+            },
+            {
+              "text": "TOTAL: 89.30",
+              "bbox": [
+                71,
+                360,
+                262,
+                383
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-12-08",
+          "evidence": [
+            {
+              "text": "DATE: 2026-12-08",
+              "bbox": [
+                70,
+                170,
+                324,
+                193
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amt-slip-whole",
+      "image": "samples/receipt-eval/amount-images/amt-slip-whole.png",
+      "sha256": "6527baa92b0507daae2b8ba5135dde6356a857673686ba19de64cb4ef534347b",
+      "size": [
+        650,
+        503
+      ],
+      "source": "synthetic; project-authored layout and fabricated values",
+      "template_group": "gate-slip",
+      "original_group": "amt-slip-whole",
+      "parent_id": null,
+      "variant": "original",
+      "difficulty": "challenging",
+      "tags": [
+        "whole-label",
+        "nearby-tax"
+      ],
+      "legacy_virtual_original": false,
+      "fields": {
+        "date": {
+          "status": "ok",
+          "value": "2026-12-09"
+        },
+        "document_id": {
+          "status": "ok",
+          "value": "00639"
+        },
+        "total_including_tax": {
+          "status": "ok",
+          "value": "303.61"
+        }
+      },
+      "questions": [
+        {
+          "question": "含税合计是多少？",
+          "status": "ok",
+          "answer": "303.61",
+          "evidence": [
+            {
+              "text": "TOTAL AMOUNT: 303.61",
+              "bbox": [
+                128,
+                403,
+                476,
+                424
+              ]
+            }
+          ]
+        },
+        {
+          "question": "开票日期是什么？",
+          "status": "ok",
+          "answer": "2026-12-09",
+          "evidence": [
+            {
+              "text": "DATE: 2026-12-09",
+              "bbox": [
+                76,
+                159,
+                345,
+                180
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

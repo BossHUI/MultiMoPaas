@@ -1,0 +1,3 @@
+Looking in indexes: https://mirrors.aliyun.com/pypi/simple/
+Collecting paddlepaddle==3.2.0 (from -r requirements-ocr.txt (line 1))
+  Downloading paddlepaddle-3.2.0-cp312-cp312-win_amd64.whl (101.7 MB)

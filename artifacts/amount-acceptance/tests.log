@@ -1,0 +1,30 @@
+test_conflict_requires_separate_evidence_for_each_reference (test_evidence_scoring.FragmentEvidenceTests.test_conflict_requires_separate_evidence_for_each_reference) ... ok
+test_cross_row_and_cross_column_fail_even_if_text_combines (test_evidence_scoring.FragmentEvidenceTests.test_cross_row_and_cross_column_fail_even_if_text_combines) ... ok
+test_full_line_remains_valid (test_evidence_scoring.FragmentEvidenceTests.test_full_line_remains_valid) ... ok
+test_large_fragment_and_reused_line_id_fail (test_evidence_scoring.FragmentEvidenceTests.test_large_fragment_and_reused_line_id_fail) ... ok
+test_missing_or_degenerate_citation_does_not_support_answer (test_evidence_scoring.FragmentEvidenceTests.test_missing_or_degenerate_citation_does_not_support_answer) ... ok
+test_recombined_original_fragments_leave_legacy_score_unchanged (test_evidence_scoring.FragmentEvidenceTests.test_recombined_original_fragments_leave_legacy_score_unchanged) ... ok
+test_same_line_can_supply_three_fragments_with_numeric_token_split (test_evidence_scoring.FragmentEvidenceTests.test_same_line_can_supply_three_fragments_with_numeric_token_split) ... ok
+test_tax_substitution_and_extra_tax_citation_fail (test_evidence_scoring.FragmentEvidenceTests.test_tax_substitution_and_extra_tax_citation_fail) ... ok
+test_ambiguous_amounts_alone_are_missing (test_receipt.ReceiptTests.test_ambiguous_amounts_alone_are_missing) ... ok
+test_blank_ocr_yields_missing_fields_and_answer (test_receipt.ReceiptTests.test_blank_ocr_yields_missing_fields_and_answer) ... ok
+test_both_scenarios_share_one_backend_call_and_original_evidence (test_receipt.ReceiptTests.test_both_scenarios_share_one_backend_call_and_original_evidence) ... ok
+test_conflicting_totals_refuse_to_choose_and_keep_evidence (test_receipt.ReceiptTests.test_conflicting_totals_refuse_to_choose_and_keep_evidence) ... ok
+test_currency_and_decimal_are_normalized_with_original_evidence (test_receipt.ReceiptTests.test_currency_and_decimal_are_normalized_with_original_evidence) ... ok
+test_dates_normalize_to_iso (test_receipt.ReceiptTests.test_dates_normalize_to_iso) ... ok
+test_document_number_keeps_leading_zeros (test_receipt.ReceiptTests.test_document_number_keeps_leading_zeros) ... ok
+test_invalid_and_ambiguous_dates_are_missing (test_receipt.ReceiptTests.test_invalid_and_ambiguous_dates_are_missing) ... ok
+test_invalid_number_or_trailing_comment_is_not_used (test_receipt.ReceiptTests.test_invalid_number_or_trailing_comment_is_not_used) ... ok
+test_semantically_equal_totals_are_not_a_conflict (test_receipt.ReceiptTests.test_semantically_equal_totals_are_not_a_conflict) ... ok
+test_supported_questions_and_missing_evidence (test_receipt.ReceiptTests.test_supported_questions_and_missing_evidence) ... ok
+test_tax_and_subtotal_do_not_match_total (test_receipt.ReceiptTests.test_tax_and_subtotal_do_not_match_total) ... ok
+test_unsupported_and_multi_intent_questions_are_refused (test_receipt.ReceiptTests.test_unsupported_and_multi_intent_questions_are_refused) ... ok
+test_different_row_or_distant_column_is_not_joined (test_total_amount_v2.TotalAmountRuleTests.test_different_row_or_distant_column_is_not_joined) ... ok
+test_intact_label_and_existing_total_still_conflict (test_total_amount_v2.TotalAmountRuleTests.test_intact_label_and_existing_total_still_conflict) ... ok
+test_split_total_is_joined_by_position_not_input_order (test_total_amount_v2.TotalAmountRuleTests.test_split_total_is_joined_by_position_not_input_order) ... ok
+test_tax_token_cannot_be_skipped_to_take_a_later_amount (test_total_amount_v2.TotalAmountRuleTests.test_tax_token_cannot_be_skipped_to_take_a_later_amount) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.003s
+
+OK

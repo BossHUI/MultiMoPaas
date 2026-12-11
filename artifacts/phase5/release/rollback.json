@@ -1,0 +1,5 @@
+{
+  "action": "rollback",
+  "active_before": "receipt-rules-v2",
+  "active_after": "receipt-rules-v1"
+}
